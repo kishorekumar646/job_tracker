@@ -1,4 +1,7 @@
-# Deploy: React on Vercel, API on Render
+# Optional: React on Vercel, API on Render
+
+> This is the alternative layout. The default `render.yaml` runs one Render service that serves both the app and the API
+> (`Dockerfile`). To use this guide instead, set `dockerfilePath: ./Dockerfile.api` and add `WEBAUTHN_ORIGIN` / `WEBAUTHN_RP_ID`.
 
 The browser only ever talks to your Vercel domain. Vercel forwards `/api/*` to Render
 (`frontend/vercel.json`), so login cookies stay first-party and HttpOnly. Do not point the app straight at the

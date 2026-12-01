@@ -10,7 +10,8 @@ FROM python:3.13-slim
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     FRONTEND_DIST=/app/frontend/dist \
-    COOKIE_SECURE=true
+    COOKIE_SECURE=true \
+    FORWARDED_ALLOW_IPS=*
 WORKDIR /app/job_portal
 COPY job_portal/requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt

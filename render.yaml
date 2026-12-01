@@ -5,7 +5,7 @@ services:
     runtime: docker
     plan: free
     region: singapore
-    dockerfilePath: ./Dockerfile.api   # API only; the React app is deployed on Vercel (use ./Dockerfile for a single-service deploy)
+    dockerfilePath: ./Dockerfile      # builds the React app and the API into one service (./Dockerfile.api is the API-only variant)
     healthCheckPath: /api/v1/ping
     envVars:
       - key: DATABASE_URL
@@ -28,11 +28,6 @@ services:
         value: "30"
       - key: REFRESH_TOKEN_EXPIRE_DAYS
         value: "7"
-      # Passkeys are bound to the address users see in the browser, which is the Vercel domain.
-      - key: WEBAUTHN_ORIGIN
-        sync: false        # e.g. https://your-app.vercel.app
-      - key: WEBAUTHN_RP_ID
-        sync: false        # e.g. your-app.vercel.app
       # Optional free AI engine (ollama is local-only; on Render use groq, openrouter or gemini with a free key).
       - key: AI_PROVIDER
         sync: false

@@ -1132,3 +1132,10 @@ async def test_admin_orders_statement_and_override(client, monkeypatch):
     await _make_admin("owner@gmail.com")
     assert (await client.delete(f"/api/v1/admin/users/{paid_user_id}")).status_code == 204
     assert (await client.get("/api/v1/admin/orders")).json() == []
+
+
+@pytest.mark.asyncio
+async def test_api_only_home_page_is_explained(client):
+    res = await client.get("/")
+    assert res.status_code == 200 and res.json()["service"] == "JobPilot API"
+    assert (await client.get("/api/v1/nope")).status_code == 404
