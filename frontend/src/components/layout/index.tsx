@@ -1,7 +1,7 @@
 // Author: Kishore Kumar
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { BookOpen, Briefcase, Bot, FileText, Github, MessagesSquare, Globe, Library, Linkedin, LayoutDashboard, Link2, LogOut, Crown, Mail, Menu, MessageSquareHeart, PanelLeftClose, PanelLeftOpen, Rocket, Settings, ShieldCheck, Search, ChevronUp, CircleHelp, ArrowUpRight, X } from 'lucide-react'
+import { BookOpen, Briefcase, Bot, FileText, Github, MessagesSquare, Globe, Library, Linkedin, LayoutDashboard, Link2, LogOut, Crown, Mail, Menu, MessageSquareHeart, PanelLeftClose, PanelLeftOpen, Rocket, Settings, ShieldCheck, Search, ChevronDown, CircleHelp, ArrowUpRight, X } from 'lucide-react'
 import { useAuthStore } from '../../store/authStore'
 import Admin from '../../pages/Admin'
 import { PageLoader, type PageLoaderVariant } from '../ui'
@@ -210,10 +210,12 @@ export function AppLayout() {
             {!compact && label}
           </NavLink>
         ))}
-        <NavLink to="/guide" title={compact ? 'Help & Support' : undefined} aria-label="Help & Support" onClick={() => setOpen(false)} className={({ isActive }) => `${navClass(isActive)} mt-4 ${compact ? 'justify-center px-0' : ''}`}>
-          <CircleHelp className="h-[18px] w-[18px] flex-shrink-0" />
-          {!compact && 'Help & Support'}
-        </NavLink>
+        {user?.role === 'admin' && (
+          <NavLink to="/admin" title={compact ? 'Admin' : undefined} aria-label="Admin" onClick={() => setOpen(false)} className={({ isActive }) => `${navClass(isActive)} ${compact ? 'justify-center px-0' : ''}`}>
+            <ShieldCheck className="h-[18px] w-[18px] flex-shrink-0" />
+            {!compact && 'Admin'}
+          </NavLink>
+        )}
       </nav>
       {!isPro && !compact && (
         <Link to="/billing" onClick={() => setOpen(false)} className="mx-3 mb-3 flex items-center gap-3 rounded-xl border border-brand-400/30 bg-brand-400/10 p-3 transition hover:shadow-card">
@@ -222,30 +224,13 @@ export function AppLayout() {
           <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gray-800 text-gray-200"><ArrowUpRight className="h-4 w-4" /></span>
         </Link>
       )}
-      <div ref={menuRef} className="relative border-t border-gray-800 p-3">
-        {menu && (
-          <div className="absolute inset-x-3 bottom-full z-50 mb-2 min-w-[14rem] overflow-hidden rounded-xl border border-gray-800 bg-gray-900 py-1.5 shadow-2xl" role="menu">
-            <button role="menuitem" className="flex w-full items-center gap-2.5 px-4 py-2 text-sm text-gray-200 hover:bg-gray-800" onClick={() => { setMenu(false); setOpen(false); openSettings('profile') }}><Settings className="h-4 w-4 text-gray-500" />Profile & settings</button>
-            {MENU_LINKS.map(({ to, label, icon: Icon }) => (
-              <Link key={to} role="menuitem" to={to} onClick={() => { setMenu(false); setOpen(false) }} className="flex items-center gap-2.5 px-4 py-2 text-sm text-gray-200 hover:bg-gray-800"><Icon className="h-4 w-4 text-gray-500" />{label}</Link>
-            ))}
-            {user?.role === 'admin' && <Link role="menuitem" to="/admin" onClick={() => { setMenu(false); setOpen(false) }} className="flex items-center gap-2.5 px-4 py-2 text-sm text-gray-200 hover:bg-gray-800"><ShieldCheck className="h-4 w-4 text-gray-500" />Admin</Link>}
-            <button role="menuitem" className="flex w-full items-center gap-2.5 px-4 py-2 text-sm text-gray-200 hover:bg-gray-800" onClick={() => { setMenu(false); setOpen(false); setFeedbackOpen(true) }}><MessageSquareHeart className="h-4 w-4 text-gray-500" />Share feedback</button>
-            <div className="my-1 border-t border-gray-800" />
-            <button role="menuitem" className="flex w-full items-center gap-2.5 px-4 py-2 text-sm text-red-400 hover:bg-red-500/10" onClick={doLogout}><LogOut className="h-4 w-4" />Log out</button>
-          </div>
-        )}
-        <button data-guide="profile" type="button" aria-haspopup="menu" aria-expanded={menu} aria-label="Account menu" onClick={() => setMenu((m) => !m)} className={`flex w-full items-center gap-3 rounded-xl p-2 text-left transition-colors hover:bg-gray-800 ${compact ? 'justify-center' : ''}`}>
-          <UserAvatar user={user} className="h-9 w-9 shrink-0 text-sm" />
-          {!compact && (
-            <>
-              <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold leading-tight text-gray-100">{displayName}</span><span className="block truncate text-[11px] leading-tight text-gray-400">{user?.email}</span></span>
-              <ChevronUp className={`h-4 w-4 shrink-0 text-gray-500 transition-transform ${menu ? '' : 'rotate-180'}`} />
-            </>
-          )}
-        </button>
-        {!compact && <p className="mt-2 px-2 text-[10px] leading-relaxed text-gray-500">{planLabel} · Built by <span className="text-brand-300">Kishore Kumar</span></p>}
-      </div>
+      <footer className="border-t border-gray-800 p-3">
+        <NavLink to="/guide" title={compact ? 'Help & Support' : undefined} aria-label="Help & Support" onClick={() => setOpen(false)} className={({ isActive }) => `${navClass(isActive)} ${compact ? 'justify-center px-0' : ''}`}>
+          <CircleHelp className="h-[18px] w-[18px] flex-shrink-0" />
+          {!compact && 'Help & Support'}
+        </NavLink>
+        {!compact && <p className="mt-2 px-3 text-[10px] leading-relaxed text-gray-500">Built by <span className="text-brand-300">Kishore Kumar</span></p>}
+      </footer>
     </aside>
   )
 
@@ -269,6 +254,34 @@ export function AppLayout() {
             <div data-guide="notifications"><NotificationBell /></div>
             <AppGuide />
             <AppInstall />
+            <div ref={menuRef} className="relative">
+              <button data-guide="profile" type="button" aria-haspopup="menu" aria-expanded={menu} aria-label="Open profile menu" onClick={() => setMenu((m) => !m)} className="group flex min-h-11 items-center gap-2.5 rounded-xl border border-gray-800 bg-gray-800/50 px-2 py-1.5 transition-colors hover:border-gray-700 hover:bg-gray-800 sm:px-3">
+                <UserAvatar user={user} className="h-7 w-7 text-xs" />
+                <div className="hidden text-left sm:block">
+                  <p className="max-w-[8rem] truncate text-xs font-medium leading-tight text-gray-200">{displayName}</p>
+                  <p className={`text-[10px] font-medium leading-tight ${isPro ? 'text-amber-400' : 'text-gray-500'}`}>{planLabel}</p>
+                </div>
+                <ChevronDown className={`hidden h-3.5 w-3.5 shrink-0 text-gray-500 transition-transform sm:block ${menu ? 'rotate-180' : ''}`} />
+              </button>
+              {menu && (
+                <div role="menu" className="absolute right-0 top-full z-50 mt-2 w-60 overflow-hidden rounded-xl border border-gray-700 bg-gray-900 shadow-2xl">
+                  <div className="flex items-center gap-3 border-b border-gray-800 px-4 py-3">
+                    <UserAvatar user={user} className="h-9 w-9 text-sm" />
+                    <div className="min-w-0"><p className="truncate text-xs font-semibold text-gray-100">{displayName}</p><p className="truncate text-[10px] text-gray-500">{user?.email}</p></div>
+                  </div>
+                  <div className="flex items-center justify-between px-4 py-2"><span className="text-[10px] text-gray-500">Plan</span><span className={`text-[10px] font-semibold ${isPro ? 'text-amber-400' : 'text-gray-300'}`}>{planLabel}</span></div>
+                  <div className="border-t border-gray-800 py-1">
+                    <button role="menuitem" className="flex w-full items-center gap-2.5 px-4 py-2 text-sm text-gray-200 hover:bg-gray-800" onClick={() => { setMenu(false); openSettings('profile') }}><Settings className="h-4 w-4 text-gray-500" />Profile & settings</button>
+                    {MENU_LINKS.map(({ to, label, icon: Icon }) => (
+                      <Link key={to} role="menuitem" to={to} onClick={() => setMenu(false)} className="flex items-center gap-2.5 px-4 py-2 text-sm text-gray-200 hover:bg-gray-800"><Icon className="h-4 w-4 text-gray-500" />{label}</Link>
+                    ))}
+                    <button role="menuitem" className="flex w-full items-center gap-2.5 px-4 py-2 text-sm text-gray-200 hover:bg-gray-800" onClick={() => { setMenu(false); setFeedbackOpen(true) }}><MessageSquareHeart className="h-4 w-4 text-gray-500" />Share feedback</button>
+                  </div>
+                  <div className="border-t border-gray-800 py-1"><button role="menuitem" className="flex w-full items-center gap-2.5 px-4 py-2 text-sm text-red-400 hover:bg-red-500/10" onClick={doLogout}><LogOut className="h-4 w-4" />Log out</button></div>
+                </div>
+              )}
+            </div>
+            <button aria-label="Log out" onClick={doLogout} className="hidden min-h-11 items-center gap-1.5 rounded-lg border border-gray-700 px-3 py-1.5 text-sm font-medium text-gray-400 transition-colors hover:bg-red-500/10 hover:text-red-400 sm:flex"><LogOut className="h-4 w-4" /><span className="hidden lg:inline">Log out</span></button>
           </header>
           <SessionWarning />
           {user && !user.email_verified && (

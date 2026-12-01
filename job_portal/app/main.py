@@ -152,6 +152,6 @@ if settings.FRONTEND_DIST:
 else:
     @app.get("/", include_in_schema=False)
     async def api_home() -> dict:
-        """API-only deployments (React app on Vercel): say what this address is instead of a bare 404."""
+        """API-only build: say what this address is instead of a bare 404."""
         return {"service": "JobPilot API", "status": "ok", "health": "/api/v1/ping", "docs": "/docs",
-                "note": "This is the API. Open the web app at your Vercel address."}
+                "note": "The web app is not bundled in this build. Deploy with the main Dockerfile (render.yaml) to serve the app from this address."}
