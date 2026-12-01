@@ -196,8 +196,45 @@ export interface AutoApplyStatus {
   last_run: AutoApplyRun | null
 }
 
+export type PlanId = 'free' | 'pro' | 'elite'
+export type BillingCycle = 'monthly' | 'half_yearly' | 'yearly'
+export type ToolFeature = 'analysis' | 'rescore' | 'tailor' | 'cover_letter' | 'chat'
+
+export interface CyclePrice {
+  cycle: BillingCycle
+  label: string
+  days: number
+  price: number
+  intro_price: number | null
+  per_day: number
+  intro_per_day: number | null
+  savings: number
+}
+
+export interface PlanOffer {
+  id: PlanId
+  name: string
+  tagline: string
+  quotas: Record<ToolFeature, number | null>
+  highlights: string[]
+  prices: CyclePrice[]
+}
+
+export interface PlanCatalog {
+  plans: PlanOffer[]
+  feature_labels: Record<ToolFeature, string>
+  intro_discount_percent: number
+}
+
+export interface FeatureUsage {
+  feature: ToolFeature
+  label: string
+  used: number
+  limit: number | null
+}
+
 export interface BillingMe {
-  plan: 'free' | 'pro'
+  plan: PlanId
   plan_expires_at: string | null
   free: { total_auto_apply: number | null }
   pro: { daily_auto_apply: number | null }
@@ -208,6 +245,9 @@ export interface BillingMe {
   lifetime_used: number
   lifetime_limit: number | null
   upi_configured: boolean
+  usage: FeatureUsage[]
+  usage_resets_at: string | null
+  elite_intro_eligible: boolean
 }
 
 export type OrderStatus = 'PENDING' | 'PAID' | 'EXPIRED' | 'FAILED'
@@ -216,6 +256,7 @@ export interface Order {
   id: number
   order_ref: string
   plan_id: string
+  cycle: BillingCycle
   base_amount: number
   unique_amount: number
   status: OrderStatus
@@ -250,4 +291,73 @@ export interface WebhookLog {
   result: string
   order_id: number | null
   created_at: string
+}
+
+// ---------- AI resume tools ----------
+
+export interface ScoreArea { key: string; label: string; score: number; max: number; tips: string[] }
+export interface BulletFeedback { text: string; issues: string[]; suggestion: string | null }
+
+export interface ResumeAnalysis {
+  score: number
+  grade: string
+  breakdown: ScoreArea[]
+  checks: { label: string; passed: boolean }[]
+  keywords: { matched: string[]; missing: string[]; match_percent: number } | null
+  skills: string[]
+  sections: string[]
+  missing_sections: string[]
+  word_count: number
+  bullet_count: number
+  bullet_feedback: BulletFeedback[]
+  strengths: string[]
+  top_fixes: string[]
+}
+
+export type DocumentKind = 'resume' | 'cover_letter'
+
+export interface CareerDocument {
+  id: number
+  kind: DocumentKind
+  title: string
+  content: string
+  job_title: string | null
+  company: string | null
+  job_id: number | null
+  score: number | null
+  template: string
+  created_at: string
+  updated_at: string
+}
+
+export interface TailorResult {
+  content: string
+  summary: string
+  changes: string[]
+  matched_keywords: string[]
+  missing_keywords: string[]
+  score_before: number
+  score_after: number
+  analysis: ResumeAnalysis
+  document: CareerDocument | null
+}
+
+export interface ResumeTemplate { id: string; name: string; description: string; accent: string }
+
+export interface ChatMessage { id: number; role: 'user' | 'assistant'; content: string; created_at: string }
+
+export interface ChatState {
+  messages: ChatMessage[]
+  suggestions: string[]
+  used: number
+  limit: number | null
+  ai_model: boolean
+}
+
+export interface ToolsUsage {
+  plan: PlanId
+  usage: FeatureUsage[]
+  resets_at: string
+  has_resume: boolean
+  ai_model: boolean
 }

@@ -33,12 +33,13 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from ...auth import auth_manager
 from ...database import get_async_db, settings
 from ...deps import require_admin
+from ...models import CareerDocument, ChatMessage, UsageEvent
 from ...models import BankEntry, WebhookLog, Application, AutoApplyRun, AutoApplyRunJob, Feedback, Job, JobPreference, Notification, Order, Passkey, PasskeyChallenge, RefreshSession, Subscription, Transaction, SocialAccount, User, UserProfile
 from ...schemas import AdminCreateUser, AdminNameUpdate, AdminRoleUpdate, AdminTotpResult, AdminUserDetail, AdminUserList, AdminUserOut, AdminOrderOut, WebhookLogOut
 from ...schemas import AdminFeedbackOut, FeedbackList, FeedbackOut, FeedbackUpdate
 from ...services.billing import expire_old, mark_paid, pending_by_amount
 from ...services.payment_parser import to_paise
-from ...services.plans import effective_plan, grant_pro
+from ...services.plans import PAID_PLANS, PLAN_NAMES, effective_plan, grant_pro, is_paid
 
 router = APIRouter(prefix="/admin", tags=["admin"], dependencies=[Depends(require_admin)])
 logger = logging.getLogger(__name__)
@@ -87,7 +88,7 @@ async def _out(db: AsyncSession, user: User) -> AdminUserOut:
         id=user.id, email=user.email, name=user.name, role=user.role, is_active=user.is_active,
         is_approved=user.is_approved, date_of_birth=user.date_of_birth, email_verified=user.email_verified,
         last_seen=user.last_seen, created_at=user.created_at, applications=apps, connections=conns,
-        plan=plan, plan_expires_at=user.plan_expires_at if plan == "pro" else None,
+        plan=plan, plan_expires_at=user.plan_expires_at if plan != "free" else None,
     )
 
 
@@ -155,15 +156,15 @@ async def toggle_status(user_id: int, admin: User = Depends(require_admin), db: 
 @router.post("/users/{user_id}/pro", response_model=AdminUserOut)
 async def grant_user_pro(user_id: int, admin: User = Depends(require_admin), db: AsyncSession = Depends(get_async_db)):
     user = await _get(db, user_id)
-    start = user.plan_expires_at if effective_plan(user) == "pro" else datetime.utcnow()
+    start = user.plan_expires_at if is_paid(user) else datetime.utcnow()
     grant_pro(user)
     db.add(Subscription(
-        user_id=user.id, order_id=None, plan_id="pro", status="ACTIVE",
+        user_id=user.id, order_id=None, plan_id=user.plan, status="ACTIVE",
         start_date=start, end_date=user.plan_expires_at,
     ))
     db.add(Notification(
-        user_id=user.id, notif_type="billing", title="Pro access granted",
-        message=f"An admin granted you {settings.PRO_DAYS} days of Pro. Your Pro access is valid until {user.plan_expires_at:%d %b %Y}.",
+        user_id=user.id, notif_type="billing", title=f"{PLAN_NAMES[user.plan]} access granted",
+        message=f"An admin granted you {settings.PRO_DAYS} days of {PLAN_NAMES[user.plan]}. Your {PLAN_NAMES[user.plan]} access is valid until {user.plan_expires_at:%d %b %Y}.",
     ))
     await db.commit()
     logger.info("Admin %s granted %s days of Pro to user %s, valid until %s", admin.id, settings.PRO_DAYS, user.id, user.plan_expires_at)
@@ -173,13 +174,13 @@ async def grant_user_pro(user_id: int, admin: User = Depends(require_admin), db:
 @router.delete("/users/{user_id}/pro", response_model=AdminUserOut)
 async def revoke_user_pro(user_id: int, admin: User = Depends(require_admin), db: AsyncSession = Depends(get_async_db)):
     user = await _get(db, user_id)
-    if effective_plan(user) != "pro":
+    if not is_paid(user):
         raise HTTPException(status.HTTP_409_CONFLICT, "This account is already on the Free plan")
     user.plan, user.plan_expires_at = "free", None
     user.pro_welcome_pending = False
     await db.execute(
         update(Subscription).where(
-            Subscription.user_id == user.id, Subscription.plan_id == "pro", Subscription.status == "ACTIVE",
+            Subscription.user_id == user.id, Subscription.plan_id.in_(PAID_PLANS), Subscription.status == "ACTIVE",
         ).values(status="CANCELLED")
     )
     db.add(Notification(
@@ -251,6 +252,8 @@ async def delete_user(user_id: int, admin: User = Depends(require_admin), db: As
     await db.execute(delete(Transaction).where(Transaction.order_id.in_(order_ids)))
     await db.execute(delete(Subscription).where(Subscription.user_id == user.id))
     await db.execute(delete(Order).where(Order.user_id == user.id))
+    for model in (UsageEvent, CareerDocument, ChatMessage):
+        await db.execute(delete(model).where(model.user_id == user.id))
     for job in (await db.scalars(select(Job).where(Job.owner_id == user.id))).all():
         await db.delete(job)
     await db.flush()
@@ -262,7 +265,7 @@ async def _order_out(db: AsyncSession, order: Order) -> AdminOrderOut:
     user = await db.get(User, order.user_id)
     tx = await db.scalar(select(Transaction).where(Transaction.order_id == order.id))
     return AdminOrderOut(
-        **{k: getattr(order, k) for k in ("id", "order_ref", "plan_id", "base_amount", "unique_amount", "status", "expires_at", "paid_at", "created_at", "invoice_no")},
+        **{k: getattr(order, k) for k in ("id", "order_ref", "plan_id", "cycle", "base_amount", "unique_amount", "status", "expires_at", "paid_at", "created_at", "invoice_no")},
         user_email=user.email, user_name=user.name, utr=tx.utr_number if tx else None, source=tx.verification_source if tx else None,
     )
 

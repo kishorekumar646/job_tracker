@@ -1,6 +1,7 @@
 // Author: Kishore Kumar
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
-import { Building2, CheckCircle2, ExternalLink, MapPin, Plus, RefreshCw, Search, Trash2, Wallet } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { Building2, CheckCircle2, ExternalLink, MapPin, Plus, RefreshCw, Search, Trash2, Wallet, Wand2 } from 'lucide-react'
 import { applicationsApi, jobsApi, type JobFilters } from '../api'
 import { errorMessage } from '../api/client'
 import { EmptyState, Field, FilterBar, FilterChips, FilterField, JOB_TYPE_LABEL, MatchBadge, Modal, PageHeader, PageLoader, PlatformLogo, salary, Spinner, TagInput, timeAgo } from '../components/ui'
@@ -151,6 +152,7 @@ export default function Jobs() {
                   <button className="btn-primary" onClick={() => apply(j)} disabled={applying === j.id}>{applying === j.id && <Spinner />}Apply</button>
                 )}
                 <div className="flex gap-2">
+                  <Link to={`/resume?job=${j.id}&title=${encodeURIComponent(j.title)}&company=${encodeURIComponent(j.company)}`} className="btn-secondary btn-sm flex-1" aria-label="Tailor resume for this job" title="Tailor resume"><Wand2 className="h-3.5 w-3.5" /></Link>
                   {j.external_link && <a href={j.external_link} target="_blank" rel="noopener noreferrer" className="btn-secondary btn-sm flex-1" aria-label="Open original posting"><ExternalLink className="h-3.5 w-3.5" /></a>}
                   {j.is_own && <button className="btn-danger btn-sm flex-1" onClick={() => remove(j)} aria-label="Delete job"><Trash2 className="h-3.5 w-3.5" /></button>}
                 </div>

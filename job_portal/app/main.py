@@ -15,7 +15,7 @@ from sqlalchemy import inspect, literal, text
 from sqlalchemy.engine import Connection
 
 from .api import webhooks
-from .api.v1 import admin, applications, auto_apply, auth, billing, connections, feedback, jobs, notifications, profile
+from .api.v1 import admin, applications, auto_apply, auth, billing, connections, feedback, jobs, notifications, profile, resume_tools
 from .database import Base, async_engine, async_session_factory, settings
 from . import models  # noqa: F401  (register tables)
 from .services.auto_apply import sweep_all_users
@@ -50,6 +50,7 @@ _COLUMN_UPGRADES = [
     ("users", "pro_welcome_pending", False),
     ("notifications", "read_at", None),
     ("user_profiles", "resume_data", None),
+    ("orders", "cycle", "monthly"),
 ]
 
 
@@ -138,7 +139,7 @@ async def ping():
     return {"status": "ok"}
 
 
-for _router in (auth.router, admin.router, profile.router, connections.router, notifications.router, jobs.router, applications.router, auto_apply.router, billing.router, feedback.router):
+for _router in (auth.router, admin.router, profile.router, connections.router, notifications.router, jobs.router, applications.router, auto_apply.router, billing.router, feedback.router, resume_tools.router):
     app.include_router(_router, prefix="/api/v1")
 app.include_router(webhooks.router)
 

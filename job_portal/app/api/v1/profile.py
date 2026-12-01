@@ -40,7 +40,7 @@ async def claim_pro_welcome(user: User = Depends(get_current_user), db: AsyncSes
     result = await db.execute(update(User).where(
         User.id == user.id,
         User.pro_welcome_pending.is_(True),
-        User.plan == "pro",
+        User.plan.in_(("pro", "elite")),
         User.plan_expires_at > datetime.utcnow(),
     ).values(pro_welcome_pending=False).returning(User.id))
     claimed = result.scalar_one_or_none()

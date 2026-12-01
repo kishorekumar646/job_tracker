@@ -6,8 +6,8 @@
 UPI_ID=yourname@bank
 UPI_PAYEE_NAME=JobPilot
 PAYMENT_WEBHOOK_SECRET=<long random string, e.g. output of: openssl rand -hex 32>
-PRO_PRICE_INR=499
-PRO_DAYS=30
+ELITE_INTRO_DISCOUNT_PERCENT=50   # first-period discount for new Elite subscribers; 0 disables it
+PRO_DAYS=30                       # days added when an admin grants or extends a plan
 ORDER_MINUTES=15
 # optional bank transfer details shown next to the QR
 BANK_ACCOUNT_NAME=
@@ -48,6 +48,21 @@ sending `{"text": "<subject> <body>"}` with the same header. Filter on your bank
 Admin -> Orders -> "Upload bank statement (CSV)". Needs a column with the credited amount (header containing
 `credit`, `deposit` or `amount`) and a 12-digit UTR in a `ref`/`utr`/narration column. Open orders whose exact amount
 appears are settled immediately, and users who enter a UTR on the Plans page are verified against these rows.
+
+## Plans and prices
+
+Prices are defined in `app/services/plans.py` (INR) and served publicly at `GET /api/v1/billing/plans`:
+
+| Plan  | Monthly | 6 months | Yearly | AI tools per month |
+|-------|---------|----------|--------|--------------------|
+| Free  | ₹0      | –        | –      | 3 tailorings, 3 analyses, 3 cover letters, 20 chat messages, 5 rescores |
+| Pro   | ₹499    | ₹2,499   | ₹3,999 | 100 tailorings, 100 analyses, 100 cover letters, 500 chat messages, unlimited rescores |
+| Elite | ₹999    | ₹4,999   | ₹7,999 | Unlimited |
+
+New Elite subscribers pay the discounted price for their first period (₹499 / ₹2,499 / ₹3,999 at 50%).
+Checkout takes `{"plan": "pro" | "elite", "cycle": "monthly" | "half_yearly" | "yearly"}` (no body = Pro monthly).
+Renewing the same plan extends it; Pro -> Elite starts Elite now and adds the remaining Pro time to the end.
+Pro cannot be bought while Elite is active. Plans never auto-renew. Usage resets on the 1st of each month (UTC).
 
 ## How matching works
 

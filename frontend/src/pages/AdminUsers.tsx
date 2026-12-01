@@ -292,7 +292,7 @@ export function UsersTab() {
     status: `${u.is_active ? 'Deactivate' : 'Activate'} ${u.email}?`,
     role: `Make ${u.email} ${u.role === 'admin' ? 'a member' : 'an admin'}? They will be notified.`,
     totp: `Reset the authenticator for ${u.email}? Their current app code will stop working and all device passkeys will be revoked.`,
-    pro: `Grant ${proDays} days of Pro to ${u.email} without a payment?${u.plan === 'pro' ? ' This extends their current Pro expiry.' : ''} They will be notified.`,
+    pro: `Grant ${proDays} days of Pro to ${u.email} without a payment?${u.plan !== 'free' ? ' This extends their current paid plan expiry.' : ''} They will be notified.`,
     'revoke-pro': `Remove all current Pro access from ${u.email} and switch to the Free plan immediately? This includes any remaining paid Pro time. Previous auto-apply usage is not reset. No refund will be issued. They will be notified.`,
   })[action]
 
@@ -368,8 +368,8 @@ export function UsersTab() {
                         {u.email_verified && <MailCheck className="h-3 w-3 shrink-0 text-emerald-400" aria-label="Email verified" />}
                         <button title="Copy email" onClick={() => copy(u)} className="shrink-0 p-1 text-gray-600 transition-opacity hover:text-gray-300 xl:opacity-0 xl:group-hover:opacity-100">{copied === u.id ? <Check className="h-3.5 w-3.5 text-emerald-400" /> : <Copy className="h-3 w-3" />}</button>
                       </div>
-                      <p className={`mt-1 text-[11px] ${u.plan === 'pro' ? 'text-amber-400' : 'text-gray-500'}`}>
-                        {u.plan === 'pro' && u.plan_expires_at ? `Pro · until ${new Date(u.plan_expires_at).toLocaleDateString()}` : 'Free plan'}
+                      <p className={`mt-1 text-[11px] ${u.plan !== 'free' ? 'text-amber-400' : 'text-gray-500'}`}>
+                        {u.plan !== 'free' && u.plan_expires_at ? `${u.plan === 'elite' ? 'Elite' : 'Pro'} · until ${new Date(u.plan_expires_at).toLocaleDateString()}` : 'Free plan'}
                       </p>
                     </div>
 
@@ -417,8 +417,8 @@ export function UsersTab() {
 
                     <div role="group" aria-label={`Actions for ${u.email}`} className="col-span-2 flex min-w-0 items-center gap-1.5 overflow-x-auto py-1 xl:col-span-1">
                       <ActionBtn title="View profile" color="sky" icon={<Eye className="h-3.5 w-3.5" />} onClick={() => setViewing(u.id)} />
-                      <ActionBtn title={u.plan === 'pro' ? 'Extend Pro' : 'Grant Pro'} color="amber" icon={<Gift className="h-3.5 w-3.5" />} onClick={() => setConfirm({ action: 'pro', user: u })} />
-                      {u.plan === 'pro' ? <ActionBtn title="Remove Pro" color="red" icon={<CircleMinus className="h-3.5 w-3.5" />} onClick={() => setConfirm({ action: 'revoke-pro', user: u })} /> : <span aria-hidden="true" className="h-11 w-11 shrink-0 xl:h-7 xl:w-7" />}
+                      <ActionBtn title={u.plan === 'elite' ? 'Extend Elite' : u.plan === 'pro' ? 'Extend Pro' : 'Grant Pro'} color="amber" icon={<Gift className="h-3.5 w-3.5" />} onClick={() => setConfirm({ action: 'pro', user: u })} />
+                      {u.plan !== 'free' ? <ActionBtn title="Remove paid plan" color="red" icon={<CircleMinus className="h-3.5 w-3.5" />} onClick={() => setConfirm({ action: 'revoke-pro', user: u })} /> : <span aria-hidden="true" className="h-11 w-11 shrink-0 xl:h-7 xl:w-7" />}
                       <ActionBtn title={u.role === 'admin' ? 'Demote to User' : 'Promote to Admin'} color={u.role === 'admin' ? 'amber' : 'brand'} disabled={self} disabledReason="You cannot change your own role" icon={u.role === 'admin' ? <ShieldOff className="h-3.5 w-3.5" /> : <ShieldCheck className="h-3.5 w-3.5" />} onClick={() => setConfirm({ action: 'role', user: u })} />
                       <ActionBtn title={u.is_active ? 'Deactivate' : 'Activate'} color="gray" disabled={self} disabledReason="You cannot deactivate your own account" icon={u.is_active ? <UserX className="h-3.5 w-3.5" /> : <UserCheck className="h-3.5 w-3.5" />} onClick={() => setConfirm({ action: 'status', user: u })} />
                       <ActionBtn title="Reset TOTP" color="gray" icon={<RefreshCw className="h-3.5 w-3.5" />} onClick={() => setConfirm({ action: 'totp', user: u })} />

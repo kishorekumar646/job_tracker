@@ -47,10 +47,29 @@ export const PAGE_GUIDES: Record<string, PageGuide> = {
       { target: 'workspace', title: 'Stay in control', text: 'Edit a profile link when it changes or disconnect a platform you no longer use. These links support your tracker setup; they are not permission to submit forms on other websites.' },
     ],
   },
+  '/resume': {
+    title: 'Resume studio', summary: 'Score your resume for ATS, tailor it to a job and download templates.', href: '/resume',
+    steps: [
+      { target: 'page-header', title: 'Know where you stand', text: 'Analyze gives an ATS score out of 100 with a breakdown, keyword match against an optional job description and bullet-by-bullet suggestions.' },
+      { target: 'workspace', title: 'Tailor for every application', text: 'Paste a job description to get a tailored copy: targeted summary, relevant skills and bullets first, and stronger verbs. Missing keywords are only added when you confirm you have them. Download PDF, DOCX or TXT in an ATS-friendly template.' },
+    ],
+  },
+  '/cover-letters': {
+    title: 'Cover letters', summary: 'Generate, edit and download role-specific cover letters.', href: '/cover-letters',
+    steps: [
+      { target: 'workspace', title: 'Write from your real experience', text: 'Pick your uploaded resume or a tailored one, add the role and job description and choose a tone. The letter uses only facts from your resume; edit it before sending.' },
+    ],
+  },
+  '/assistant': {
+    title: 'AI assistant', summary: 'Chat about your resume, keywords, cover letters and interviews.', href: '/assistant',
+    steps: [
+      { target: 'workspace', title: 'A career counsellor on call', text: 'Ask for a resume review, a new summary or a bullet rewrite. The assistant asks short questions first so suggestions fit you. Each message uses one credit from your plan.' },
+    ],
+  },
   '/billing': {
     title: 'Plans & UPI payments', summary: 'Check limits, pay from your phone and follow verification.', href: '/billing',
     steps: [
-      { target: 'page-header', title: 'Choose the access you need', text: 'Review your current plan, usage, Pro price and duration here. Upgrading or extending opens an order with an exact payment amount and an expiry timer.' },
+      { target: 'page-header', title: 'Choose the access you need', text: "Compare Free, Pro and Elite, switch between monthly, 6-month and yearly billing and track this month's AI usage. Choosing a plan opens an order with an exact payment amount and an expiry timer." },
       { target: 'workspace', title: 'Pay, return and wait for confirmation', text: 'On a phone, choose an installed UPI app. On desktop, scan the QR using your phone. Keep the exact amount, return to JobPilot and wait for server verification. Opening a payment app is not payment confirmation. Paid orders provide invoices.' },
     ],
   },

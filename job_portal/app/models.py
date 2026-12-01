@@ -301,6 +301,7 @@ class Order(Base):
     order_ref: Mapped[str] = mapped_column(String, unique=True, index=True)
     user_id: Mapped[int] = mapped_column(Integer, ForeignKey("users.id"), index=True)
     plan_id: Mapped[str] = mapped_column(String, default="pro")
+    cycle: Mapped[str] = mapped_column(String, default="monthly")  # monthly | half_yearly | yearly
     base_amount: Mapped[int] = mapped_column(Integer)
     unique_amount: Mapped[int] = mapped_column(Integer, index=True)
     status: Mapped[str] = mapped_column(String, default="PENDING", index=True)  # PENDING | PAID | EXPIRED | FAILED
@@ -352,3 +353,41 @@ class WebhookLog(Base):
     result: Mapped[str] = mapped_column(String)  # MATCHED | UNMATCHED | IGNORED | DUPLICATE | REJECTED
     order_id: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
+
+
+class UsageEvent(Base):
+    """One use of a metered AI tool (analysis, tailor, cover_letter, chat, rescore)."""
+    __tablename__ = "usage_events"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    user_id: Mapped[int] = mapped_column(Integer, ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    feature: Mapped[str] = mapped_column(String(32), index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, index=True)
+
+
+class CareerDocument(Base):
+    """A tailored resume or cover letter saved by the user."""
+    __tablename__ = "career_documents"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    user_id: Mapped[int] = mapped_column(Integer, ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    kind: Mapped[str] = mapped_column(String(16), index=True)  # resume | cover_letter
+    title: Mapped[str] = mapped_column(String(200))
+    content: Mapped[str] = mapped_column(Text)
+    job_title: Mapped[Optional[str]] = mapped_column(String(200), nullable=True)
+    company: Mapped[Optional[str]] = mapped_column(String(200), nullable=True)
+    job_description: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    job_id: Mapped[Optional[int]] = mapped_column(Integer, ForeignKey("jobs.id", ondelete="SET NULL"), nullable=True)
+    score: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    template: Mapped[str] = mapped_column(String(32), default="classic")
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
+    updated_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+
+
+class ChatMessage(Base):
+    """AI resume assistant conversation, one row per message."""
+    __tablename__ = "chat_messages"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    user_id: Mapped[int] = mapped_column(Integer, ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    role: Mapped[str] = mapped_column(String(16))  # user | assistant
+    content: Mapped[str] = mapped_column(Text)
+    meta: Mapped[Optional[dict]] = mapped_column(JSON, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, index=True)

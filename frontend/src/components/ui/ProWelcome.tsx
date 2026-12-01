@@ -17,8 +17,9 @@ export function ProWelcome() {
   const start = useRef<HTMLButtonElement>(null)
   const claim = useRef<Promise<{ show: boolean }> | null>(null)
   const userId = user?.id
-  const valid = user?.plan === 'pro' && !!user.plan_expires_at && new Date(user.plan_expires_at).getTime() > Date.now()
+  const valid = (user?.plan === 'pro' || user?.plan === 'elite') && !!user?.plan_expires_at && new Date(user!.plan_expires_at!).getTime() > Date.now()
   const pending = user?.pro_welcome_pending
+  const planName = user?.plan === 'elite' ? 'Elite' : 'Pro'
   const close = useCallback(() => { setOpen(false); setReady(false) }, [])
 
   useEffect(() => {
@@ -102,7 +103,7 @@ export function ProWelcome() {
   }, [open, valid])
 
   return (
-    <Modal open={open && valid} title="Congratulations, you're Pro!" onClose={close}>
+    <Modal open={open && valid} title={`Congratulations, you're ${planName}!`} onClose={close}>
       <div ref={content} className="pro-welcome relative isolate overflow-hidden rounded-xl border border-amber-400/25 px-4 py-7 text-center sm:px-7">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
           {Array.from({ length: 20 }, (_, index) => (
@@ -115,11 +116,11 @@ export function ProWelcome() {
           <Sparkles className="absolute -right-2 top-1 h-6 w-6 text-amber-300" />
           <Check className="absolute -bottom-1 right-0 h-7 w-7 rounded-full border border-amber-300/40 bg-gray-900 p-1 text-amber-200" />
         </div>
-        <p className="mb-3 text-[10px] font-semibold uppercase tracking-[.25em] text-amber-200">Welcome to JobPilot Pro</p>
+        <p className="mb-3 text-[10px] font-semibold uppercase tracking-[.25em] text-amber-200">Welcome to JobPilot {planName}</p>
         <h3 className="font-serif text-3xl leading-tight text-gray-50 sm:text-4xl">More possibilities.<br />Your next chapter.</h3>
-        <p className="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-gray-300">Your Pro access is active. Enjoy more daily auto-applies while keeping every opportunity organized.</p>
-        {user?.plan_expires_at && <p className="mt-3 text-xs text-amber-200/80">Pro active until {new Date(user.plan_expires_at).toLocaleDateString()}</p>}
-        <button ref={start} type="button" className="btn-primary mt-7 w-full" onClick={() => { close(); navigate('/auto-apply') }}>Explore Pro<ArrowRight className="h-4 w-4" /></button>
+        <p className="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-gray-300">Your {planName} access is active. Enjoy more AI tailorings, analyses, cover letters and daily auto-applies.</p>
+        {user?.plan_expires_at && <p className="mt-3 text-xs text-amber-200/80">{planName} active until {new Date(user.plan_expires_at).toLocaleDateString()}</p>}
+        <button ref={start} type="button" className="btn-primary mt-7 w-full" onClick={() => { close(); navigate('/resume') }}>Explore {planName}<ArrowRight className="h-4 w-4" /></button>
         <button type="button" className="mt-2 min-h-11 w-full rounded-lg text-xs text-gray-400 hover:text-gray-100" onClick={close}>Continue browsing</button>
       </div>
     </Modal>

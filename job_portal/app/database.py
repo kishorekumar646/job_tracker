@@ -58,8 +58,9 @@ class Settings(BaseSettings):
     # UPI "scan to pay" billing. Payments are confirmed manually by an admin from the bank statement.
     UPI_ID: str = ""
     UPI_PAYEE_NAME: str = "JobPilot"
-    PRO_PRICE_INR: int = 199
-    PRO_DAYS: int = 30
+    # Plan prices live in services/plans.py. First-period discount on Elite (0 disables the promotion).
+    ELITE_INTRO_DISCOUNT_PERCENT: int = 50
+    PRO_DAYS: int = 30  # days granted when an admin grants or extends a plan
     PAYMENT_WEBHOOK_SECRET: str = ""
     ORDER_MINUTES: int = 15
     # Optional bank transfer details shown on checkout next to the UPI QR.
@@ -71,6 +72,14 @@ class Settings(BaseSettings):
     INVOICE_SELLER_ADDRESS: str = ""
     FREE_TOTAL_APPLY_LIMIT: int = 5  # lifetime, per account
     PRO_DAILY_APPLY_LIMIT: int = 50
+
+    # Optional free AI engine: any OpenAI-compatible chat endpoint, e.g. a local Ollama
+    # (AI_BASE_URL=http://localhost:11434/v1, AI_MODEL=llama3.1) or a free-tier hosted model.
+    # Without it, the built-in rule-based engine handles analysis, tailoring, cover letters and chat.
+    AI_BASE_URL: str = ""
+    AI_API_KEY: str = ""
+    AI_MODEL: str = ""
+    AI_TIMEOUT_SECONDS: float = 30.0
 
     model_config = {"env_file": str(_BASE_DIR / ".env"), "env_file_encoding": "utf-8", "extra": "ignore"}
 

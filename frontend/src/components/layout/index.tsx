@@ -1,7 +1,7 @@
 // Author: Kishore Kumar
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { BookOpen, Briefcase, Bot, Github, Globe, Linkedin, LayoutDashboard, Link2, LogOut, Crown, Mail, Menu, MessageSquareHeart, Rocket, Settings, ShieldCheck, Search, X } from 'lucide-react'
+import { BookOpen, Briefcase, Bot, FileText, Github, MessagesSquare, PenLine, Globe, Linkedin, LayoutDashboard, Link2, LogOut, Crown, Mail, Menu, MessageSquareHeart, Rocket, Settings, ShieldCheck, Search, X } from 'lucide-react'
 import { useAuthStore } from '../../store/authStore'
 import Admin from '../../pages/Admin'
 import { PageLoader, type PageLoaderVariant } from '../ui'
@@ -51,6 +51,9 @@ const NAV = [
   { to: '/jobs', label: 'Find jobs', mobileLabel: 'Jobs', icon: Search },
   { to: '/applications', label: 'Applications', mobileLabel: 'Tracker', icon: Briefcase },
   { to: '/auto-apply', label: 'Auto-apply', mobileLabel: 'Auto-apply', icon: Bot },
+  { to: '/resume', label: 'Resume studio', icon: FileText },
+  { to: '/cover-letters', label: 'Cover letters', icon: PenLine },
+  { to: '/assistant', label: 'AI assistant', icon: MessagesSquare },
   { to: '/connections', label: 'Connections', icon: Link2 },
   { to: '/billing', label: 'Plans', icon: Crown },
 ]
@@ -60,7 +63,7 @@ const MOBILE_NAV = NAV.slice(0, 4)
 const PAGE_LOADERS: Record<string, PageLoaderVariant> = {
   '/dashboard': 'dashboard', '/jobs': 'jobs', '/applications': 'applications',
   '/auto-apply': 'auto-apply', '/billing': 'billing', '/connections': 'cards',
-  '/admin': 'table', '/guide': 'cards',
+  '/admin': 'table', '/guide': 'cards', '/resume': 'form', '/cover-letters': 'form', '/assistant': 'form',
 }
 
 function SessionRestore() {
@@ -131,7 +134,8 @@ function useShortcuts() {
 export function AppLayout() {
   const { user, logout } = useAuthStore()
   const displayName = user?.name || user?.email.split('@')[0] || 'User'
-  const isPro = user?.plan === 'pro'
+  const isPro = user?.plan === 'pro' || user?.plan === 'elite'
+  const planLabel = user?.plan === 'elite' ? 'Elite plan' : isPro ? 'Pro plan' : 'Free plan'
   const [open, setOpen] = useState(false)
   const [hover, setHover] = useState(false)
   const [feedbackOpen, setFeedbackOpen] = useState(false)
@@ -240,7 +244,7 @@ export function AppLayout() {
                 <UserAvatar user={user} className="h-7 w-7 text-xs" />
                 <div className="hidden text-left sm:block">
                   <p className="max-w-[8rem] truncate text-xs font-medium leading-tight text-gray-200">{displayName}</p>
-                  <p className={`text-[10px] font-medium leading-tight ${isPro ? 'text-amber-400' : 'text-gray-500'}`}>{isPro ? 'Pro plan' : 'Free plan'}</p>
+                  <p className={`text-[10px] font-medium leading-tight ${isPro ? 'text-amber-400' : 'text-gray-500'}`}>{planLabel}</p>
                 </div>
                 <Settings className="hidden h-3.5 w-3.5 shrink-0 text-gray-600 group-hover:text-gray-400 sm:block" />
               </button>
@@ -256,7 +260,7 @@ export function AppLayout() {
                     </div>
                     <div className="flex items-center justify-between px-4 py-2.5">
                       <span className="text-[10px] text-gray-500">Plan</span>
-                      <span className={`text-[10px] font-semibold ${isPro ? 'text-amber-400' : 'text-gray-300'}`}>{isPro ? 'Pro plan' : 'Free plan'}</span>
+                      <span className={`text-[10px] font-semibold ${isPro ? 'text-amber-400' : 'text-gray-300'}`}>{planLabel}</span>
                     </div>
                     <div className="border-t border-gray-800 px-4 py-2"><p className="text-[10px] text-gray-600">Click to open settings</p></div>
                   </div>

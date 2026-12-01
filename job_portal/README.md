@@ -92,6 +92,30 @@ Runs with older title/company snapshots retain those rows, but clearly mark unre
 IDs, dates, salary and extended details as unavailable. Deleting a tracker entry removes its live
 status/notes from history without deleting its original saved job details.
 
+## AI resume tools (free engine)
+
+Resume studio, Cover letters and AI assistant are metered per plan (see [BILLING.md](BILLING.md)):
+
+- **Analyze** – ATS score out of 100 (contact, sections, length, action verbs, quantified impact, keywords, writing),
+  ATS checks, keyword match against an optional job description and bullet-by-bullet rewrites. Rescoring an edited draft
+  uses a separate allowance.
+- **Tailor** – targeted summary, job-relevant skills and bullets first, weak openers ("responsible for") rewritten.
+  Missing keywords are only added when the user confirms them; facts are never invented. Saved under *My resumes*.
+- **Cover letters** – professional / enthusiastic / concise, from the uploaded or a tailored resume.
+- **Assistant** – chat that asks clarifying questions before drafting summaries or adding metrics to bullets.
+- **Templates** – Classic, Modern, Compact and Executive; single-column PDF, DOCX or TXT downloads.
+
+Everything runs on the built-in rule-based engine at no cost. Optionally point it at any free OpenAI-compatible model
+for more natural prose (summaries, cover letters, chat); it falls back to the rules on any error:
+
+```
+AI_BASE_URL=http://localhost:11434/v1   # e.g. local Ollama
+AI_MODEL=llama3.1
+AI_API_KEY=                             # only if the endpoint needs one
+```
+
+API: `/api/v1/tools/*` (usage, resume, analyze, tailor, cover-letters, documents, templates, render, assistant).
+
 ## Limitations
 
 These platforms offer no public apply API or OAuth for this use case. "Connect" stores your profile

@@ -82,7 +82,8 @@ function AccountCard() {
   const photoInput = useRef<HTMLInputElement>(null)
   if (!user) return null
   const isAdmin = user.role === 'admin'
-  const isPro = user.plan === 'pro'
+  const isPro = user.plan === 'pro' || user.plan === 'elite'
+  const planName = user.plan === 'elite' ? 'Elite' : isPro ? 'Pro' : 'Free'
   const since = user.created_at ? new Date(user.created_at).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : null
 
   const save = async () => {
@@ -131,9 +132,9 @@ function AccountCard() {
         <div className="min-w-0 flex-1">
           <p className="truncate text-sm font-semibold text-gray-100">{user.name ?? '—'}</p>
           <p className="truncate text-xs text-gray-500">{user.email}</p>
-          <span aria-label={`Account plan: ${isPro ? 'Pro' : 'Free'}`} className={`badge mt-2 ${isPro ? 'bg-amber-500/10 text-amber-400 ring-amber-500/30' : 'bg-gray-800 text-gray-300 ring-gray-700'}`}>
+          <span aria-label={`Account plan: ${planName}`} className={`badge mt-2 ${isPro ? 'bg-amber-500/10 text-amber-400 ring-amber-500/30' : 'bg-gray-800 text-gray-300 ring-gray-700'}`}>
             {isPro && <Crown aria-hidden="true" className="h-3 w-3" />}
-            {isPro ? 'Pro plan' : 'Free plan'}
+            {planName} plan
           </span>
           {since && <p className="mt-1 text-[11px] text-gray-500">Member since {since}</p>}
         </div>

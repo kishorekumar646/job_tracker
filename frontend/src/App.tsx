@@ -17,6 +17,9 @@ import Connections from './pages/Connections'
 import Billing from './pages/Billing'
 import Guide from './pages/Guide'
 import Landing from './pages/Landing'
+import ResumeStudio from './pages/ResumeStudio'
+import CoverLetters from './pages/CoverLetters'
+import Assistant from './pages/Assistant'
 
 function ThemeLoader() {
   const email = useAuthStore((s) => s.user?.email)
@@ -83,6 +86,9 @@ export default function App() {
             <Route path="/jobs" element={<Jobs />} />
             <Route path="/applications" element={<Applications />} />
             <Route path="/auto-apply" element={<AutoApply />} />
+            <Route path="/resume" element={<ResumeStudio />} />
+            <Route path="/cover-letters" element={<CoverLetters />} />
+            <Route path="/assistant" element={<Assistant />} />
             <Route path="/admin" element={<AdminRoute />} />
             <Route path="/connections" element={<Connections />} />
             <Route path="/billing" element={<Billing />} />

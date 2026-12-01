@@ -5,7 +5,16 @@ import type {
   WebhookLog,
   Order,
   BillingMe,
+  BillingCycle,
+  CareerDocument,
+  ChatState,
   Checkout,
+  DocumentKind,
+  PlanCatalog,
+  ResumeAnalysis,
+  ResumeTemplate,
+  TailorResult,
+  ToolsUsage,
   Application,
   ApplicationStatus,
   AuthResponse,
@@ -124,7 +133,7 @@ export interface AdminUser {
   email: string
   name: string | null
   role: 'user' | 'admin'
-  plan: 'free' | 'pro'
+  plan: 'free' | 'pro' | 'elite'
   plan_expires_at: string | null
   is_active: boolean
   is_approved: boolean
@@ -215,7 +224,9 @@ export const notificationsApi = {
 
 export const billingApi = {
   me: () => apiClient.get<BillingMe>('/billing/me').then((r) => r.data),
-  createOrder: () => apiClient.post<Checkout>('/billing/orders').then((r) => r.data),
+  plans: () => apiClient.get<PlanCatalog>('/billing/plans').then((r) => r.data),
+  createOrder: (plan: 'pro' | 'elite' = 'pro', cycle: BillingCycle = 'monthly') =>
+    apiClient.post<Checkout>('/billing/orders', { plan, cycle }).then((r) => r.data),
   orders: () => apiClient.get<Order[]>('/billing/orders').then((r) => r.data),
   order: (id: number) => apiClient.get<Order>(`/billing/orders/${id}`).then((r) => r.data),
   submitUtr: (id: number, utr: string) => apiClient.post<Order>(`/billing/orders/${id}/utr`, { utr }).then((r) => r.data),
@@ -265,4 +276,37 @@ export const feedbackApi = {
     }).then((r) => r.data),
   review: (id: number, status: FeedbackRecord['status']) =>
     apiClient.patch<FeedbackRecord>(`/admin/feedback/${id}`, { status }).then((r) => r.data),
+}
+
+function saveBlob(blob: Blob, filename: string) {
+  const url = URL.createObjectURL(blob)
+  const a = document.createElement('a')
+  a.href = url
+  a.download = filename
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
+
+export const toolsApi = {
+  usage: () => apiClient.get<ToolsUsage>('/tools/usage').then((r) => r.data),
+  resume: () => apiClient.get<{ text: string | null; filename: string | null }>('/tools/resume').then((r) => r.data),
+  analyze: (body: { resume_text?: string; job_description?: string; rescore?: boolean }) =>
+    apiClient.post<ResumeAnalysis>('/tools/analyze', body, { timeout: 60_000 }).then((r) => r.data),
+  tailor: (body: { resume_text?: string; job_description?: string; job_id?: number; job_title?: string; company?: string; include_keywords?: string[]; save?: boolean }) =>
+    apiClient.post<TailorResult>('/tools/tailor', body, { timeout: 90_000 }).then((r) => r.data),
+  coverLetter: (body: { job_description?: string; job_id?: number; job_title?: string; company?: string; tone: string; hiring_manager?: string; resume_document_id?: number }) =>
+    apiClient.post<CareerDocument>('/tools/cover-letters', body, { timeout: 90_000 }).then((r) => r.data),
+  documents: (kind?: DocumentKind) => apiClient.get<CareerDocument[]>('/tools/documents', { params: { kind } }).then((r) => r.data),
+  updateDocument: (id: number, body: { title?: string; content?: string; template?: string }) =>
+    apiClient.patch<CareerDocument>(`/tools/documents/${id}`, body).then((r) => r.data),
+  deleteDocument: (id: number) => apiClient.delete(`/tools/documents/${id}`).then((r) => r.data),
+  templates: () => apiClient.get<ResumeTemplate[]>('/tools/templates').then((r) => r.data),
+  download: async (body: { content: string; format: 'pdf' | 'docx' | 'txt'; template: string; kind: DocumentKind; title: string }) => {
+    const res = await apiClient.post('/tools/render', body, { responseType: 'blob', timeout: 60_000 })
+    const name = body.title.replace(/[^A-Za-z0-9._ -]+/g, '').trim().replace(/ /g, '_').slice(0, 80) || 'document'
+    saveBlob(res.data, `${name}.${body.format}`)
+  },
+  chat: () => apiClient.get<ChatState>('/tools/assistant').then((r) => r.data),
+  send: (message: string) => apiClient.post<ChatState>('/tools/assistant/messages', { message }, { timeout: 90_000 }).then((r) => r.data),
+  clearChat: () => apiClient.delete('/tools/assistant').then((r) => r.data),
 }

@@ -541,6 +541,39 @@ class PlanLimits(BaseModel):
     total_auto_apply: Optional[int] = None
 
 
+class CyclePrice(BaseModel):
+    cycle: str
+    label: str  # "month" | "6 months" | "year"
+    days: int
+    price: int  # INR list price for the cycle
+    intro_price: Optional[int] = None  # first-period promotional price
+    per_day: int
+    intro_per_day: Optional[int] = None
+    savings: int  # vs paying monthly for the same period
+
+
+class PlanOffer(BaseModel):
+    id: str
+    name: str
+    tagline: str
+    quotas: dict[str, Optional[int]]
+    highlights: list[str]
+    prices: list[CyclePrice]
+
+
+class PlanCatalog(BaseModel):
+    plans: list[PlanOffer]
+    feature_labels: dict[str, str]
+    intro_discount_percent: int
+
+
+class FeatureUsage(BaseModel):
+    feature: str
+    label: str
+    used: int
+    limit: Optional[int] = None  # None = unlimited
+
+
 class BillingMe(BaseModel):
     plan: str
     plan_expires_at: Optional[UTCDateTime] = None
@@ -553,6 +586,14 @@ class BillingMe(BaseModel):
     lifetime_used: int
     lifetime_limit: Optional[int] = None
     upi_configured: bool
+    usage: list[FeatureUsage] = []
+    usage_resets_at: Optional[UTCDateTime] = None
+    elite_intro_eligible: bool = False
+
+
+class CheckoutRequest(BaseModel):
+    plan: Literal["pro", "elite"] = "pro"
+    cycle: Literal["monthly", "half_yearly", "yearly"] = "monthly"
 
 
 class OrderOut(BaseModel):
@@ -560,6 +601,7 @@ class OrderOut(BaseModel):
     id: int
     order_ref: str
     plan_id: str
+    cycle: str = "monthly"
     base_amount: int  # paise
     unique_amount: int  # paise
     status: str
@@ -599,3 +641,107 @@ class WebhookLogOut(BaseModel):
     result: str
     order_id: Optional[int] = None
     created_at: UTCDateTime
+
+
+# ---------- AI resume tools ----------
+
+class AnalyzeRequest(BaseModel):
+    resume_text: Optional[str] = Field(None, max_length=60_000)  # default: the uploaded resume
+    job_description: Optional[str] = Field(None, max_length=20_000)
+    rescore: bool = False  # re-check an edited draft (counts against "rescore", not "analysis")
+
+
+class TailorRequest(BaseModel):
+    resume_text: Optional[str] = Field(None, max_length=60_000)
+    job_description: Optional[str] = Field(None, max_length=20_000)
+    job_id: Optional[int] = None  # fill title / company / description from a saved job
+    job_title: Optional[str] = Field(None, max_length=200)
+    company: Optional[str] = Field(None, max_length=200)
+    include_keywords: list[str] = Field(default_factory=list, max_length=30)
+    save: bool = True
+
+
+class CoverLetterRequest(BaseModel):
+    job_description: Optional[str] = Field(None, max_length=20_000)
+    job_id: Optional[int] = None
+    job_title: Optional[str] = Field(None, max_length=200)
+    company: Optional[str] = Field(None, max_length=200)
+    tone: Literal["professional", "enthusiastic", "concise"] = "professional"
+    hiring_manager: Optional[str] = Field(None, max_length=120)
+    resume_document_id: Optional[int] = None  # write from a tailored resume instead of the uploaded one
+
+
+class DocumentOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    kind: str
+    title: str
+    content: str
+    job_title: Optional[str] = None
+    company: Optional[str] = None
+    job_id: Optional[int] = None
+    score: Optional[int] = None
+    template: str = "classic"
+    created_at: UTCDateTime
+    updated_at: UTCDateTime
+
+
+class DocumentUpdate(BaseModel):
+    title: Optional[str] = Field(None, min_length=1, max_length=200)
+    content: Optional[str] = Field(None, min_length=1, max_length=60_000)
+    template: Optional[str] = Field(None, max_length=32)
+
+
+class TailorResult(BaseModel):
+    content: str
+    summary: str
+    changes: list[str]
+    matched_keywords: list[str]
+    missing_keywords: list[str]
+    score_before: int
+    score_after: int
+    analysis: dict
+    document: Optional[DocumentOut] = None
+
+
+class RenderRequest(BaseModel):
+    content: str = Field(..., min_length=1, max_length=60_000)
+    format: Literal["pdf", "docx", "txt"] = "pdf"
+    template: str = "classic"
+    kind: Literal["resume", "cover_letter"] = "resume"
+    title: str = Field("Resume", max_length=200)
+
+
+class TemplateOut(BaseModel):
+    id: str
+    name: str
+    description: str
+    accent: str
+
+
+class ChatIn(BaseModel):
+    message: str = Field(..., min_length=1, max_length=8_000)
+
+
+class ChatMessageOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    role: str
+    content: str
+    created_at: UTCDateTime
+
+
+class ChatState(BaseModel):
+    messages: list[ChatMessageOut]
+    suggestions: list[str]
+    used: int
+    limit: Optional[int] = None
+    ai_model: bool  # True when an external free model is configured
+
+
+class ToolsUsage(BaseModel):
+    plan: str
+    usage: list[FeatureUsage]
+    resets_at: UTCDateTime
+    has_resume: bool
+    ai_model: bool

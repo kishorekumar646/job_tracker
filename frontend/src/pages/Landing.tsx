@@ -3,9 +3,11 @@ import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   ArrowDown, ArrowRight, ArrowUpRight, BarChart3, Bell, Briefcase, CalendarDays,
-  Check, ChevronDown, CircleDot, FileText, Fingerprint, Layers3, LayoutDashboard,
-  LockKeyhole, Mail, Menu, Search, ShieldCheck, Smartphone, Sparkles, X,
+  Check, ChevronDown, CircleDot, FileSearch, FileText, Fingerprint, Gem, Layers3, LayoutDashboard, LayoutTemplate,
+  LockKeyhole, Mail, Menu, MessagesSquare, PenLine, Search, ShieldCheck, Smartphone, Sparkles, Wand2, X,
 } from 'lucide-react'
+import { billingApi } from '../api'
+import type { BillingCycle, PlanCatalog } from '../types'
 import { DEVELOPER_LINKS, Logo } from '../components/layout'
 import { AppInstall } from '../components/ui/AppInstall'
 import { useAuthStore } from '../store/authStore'
@@ -21,11 +23,14 @@ const NAVIGATION = [
 ]
 
 const FEATURES = [
-  { icon: Layers3, number: '01', title: 'Everything in its right place.', text: 'Roles, stages, interviews and offers. A considered home for every moving part of your job search.', className: 'landing-feature-wide' },
-  { icon: Search, number: '02', title: 'Find your kind of opportunity.', text: 'Import live listings and compare resume-based match scores. Spend your attention where it belongs.' },
-  { icon: FileText, number: '03', title: 'Make your experience count.', text: 'Upload your resume, review extracted skills and shape the preferences behind your matches.' },
-  { icon: BarChart3, number: '04', title: 'See the bigger picture.', text: 'Turn application activity into a clear view of your momentum. Know what is moving, and what needs a nudge.' },
-  { icon: Smartphone, number: '05', title: 'A workspace that goes with you.', text: 'A compact mobile experience, with web-app installation where supported. The same account, wherever you work.' },
+  { icon: Layers3, number: '01', title: 'Everything in its right place.', text: 'Roles, stages, interviews and offers. A considered home for every moving part of your job search, with tailored documents beside each application.', className: 'landing-feature-wide' },
+  { icon: FileSearch, number: '02', title: 'Resume analysis & ATS score.', text: 'A clear score out of 100 with ATS checks, missing keywords, content gaps and bullet-by-bullet fixes that move you closer to recruiter-ready.' },
+  { icon: Wand2, number: '03', title: 'Tailor to any job in seconds.', text: 'Paste a job description. Your summary, skills and most relevant achievements are reordered and sharpened for that role, without inventing a thing.' },
+  { icon: MessagesSquare, number: '04', title: 'An AI resume assistant.', text: 'Chat like you would with a career counsellor. It asks a few questions first, then gives specific, context-aware suggestions.' },
+  { icon: PenLine, number: '05', title: 'Cover letters that fit the role.', text: 'Generate a focused cover letter from your resume and the job description, in the tone you choose, then edit and download it.' },
+  { icon: LayoutTemplate, number: '06', title: 'ATS-friendly templates.', text: 'Clean single-column layouts built for recruiter scanning and applicant tracking systems. Download as PDF, DOCX or text.' },
+  { icon: Search, number: '07', title: 'Find your kind of opportunity.', text: 'Import live listings, compare resume-based match scores and tailor your resume for a job straight from its card.' },
+  { icon: BarChart3, number: '08', title: 'See the bigger picture.', text: 'Turn application activity into a clear view of your momentum. Know what is moving, and what needs a nudge.' },
 ]
 
 const WORKFLOW = [
@@ -46,7 +51,9 @@ const FAQS = [
   { q: 'How do I get started?', a: 'Sign up with a Gmail address, add JobPilot to your authenticator app and enter its 6-digit code. Then add your resume and preferences. Verify your email in Profile before connecting accounts or using auto-apply.' },
   { q: 'Can I use JobPilot on my phone?', a: 'Yes. The workspace adapts to mobile screens and can be installed as a web app where supported. Optional passkeys can use Face ID, fingerprint or your device PIN. Your device chooses the verification method.' },
   { q: 'Do I have to install it, and can I remove it?', a: 'Installation is optional: the website works without it. JobPilot installs through your browser, without an APK download. Remove it using your device app settings or browser app menu. Uninstalling does not delete your account or server-held data; contact the developer for account or data requests. Review the privacy and device-access details beside Install App before installing.' },
-  { q: 'Is there a free plan?', a: 'Yes. Start with the free plan and its included limits. Your Plans page shows the current Pro price, access duration and usage limits before you decide to upgrade. Pro payments use UPI with server-side verification.' },
+  { q: 'What can the AI resume tools do?', a: 'Resume studio scores your resume for ATS, checks keyword match against a job description and suggests bullet rewrites. Tailoring creates a role-specific copy; cover letters and the chat assistant use the same resume. Missing skills are only added when you confirm you have them.' },
+  { q: 'Do I need an AI subscription or API key?', a: 'No. JobPilot ships with a free built-in resume engine. Administrators can optionally connect a free OpenAI-compatible model, such as a self-hosted one, for more natural wording.' },
+  { q: 'Is there a free plan?', a: 'Yes. Free includes 3 tailorings, 3 resume analyses and 3 cover letters every month, plus limited AI chat. Pro (from ₹499/month) and Elite (unlimited AI tools) are paid with UPI and verified on the server. Plans do not auto-renew.' },
   { q: 'How fresh are the job listings?', a: 'Visible pages refresh saved data every 30 seconds. Fetch live jobs imports new external listings; eligible scheduled auto-apply runs can also import jobs. Background schedules depend on server availability and can pause on sleeping free hosting.' },
 ]
 
@@ -109,6 +116,50 @@ function WorkspacePreview() {
       <div className="landing-float-note landing-float-note-bottom" aria-hidden="true"><span className="landing-note-icon"><CalendarDays size={15} /></span><div><strong>Your next move, in view.</strong><span>Interviews, notes & offers</span></div><Check size={14} /></div>
       <p className="landing-preview-caption">An illustrative workspace. Not live jobs or account results.</p>
     </div>
+  )
+}
+
+const LANDING_CYCLES: { id: BillingCycle; label: string }[] = [
+  { id: 'monthly', label: 'Monthly' }, { id: 'half_yearly', label: '6 Months' }, { id: 'yearly', label: 'Yearly' },
+]
+
+function LandingPlans({ signedIn }: { signedIn: boolean }) {
+  const [catalog, setCatalog] = useState<PlanCatalog | null>(null)
+  const [failed, setFailed] = useState(false)
+  const [cycle, setCycle] = useState<BillingCycle>('yearly')
+  useEffect(() => { billingApi.plans().then(setCatalog).catch(() => setFailed(true)) }, [])
+  const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`
+  if (!catalog) return <p className="landing-plan-note">{failed ? 'Plans are shown on the Plans page after you sign in.' : 'Loading plans…'}</p>
+  return (
+    <>
+      <div className="landing-cycle-toggle" role="tablist" aria-label="Billing period">
+        {LANDING_CYCLES.map((c) => <button key={c.id} type="button" role="tab" aria-selected={cycle === c.id} onClick={() => setCycle(c.id)}>{c.label}{c.id === 'yearly' && <span>BEST VALUE</span>}</button>)}
+      </div>
+      <div className="landing-plans landing-plans-three">
+        {catalog.plans.map((plan) => {
+          const price = plan.prices.find((p) => p.cycle === cycle)
+          const intro = price?.intro_price != null
+          return (
+            <article key={plan.id} className={`landing-plan ${plan.id === 'elite' ? 'landing-plan-pro' : ''}`}>
+              {plan.id === 'elite' && intro && <span className="landing-plan-badge"><Sparkles size={12} />{catalog.intro_discount_percent}% OFF YOUR FIRST {price!.label.toUpperCase()}</span>}
+              {plan.id === 'pro' && <span className="landing-plan-badge"><Check size={12} />MOST POPULAR</span>}
+              <p className="landing-micro">{plan.id === 'free' ? 'A THOUGHTFUL START' : plan.id === 'pro' ? 'EVERYTHING TO GET HIRED' : 'FOR SERIOUS JOB SEEKERS'}</p>
+              <h3>{plan.id === 'elite' && <Gem size={22} />} {plan.name}</h3>
+              <p>{plan.tagline}</p>
+              {price ? (
+                <div className="landing-plan-price">
+                  <strong>{intro && <s>{inr(price.per_day)}</s>}{inr(intro ? price.intro_per_day! : price.per_day)}<small>/day</small></strong>
+                  <span>{intro ? `${inr(price.intro_price!)} for your first ${price.label}, then ${inr(price.price)} every ${price.label}` : `Billed ${inr(price.price)} every ${price.label}`}</span>
+                  {(intro || price.savings > 0) && <em>Save {inr(intro ? price.price - price.intro_price! : price.savings)}</em>}
+                </div>
+              ) : <div className="landing-plan-price"><strong>₹0</strong><span>Free forever</span></div>}
+              <ul>{plan.highlights.map((item) => <li key={item}><Check size={15} />{item}</li>)}</ul>
+              <Link to={signedIn ? '/billing' : '/signup'} className="landing-button">{plan.id === 'free' ? (signedIn ? 'View your plan' : 'Get started free') : `Get ${plan.name}`}<ArrowUpRight size={16} /></Link>
+            </article>
+          )
+        })}
+      </div>
+    </>
   )
 }
 
@@ -181,7 +232,7 @@ export default function Landing() {
           <div className="landing-hero-footnote"><span>LESS TAB CHAOS. MORE POSSIBILITY.</span><a href="#features" aria-label="Explore features"><ArrowDown size={16} /></a><span>YOUR CAREER. YOUR DIRECTION.</span></div>
         </section>
 
-        <div className="landing-capability-strip"><div className="landing-container"><span>A MORE CONSIDERED WAY TO SEARCH</span><p><Briefcase size={15} />Applications</p><p><Search size={15} />Resume-based matching</p><p><CalendarDays size={15} />Interviews & offers</p><p><Smartphone size={15} />Mobile-ready</p></div></div>
+        <div className="landing-capability-strip"><div className="landing-container"><span>A MORE CONSIDERED WAY TO SEARCH</span><p><Briefcase size={15} />Applications</p><p><Wand2 size={15} />AI resume tailoring</p><p><FileSearch size={15} />ATS score</p><p><CalendarDays size={15} />Interviews & offers</p><p><Smartphone size={15} />Mobile-ready</p></div></div>
 
         <section id="features" className="landing-section landing-container">
           <div className="landing-section-heading" data-reveal><p className="landing-eyebrow">01 / THE DETAILS MAKE THE DIFFERENCE</p><h2>Less to juggle.<br /><em>More room to move.</em></h2><p>A purposeful set of tools for the part of your career that comes next. Nothing noisy. Nothing scattered.</p></div>
@@ -191,7 +242,7 @@ export default function Landing() {
                 <div className="landing-feature-top"><span className="landing-feature-icon"><Icon size={21} aria-hidden="true" /></span><span>{number}</span></div>
                 <h3>{title}</h3><p>{text}</p>
                 {number === '01' && <div className="landing-stage-flow" aria-label="Track stages from To apply to Offer">{['To apply', 'Applied', 'Interview', 'Offer'].map((stage, i) => <span key={stage}><i className={`landing-flow-dot landing-flow-dot-${i}`} />{stage}{i < 3 && <ArrowRight size={12} aria-hidden="true" />}</span>)}</div>}
-                {number === '04' && <div className="landing-mini-bars" aria-hidden="true">{[32, 54, 41, 70, 56, 83, 96, 78, 100].map((height, i) => <i key={i} style={{ height: `${height}%` }} />)}</div>}
+                {number === '08' && <div className="landing-mini-bars" aria-hidden="true">{[32, 54, 41, 70, 56, 83, 96, 78, 100].map((height, i) => <i key={i} style={{ height: `${height}%` }} />)}</div>}
               </article>
             ))}
           </div>
@@ -226,12 +277,9 @@ export default function Landing() {
         </section>
 
         <section id="plans" className="landing-section landing-container">
-          <div className="landing-section-heading landing-heading-centered" data-reveal><p className="landing-eyebrow">05 / ROOM TO FIND YOUR RHYTHM</p><h2>Start with focus.<br /><em>Grow at your pace.</em></h2><p>No card needed to begin. Your workspace shows current pricing, duration and usage limits before any upgrade.</p></div>
-          <div className="landing-plans">
-            <article className="landing-plan" data-reveal><p className="landing-micro">A THOUGHTFUL START</p><h3>Free</h3><p>A clear home for your next move.</p><ul>{['Application tracking and stages', 'Resume profile and job preferences', 'Live job discovery and matching', 'Included auto-apply tracker usage', 'Mobile-friendly workspace'].map((item) => <li key={item}><Check size={15} />{item}</li>)}</ul><Link to={destination} className="landing-button landing-button-outline">{user ? 'Open your workspace' : 'Begin for free'}<ArrowUpRight size={16} /></Link></article>
-            <article className="landing-plan landing-plan-pro" data-reveal><span className="landing-plan-badge"><Sparkles size={12} />FOR A MORE ACTIVE SEARCH</span><p className="landing-micro">MORE SPACE TO MOVE</p><h3>Pro<span>At your pace.</span></h3><p>More eligible usage when you need it.</p><ul>{['Everything in your free workspace', 'Higher auto-apply tracker allowance', 'Time-limited Pro access', 'UPI checkout with bank-credit verification', 'Plan expiry and downloadable paid invoices'].map((item) => <li key={item}><Check size={15} />{item}</li>)}</ul><Link to={user ? '/billing' : '/signup'} className="landing-button">{user ? 'View your plan options' : 'Create an account to explore'}<ArrowUpRight size={16} /></Link></article>
-          </div>
-          <p className="landing-plan-note">Auto-apply adds tracker entries, not external submissions. Background schedules depend on server availability.</p>
+          <div className="landing-section-heading landing-heading-centered" data-reveal><p className="landing-eyebrow">05 / CHOOSE YOUR PACE</p><h2>Start free.<br /><em>Upgrade when you are ready.</em></h2><p>From a free resume toolkit to unlimited AI tools. No card needed to begin, and no automatic renewals.</p></div>
+          <LandingPlans signedIn={!!user} />
+          <p className="landing-plan-note">Prices in INR. Usage limits reset on the 1st of each month. Auto-apply adds tracker entries, not external submissions.</p>
         </section>
 
         <section id="questions" className="landing-section landing-container landing-faq-section">
