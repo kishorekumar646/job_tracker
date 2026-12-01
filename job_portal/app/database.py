@@ -21,7 +21,8 @@ class Settings(BaseSettings):
     # For hosts that sleep (Render Free): an outside scheduler (GitHub Actions, cron-job.org...) calls
     # POST /api/v1/auto-apply/sweep with header X-Cron-Secret. Empty CRON_SECRET disables that endpoint.
     CRON_SECRET: str = ""
-    AUTO_APPLY_EXTERNAL_MINUTES: int = 60  # how often that outside scheduler runs; shown to users on the Auto-apply page
+    AUTO_APPLY_EXTERNAL_MINUTES: int = 4320  # roughly how often that outside scheduler runs (3 days); shown on the Auto-apply page
+    AUTO_APPLY_CRON: str = "0 0 */3 * *"      # the schedule in .github/workflows/auto-apply.yml (UTC); used to show the next check time
     CORS_ORIGINS: str = "http://localhost:5173,http://localhost:5174"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = Field(default=30, gt=0)
     REFRESH_TOKEN_EXPIRE_MINUTES: int = Field(default=60 * 24 * 7, gt=0)

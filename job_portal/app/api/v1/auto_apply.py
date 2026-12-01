@@ -42,11 +42,16 @@ async def auto_apply_status(request: Request, user: User = Depends(get_current_u
     interval = settings.AUTO_APPLY_INTERVAL_MINUTES or (settings.AUTO_APPLY_EXTERNAL_MINUTES if settings.CRON_SECRET else 0)
     running = getattr(request.app.state, "auto_apply_sweep_running", False)
     next_check = getattr(request.app.state, "auto_apply_next_check_at", None)
+    external = not settings.AUTO_APPLY_INTERVAL_MINUTES and bool(settings.CRON_SECRET)
     if next_check is None and interval and not running:
-        # The server may have just woken up (Render Free): work the next check out from the last scheduled sweep.
-        started = await db.scalar(select(AutoApplyRun.started_at).where(AutoApplyRun.trigger == "scheduled").order_by(AutoApplyRun.id.desc()).limit(1))
-        if started:
-            next_check = started.replace(tzinfo=timezone.utc) + timedelta(minutes=interval)
+        if external:
+            # An outside scheduler (GitHub Actions) wakes the server, so the next time is known from its schedule even
+            # when this process has just woken up or has never swept.
+            next_check = next_external_check()
+        else:
+            started = await db.scalar(select(AutoApplyRun.started_at).where(AutoApplyRun.trigger == "scheduled").order_by(AutoApplyRun.id.desc()).limit(1))
+            if started:
+                next_check = started.replace(tzinfo=timezone.utc) + timedelta(minutes=interval)
     return AutoApplyStatus(
         enabled=bool(prefs and prefs.auto_apply_enabled),
         ready=not blockers, blockers=blockers, connected_platforms=platforms,
@@ -62,6 +67,50 @@ async def auto_apply_status(request: Request, user: User = Depends(get_current_u
 
 
 _sweep_lock = asyncio.Lock()
+
+
+def _cron_field(spec: str, lo: int, hi: int) -> set[int]:
+    values: set[int] = set()
+    for part in spec.split(","):
+        step = 1
+        if "/" in part:
+            part, raw = part.split("/", 1)
+            step = int(raw)
+        if part in ("*", ""):
+            first, last = lo, hi
+        elif "-" in part:
+            first, last = (int(x) for x in part.split("-", 1))
+        else:
+            first = last = int(part)
+            if step > 1:
+                last = hi
+        values.update(v for v in range(first, last + 1, step) if lo <= v <= hi)
+    return values
+
+
+def next_external_check(now: datetime | None = None) -> datetime:
+    """When the outside scheduler fires next, read from AUTO_APPLY_CRON (minute, hour and day-of-month fields; month and
+    weekday must be "*"). Falls back to now + AUTO_APPLY_EXTERNAL_MINUTES if the cron cannot be read. GitHub may start a
+    run a little late."""
+    now = now or datetime.now(timezone.utc)
+    fallback = now + timedelta(minutes=settings.AUTO_APPLY_EXTERNAL_MINUTES)
+    try:
+        minute, hour, dom, month, dow = settings.AUTO_APPLY_CRON.split()
+        if month != "*" or dow != "*":
+            return fallback
+        minutes, hours, days = _cron_field(minute, 0, 59), _cron_field(hour, 0, 23), _cron_field(dom, 1, 31)
+        for offset in range(0, 400):
+            day = (now + timedelta(days=offset)).replace(hour=0, minute=0, second=0, microsecond=0)
+            if day.day not in days:
+                continue
+            for h in sorted(hours):
+                for m in sorted(minutes):
+                    slot = day.replace(hour=h, minute=m)
+                    if slot > now:
+                        return slot
+    except (ValueError, TypeError):
+        pass
+    return fallback
 
 
 @router.post("/sweep")
@@ -81,7 +130,7 @@ async def scheduled_sweep(request: Request, x_cron_secret: str = Header("", alia
             applied = await sweep_all_users()
         finally:
             state.auto_apply_sweep_running = False
-            state.auto_apply_next_check_at = datetime.now(timezone.utc) + timedelta(minutes=settings.AUTO_APPLY_EXTERNAL_MINUTES)
+            state.auto_apply_next_check_at = next_external_check()
     return {"status": "done", "applied": applied}
 
 

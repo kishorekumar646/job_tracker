@@ -41,14 +41,14 @@ Moving the frontend to Vercel does **not** make scheduled auto-apply work: the o
 and that process is asleep after 15 idle minutes. Instead an outside scheduler wakes the API and starts the sweep.
 
 1. In Render → Environment, copy the generated value of `CRON_SECRET` (the blueprint creates it).
-   `AUTO_APPLY_INTERVAL_MINUTES` stays `0`; `AUTO_APPLY_EXTERNAL_MINUTES` (default `60`) is what the Auto-apply page shows.
+   `AUTO_APPLY_INTERVAL_MINUTES` stays `0`; `AUTO_APPLY_EXTERNAL_MINUTES` (default `4320`, about 3 days) and `AUTO_APPLY_CRON` (default `0 0 */3 * *`) drive what the Auto-apply page shows; keep the cron identical to the workflow's.
 2. In GitHub → Settings → Secrets and variables → Actions add:
    `API_URL` = your **Render** URL (not Vercel) and `CRON_SECRET` = the value you copied.
-3. `.github/workflows/auto-apply.yml` now runs hourly: it waits up to about 3 minutes for Render to wake, then calls
+3. `.github/workflows/auto-apply.yml` now runs on `0 0 */3 * *` (00:00 UTC on days 1, 4, 7 ... 31 of each month, so about every 3 days; the gap is 1 day at month end): it waits up to about 3 minutes for Render to wake, then calls
    `POST /api/v1/auto-apply/sweep`. Run it once by hand from the **Actions** tab to confirm (green run = working).
 
 Notes: GitHub may delay scheduled runs and pauses them on repositories with no activity for 60 days. Private repos get
-2,000 free Actions minutes a month; an hourly run uses roughly 1-2 minutes each. Each user still only needs to switch on
+2,000 free Actions minutes a month; each run uses roughly 1-2 minutes, so this costs only a few minutes a month. Each user still only needs to switch on
 "Enable automatic runs" and finish setup on the Auto-apply page; daily limits and the Free plan's 5 total auto-applies apply.
 
 Alternative: ping `/api/v1/ping` every 10 minutes from a free monitor (e.g. UptimeRobot) so the service never sleeps, and

@@ -65,3 +65,42 @@ async def test_next_check_time_survives_a_server_restart(client, user, monkeypat
     app.state.auto_apply_next_check_at = None  # simulate the process having been asleep and restarted
     status = (await client.get("/api/v1/auto-apply/status")).json()
     assert status["next_scheduled_at"], "next check must be derived from the last scheduled sweep"
+
+
+@pytest.mark.asyncio
+async def test_next_check_is_known_before_any_sweep_has_run(client, user, monkeypatch):
+    """Production showed "No active scheduler time is available" until the first sweep finished."""
+    monkeypatch.setattr(settings, "CRON_SECRET", "s3cret-value")
+    monkeypatch.setattr(settings, "AUTO_APPLY_EXTERNAL_MINUTES", 60)
+    monkeypatch.setattr(settings, "AUTO_APPLY_INTERVAL_MINUTES", 0)
+    from app.main import app
+    app.state.auto_apply_next_check_at = None
+    status = (await client.get("/api/v1/auto-apply/status")).json()
+    assert status["schedule_interval_minutes"] == 60 and status["next_scheduled_at"]
+
+
+def test_next_check_follows_the_workflow_cron(monkeypatch):
+    from datetime import datetime, timezone
+    from app.api.v1.auto_apply import next_external_check
+    at = lambda d, h, m: datetime(2026, 12, d, h, m, 30, tzinfo=timezone.utc)  # noqa: E731
+    utc = lambda d, h, m: datetime(2026, 12, d, h, m, tzinfo=timezone.utc)  # noqa: E731
+    monkeypatch.setattr(settings, "AUTO_APPLY_CRON", "0 0 */3 * *")  # 00:00 on days 1, 4, 7 ... 31
+    assert next_external_check(at(1, 10, 5)) == utc(4, 0, 0)
+    assert next_external_check(at(4, 0, 0)) == utc(7, 0, 0)       # exactly on a slot -> the next one
+    assert next_external_check(at(30, 12, 0)) == utc(31, 0, 0)
+    assert next_external_check(at(31, 5, 0)) == datetime(2027, 1, 1, tzinfo=timezone.utc)  # month rolls over
+    monkeypatch.setattr(settings, "AUTO_APPLY_CRON", "17 * * * *")
+    assert next_external_check(at(1, 10, 5)) == utc(1, 10, 17)
+    assert next_external_check(at(1, 10, 17)) == utc(1, 11, 17)
+    monkeypatch.setattr(settings, "AUTO_APPLY_CRON", "0 */3 * * *")
+    assert next_external_check(at(1, 10, 5)) == utc(1, 12, 0)
+
+
+def test_unreadable_cron_falls_back_to_the_interval(monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from app.api.v1.auto_apply import next_external_check
+    monkeypatch.setattr(settings, "AUTO_APPLY_EXTERNAL_MINUTES", 4320)
+    now = datetime(2026, 12, 1, 10, 0, tzinfo=timezone.utc)
+    for bad in ("not a cron", "0 0 * 6 *", "0 0 * * 1"):
+        monkeypatch.setattr(settings, "AUTO_APPLY_CRON", bad)
+        assert next_external_check(now) == now + timedelta(minutes=4320)

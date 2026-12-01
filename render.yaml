@@ -23,7 +23,9 @@ services:
       - key: CRON_SECRET
         generateValue: true
       - key: AUTO_APPLY_EXTERNAL_MINUTES
-        value: "60"
+        value: "4320"         # about every 3 days; shown on the Auto-apply page
+      - key: AUTO_APPLY_CRON
+        value: "0 0 */3 * *"  # must be identical to the cron in .github/workflows/auto-apply.yml (UTC)
       - key: ACCESS_TOKEN_EXPIRE_MINUTES
         value: "30"
       - key: REFRESH_TOKEN_EXPIRE_DAYS

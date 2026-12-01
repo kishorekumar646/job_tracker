@@ -7,7 +7,7 @@ name: Scheduled auto-apply
 
 on:
   schedule:
-    - cron: "17 * * * *"   # hourly. GitHub may delay runs; 5 minutes is the shortest allowed interval.
+    - cron: "0 0 */3 * *"   # 00:00 UTC on days 1, 4, 7 ... 31 of each month (about every 3 days). Keep AUTO_APPLY_CRON in render.yaml identical.
   workflow_dispatch: {}
 
 concurrency:

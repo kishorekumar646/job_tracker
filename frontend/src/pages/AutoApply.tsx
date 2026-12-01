@@ -222,8 +222,8 @@ export default function AutoApply() {
   }
 
   const serverScheduled = status.schedule_interval_minutes > 0
-  const intervalUnit = status.schedule_interval_minutes % 60 === 0 ? 'hour' : 'minute'
-  const interval = intervalUnit === 'hour' ? status.schedule_interval_minutes / 60 : status.schedule_interval_minutes
+  const intervalUnit = status.schedule_interval_minutes % 1440 === 0 ? 'day' : status.schedule_interval_minutes % 60 === 0 ? 'hour' : 'minute'
+  const interval = intervalUnit === 'day' ? status.schedule_interval_minutes / 1440 : intervalUnit === 'hour' ? status.schedule_interval_minutes / 60 : status.schedule_interval_minutes
   const nextCheck = status.next_scheduled_at ? new Date(status.next_scheduled_at) : null
   const scheduleState = !serverScheduled ? 'Server scheduling off' : !prefs.auto_apply_enabled ? 'Paused'
     : !status.ready ? 'Setup required' : status.scheduled_sweep_running ? 'Checking accounts' : nextCheck ? 'Enabled' : 'Scheduler unavailable'
