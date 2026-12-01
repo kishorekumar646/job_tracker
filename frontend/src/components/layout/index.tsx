@@ -229,6 +229,10 @@ export function AppLayout() {
           <CircleHelp className="h-[18px] w-[18px] flex-shrink-0" />
           {!compact && 'Help & Support'}
         </NavLink>
+        <button type="button" aria-label="Log out" title={compact ? 'Log out' : undefined} onClick={doLogout} className={`mt-1 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-red-400 transition-colors hover:bg-red-500/10 ${compact ? 'justify-center px-0' : ''}`}>
+          <LogOut className="h-[18px] w-[18px] flex-shrink-0" />
+          {!compact && 'Log out'}
+        </button>
         {!compact && <p className="mt-2 px-3 text-[10px] leading-relaxed text-gray-500">Built by <span className="text-brand-300">Kishore Kumar</span></p>}
       </footer>
     </aside>
