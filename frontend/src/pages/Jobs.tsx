@@ -1,6 +1,6 @@
 // Author: Kishore Kumar
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowRight, Bookmark, Bot, Building2, CheckCircle2, ExternalLink, FileText, MapPin, Plus, RefreshCw, Search, Sparkles, Trash2, Wallet, Wand2 } from 'lucide-react'
 import { applicationsApi, jobsApi, preferencesApi, toolsApi, type JobFilters } from '../api'
 import { useSettingsStore } from '../store/settingsStore'
@@ -129,6 +129,17 @@ export default function Jobs() {
       toast.error(errorMessage(e))
     }
   }
+
+  const [params] = useSearchParams()
+  const urlQuery = params.get('q') ?? ''
+  // The top-bar search sends people here with ?q=python developer in Pune
+  useEffect(() => {
+    if (!urlQuery.trim()) return
+    const m = urlQuery.trim().match(/^(.*?)\s+(?:in|near|around|at)\s+(.+)$/i)
+    setQuery(urlQuery)
+    setSearch((m ? m[1] : urlQuery).replace(/\b(jobs?|roles?|positions?|openings?)\b/gi, '').replace(/\s+/g, ' ').trim())
+    setLocation(m ? m[2].trim() : '')
+  }, [urlQuery])
 
   const runQuery = (e?: FormEvent) => {
     e?.preventDefault()

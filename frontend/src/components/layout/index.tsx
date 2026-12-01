@@ -48,12 +48,12 @@ export const DEVELOPER_LINKS = [
 
 // Same six workspace tabs as the Jobsuit builder: Dashboard, My Resumes, Resume Library, AI Job Search, Cover Letters, My Jobs.
 const NAV = [
-  { to: '/dashboard', label: 'Dashboard', mobileLabel: 'Dashboard', icon: LayoutDashboard },
-  { to: '/resume', label: 'My Resumes', mobileLabel: 'Resumes', icon: FileText },
-  { to: '/resume-library', label: 'Resume Library', mobileLabel: 'Library', icon: Library },
-  { to: '/jobs', label: 'AI Job Search', mobileLabel: 'Search', icon: Search },
-  { to: '/cover-letters', label: 'Cover Letters', mobileLabel: 'Letters', icon: Mail },
-  { to: '/applications', label: 'My Jobs', mobileLabel: 'My Jobs', icon: Briefcase },
+  { to: '/dashboard', label: 'Dashboard', sub: 'Overview', mobileLabel: 'Dashboard', icon: LayoutDashboard },
+  { to: '/resume', label: 'My Resumes', sub: 'Documents', mobileLabel: 'Resumes', icon: FileText },
+  { to: '/resume-library', label: 'Resume Library', sub: 'Samples', mobileLabel: 'Library', icon: Library },
+  { to: '/jobs', label: 'AI Job Search', sub: 'Discovery', mobileLabel: 'Search', icon: Search },
+  { to: '/cover-letters', label: 'Cover Letters', sub: 'Writing', mobileLabel: 'Letters', icon: Mail },
+  { to: '/applications', label: 'My Jobs', sub: 'Tracker', mobileLabel: 'My Jobs', icon: Briefcase },
 ]
 
 // Everything the app had beyond the six tabs lives in the account menu.
@@ -63,6 +63,9 @@ const MENU_LINKS = [
   { to: '/connections', label: 'Connections', icon: Link2 },
   { to: '/billing', label: 'Plans & billing', icon: Crown },
 ]
+
+const itemClass = (isActive: boolean, compact: boolean) =>
+  `flex items-center gap-3 rounded-xl border px-3 py-2.5 transition-colors ${compact ? 'justify-center px-0' : ''} ${isActive ? 'border-brand-400/30 bg-brand-400/10 text-brand-300' : 'border-transparent text-gray-300 hover:bg-gray-800 hover:text-gray-100'}`
 
 const MOBILE_NAV = [NAV[0], NAV[1], NAV[3], NAV[5]]
 
@@ -156,6 +159,10 @@ export function AppLayout() {
   useShortcuts()
   const loc = useLocation()
   const nav = useNavigate()
+  const [searchText, setSearchText] = useState('')
+  const pageTitle = loc.pathname.startsWith('/admin') ? 'Admin' : loc.pathname === '/guide' ? 'Help & Support'
+    : loc.pathname.startsWith('/resume/editor') ? 'Resume editor' : loc.pathname.startsWith('/resume/tools') ? 'Resume tools'
+    : NAV.find((n) => loc.pathname.startsWith(n.to))?.label ?? MENU_LINKS.find((m) => loc.pathname.startsWith(m.to))?.label ?? 'JobPilot'
   const doLogout = async () => { await logout(); nav('/login') }
   const toggleCollapsed = () => setCollapsed((c) => { try { localStorage.setItem('jp_sidebar_collapsed', c ? '0' : '1') } catch { /* private mode */ } return !c })
 
@@ -196,25 +203,33 @@ export function AppLayout() {
 
   const renderSidebar = (compact: boolean) => (
     <aside className="workspace-sidebar flex h-full flex-col border-r border-gray-800 bg-gray-900">
-      <div className={`flex items-center gap-2 px-4 py-5 ${compact ? 'justify-center' : 'justify-between'}`}>
-        {!compact && <Link to="/dashboard" aria-label="JobPilot home"><Logo light /></Link>}
+      <div className={`flex items-center gap-2 border-b border-gray-800 px-4 py-4 ${compact ? 'flex-col' : ''}`}>
+        <Link to="/dashboard" aria-label="JobPilot home" className="flex min-w-0 flex-1 items-center gap-3">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-300 text-gray-950"><Rocket className="h-5 w-5" /></span>
+          {!compact && <span className="min-w-0 leading-tight"><span className="block text-sm font-bold text-gray-100">JobPilot</span><span className="block text-xs font-medium text-brand-300">Career workspace</span></span>}
+        </Link>
         <button type="button" className="hidden rounded-lg border border-gray-800 p-1.5 text-gray-400 hover:bg-gray-800 hover:text-gray-100 lg:block" aria-label={compact ? 'Expand sidebar' : 'Collapse sidebar'} onClick={toggleCollapsed}>
           {compact ? <PanelLeftOpen className="h-4 w-4" /> : <PanelLeftClose className="h-4 w-4" />}
         </button>
         <button type="button" className="rounded-lg p-2 text-gray-400 hover:bg-gray-800 lg:hidden" aria-label="Close navigation" onClick={() => setOpen(false)}><X className="h-4 w-4" /></button>
       </div>
-      <nav aria-label="Workspace navigation" data-guide="navigation" className="flex-1 space-y-1 overflow-y-auto px-3 pb-4">
-        {NAV.map(({ to, label, icon: Icon }) => (
-          <NavLink key={to} to={to} title={compact ? label : undefined} aria-label={label} onClick={() => setOpen(false)} className={({ isActive }) => `${navClass(isActive)} ${compact ? 'justify-center px-0' : ''}`}>
+      <nav aria-label="Workspace navigation" data-guide="navigation" className="flex-1 space-y-1 overflow-y-auto px-3 py-4">
+        {!compact && <p className="workspace-nav-label">WORKSPACE</p>}
+        {NAV.map(({ to, label, sub, icon: Icon }) => (
+          <NavLink key={to} to={to} title={compact ? label : undefined} aria-label={label} onClick={() => setOpen(false)} className={({ isActive }) => itemClass(isActive, compact)}>
             <Icon className="h-[18px] w-[18px] flex-shrink-0" />
-            {!compact && label}
+            {!compact && <span className="min-w-0 leading-tight"><span className="block text-sm font-semibold">{label}</span><span className="block text-[11px] font-normal text-gray-500">{sub}</span></span>}
           </NavLink>
         ))}
         {user?.role === 'admin' && (
-          <NavLink to="/admin" title={compact ? 'Admin' : undefined} aria-label="Admin" onClick={() => setOpen(false)} className={({ isActive }) => `${navClass(isActive)} ${compact ? 'justify-center px-0' : ''}`}>
-            <ShieldCheck className="h-[18px] w-[18px] flex-shrink-0" />
-            {!compact && 'Admin'}
-          </NavLink>
+          <>
+            <div className="!my-3 border-t border-gray-800" />
+            {!compact && <p className="workspace-nav-label">ADMINISTRATION</p>}
+            <NavLink to="/admin" title={compact ? 'Admin' : undefined} aria-label="Admin" onClick={() => setOpen(false)} className={({ isActive }) => itemClass(isActive, compact)}>
+              <Crown className="h-[18px] w-[18px] flex-shrink-0" />
+              {!compact && <span className="min-w-0 leading-tight"><span className="block text-sm font-semibold">Admin</span><span className="block text-[11px] font-normal text-gray-500">Administration</span></span>}
+            </NavLink>
+          </>
         )}
       </nav>
       {!isPro && !compact && (
@@ -224,16 +239,26 @@ export function AppLayout() {
           <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gray-800 text-gray-200"><ArrowUpRight className="h-4 w-4" /></span>
         </Link>
       )}
-      <footer className="border-t border-gray-800 p-3">
+      <footer className="space-y-0.5 border-t border-gray-800 p-3">
         <NavLink to="/guide" title={compact ? 'Help & Support' : undefined} aria-label="Help & Support" onClick={() => setOpen(false)} className={({ isActive }) => `${navClass(isActive)} ${compact ? 'justify-center px-0' : ''}`}>
           <CircleHelp className="h-[18px] w-[18px] flex-shrink-0" />
           {!compact && 'Help & Support'}
         </NavLink>
-        <button type="button" aria-label="Log out" title={compact ? 'Log out' : undefined} onClick={doLogout} className={`mt-1 flex min-h-11 w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-red-400 transition-colors hover:bg-red-500/10 ${compact ? 'justify-center px-0' : ''}`}>
+        <button type="button" title={compact ? 'Give Feedback' : undefined} onClick={() => { setOpen(false); setFeedbackOpen(true) }} className={`${navClass(false)} w-full ${compact ? 'justify-center px-0' : ''}`}>
+          <MessageSquareHeart className="h-[18px] w-[18px] flex-shrink-0" />
+          {!compact && 'Give Feedback'}
+        </button>
+        {!compact && (
+          <div className="px-3 pb-1 pt-2 text-[11px] leading-relaxed text-gray-500">
+            <p className="font-semibold text-gray-400">JobPilot Career Platform</p>
+            <a href="mailto:kishorekumar131646@gmail.com?subject=JobPilot%20enquiry" className="mt-1 flex items-center gap-1.5 hover:text-brand-300"><Mail aria-hidden="true" className="h-3 w-3 shrink-0" />Contact Developer</a>
+            <p className="mt-1">v0.1.0</p>
+          </div>
+        )}
+        <button type="button" aria-label="Log out" title={compact ? 'Log out' : undefined} onClick={doLogout} className={`flex min-h-11 w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-red-400 transition-colors hover:bg-red-500/10 ${compact ? 'justify-center px-0' : ''}`}>
           <LogOut className="h-[18px] w-[18px] flex-shrink-0" />
           {!compact && 'Log out'}
         </button>
-        {!compact && <p className="mt-2 px-3 text-[10px] leading-relaxed text-gray-500">Built by <span className="text-brand-300">Kishore Kumar</span></p>}
       </footer>
     </aside>
   )
@@ -249,21 +274,26 @@ export function AppLayout() {
           </div>
         )}
         <div className="relative z-10 flex min-h-0 min-w-0 flex-1 flex-col">
-          <header className="workspace-topbar relative z-20 flex min-h-14 shrink-0 items-center gap-2 border-b border-gray-800 bg-gray-900 px-3 py-2 sm:gap-3 sm:px-6 lg:border-0 lg:bg-transparent">
+          <header className="workspace-topbar relative z-20 flex min-h-16 shrink-0 items-center gap-2 border-b border-gray-800 bg-gray-900/80 px-3 py-2 sm:gap-3 sm:px-6">
             <button data-guide="navigation" aria-expanded={open} aria-controls="workspace-mobile-nav" onClick={() => setOpen((o) => !o)} className="rounded-lg p-2 text-gray-300 hover:bg-gray-800 lg:hidden" aria-label="Menu">
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
             <Link to="/dashboard" className="lg:hidden" aria-label="JobPilot home"><Logo light /></Link>
+            <p className="hidden shrink-0 text-xl font-bold text-gray-100 lg:block">{pageTitle}</p>
             <div className="flex-1" />
-            <div data-guide="notifications"><NotificationBell /></div>
+            <form role="search" className="relative hidden w-full max-w-md xl:block" onSubmit={(e) => { e.preventDefault(); const q = searchText.trim(); if (q) { nav(`/jobs?q=${encodeURIComponent(q)}`); setSearchText('') } }}>
+              <Search aria-hidden="true" className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" />
+              <input type="search" className="input rounded-xl py-2 pl-10 text-sm" placeholder="Search jobs by title, company or skill…" aria-label="Search jobs" value={searchText} onChange={(e) => setSearchText(e.target.value)} />
+            </form>
             <AppGuide />
             <AppInstall />
+            <div data-guide="notifications"><NotificationBell /></div>
             <div ref={menuRef} className="relative">
               <button data-guide="profile" type="button" aria-haspopup="menu" aria-expanded={menu} aria-label="Open profile menu" onClick={() => setMenu((m) => !m)} className="group flex min-h-11 items-center gap-2.5 rounded-xl border border-gray-800 bg-gray-800/50 px-2 py-1.5 transition-colors hover:border-gray-700 hover:bg-gray-800 sm:px-3">
                 <UserAvatar user={user} className="h-7 w-7 text-xs" />
                 <div className="hidden text-left sm:block">
-                  <p className="max-w-[8rem] truncate text-xs font-medium leading-tight text-gray-200">{displayName}</p>
-                  <p className={`text-[10px] font-medium leading-tight ${isPro ? 'text-amber-400' : 'text-gray-500'}`}>{planLabel}</p>
+                  <p className="max-w-[9rem] truncate text-xs font-semibold leading-tight text-gray-100">{displayName}</p>
+                  <p className={`text-[10px] font-medium leading-tight ${user?.role === 'admin' || isPro ? 'text-amber-400' : 'text-gray-500'}`}>{user?.role === 'admin' ? 'Admin' : planLabel}</p>
                 </div>
                 <ChevronDown className={`hidden h-3.5 w-3.5 shrink-0 text-gray-500 transition-transform sm:block ${menu ? 'rotate-180' : ''}`} />
               </button>
@@ -285,7 +315,8 @@ export function AppLayout() {
                 </div>
               )}
             </div>
-            <button aria-label="Log out" onClick={doLogout} className="hidden min-h-11 items-center gap-1.5 rounded-lg border border-gray-700 px-3 py-1.5 text-sm font-medium text-gray-400 transition-colors hover:bg-red-500/10 hover:text-red-400 sm:flex"><LogOut className="h-4 w-4" /><span className="hidden lg:inline">Log out</span></button>
+            <button aria-label="Profile settings" title="Profile settings" onClick={() => openSettings('profile')} className="hidden h-11 w-9 items-center justify-center rounded-lg text-gray-500 transition-colors hover:bg-gray-800 hover:text-gray-200 sm:flex"><Settings className="h-4 w-4" /></button>
+            <button aria-label="Log out" onClick={doLogout} className="hidden min-h-11 items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-gray-300 transition-colors hover:bg-red-500/10 hover:text-red-400 sm:flex"><LogOut className="h-4 w-4" /><span className="hidden lg:inline">Logout</span></button>
           </header>
           <SessionWarning />
           {user && !user.email_verified && (
@@ -327,9 +358,9 @@ export function BrandPanel() {
   ]
   return (
     <div className="auth-brand-panel relative z-10 flex h-full flex-col justify-between text-gray-100">
-      <p className="page-kicker">A MORE CONSIDERED WAY TO SEARCH</p>
+      <div />
       <div className="w-full">
-        <h2 className="auth-text-shadow leading-snug tracking-tight">Your next move.<br /><span>A clearer plan.</span></h2>
+        <h2 className="auth-text-shadow leading-snug tracking-tight">Your next<br /><span>Career Move</span><br />Made Clearer</h2>
         <p className="auth-text-shadow mt-4 max-w-xl text-sm leading-relaxed text-gray-300">Find relevant roles, organize your applications and keep every interview and offer in view.</p>
         <ul className="mt-10 space-y-4">
           {points.map(({ icon: Icon, t, d }) => (

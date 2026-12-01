@@ -1,11 +1,11 @@
 // Author: Kishore Kumar
 import { useEffect, useState, type FormEvent } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { CheckCircle2, Fingerprint, Smartphone } from 'lucide-react'
+import { CalendarDays, CheckCircle2, Fingerprint, KeyRound, Mail, Rocket, Smartphone, User } from 'lucide-react'
 import { authApi } from '../api'
 import { errorMessage } from '../api/client'
 import { useAuthStore } from '../store/authStore'
-import { AccountNavigation, BrandPanel } from '../components/layout'
+import { BrandPanel } from '../components/layout'
 import { Field, Modal, Spinner, TotpTimer } from '../components/ui'
 import { JobConstellation } from '../components/ui/JobConstellation'
 import type { SignupResponse } from '../types'
@@ -14,24 +14,48 @@ import { passkeyError, passkeyPreferred, passkeysApi, platformPasskeyAvailable }
 
 const GMAIL_RE = /^[^\s@]+@gmail\.com$/i
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
-const STEPS = ['Register', 'Set up', 'Done']
+const STEPS = ['Register', 'Scan QR', 'Done']
+
+function IconInput({ icon: Icon, className = '', ...props }: { icon: typeof Mail } & React.InputHTMLAttributes<HTMLInputElement>) {
+  return (
+    <div className="relative">
+      <Icon aria-hidden="true" className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" />
+      <input {...props} className={`input h-11 pl-10 ${className}`} />
+    </div>
+  )
+}
 
 function OtpInput({ value, onChange }: { value: string; onChange: (v: string) => void }) {
   const [touched, setTouched] = useState(false)
   return (
     <div>
-    <input
-      className="input text-center font-mono text-2xl tracking-[0.5em]"
-      inputMode="numeric"
-      autoComplete="one-time-code"
-      maxLength={6}
-      onFocus={() => setTouched(true)}
-      value={value}
-      onChange={(e) => onChange(e.target.value.replace(/\D/g, '').slice(0, 6))}
-      placeholder="••••••"
-      aria-label="6-digit authenticator code"
-    />
-    {touched && <div className="mt-2 flex items-center justify-between text-xs text-gray-500"><span>Code refreshes every 30 seconds</span><TotpTimer /></div>}
+      <IconInput
+        icon={KeyRound}
+        className={value ? 'font-mono tracking-[0.35em]' : ''}
+        inputMode="numeric"
+        autoComplete="one-time-code"
+        maxLength={6}
+        onFocus={() => setTouched(true)}
+        value={value}
+        onChange={(e) => onChange(e.target.value.replace(/\D/g, '').slice(0, 6))}
+        placeholder="6-digit code"
+        aria-label="6-digit authenticator code"
+        aria-describedby="otp-hint"
+      />
+      <div className="mt-1.5 flex items-center justify-between gap-3 text-xs text-gray-500">
+        <span id="otp-hint">Open Google Authenticator / Authy for your 6-digit code.</span>
+        {touched && <TotpTimer />}
+      </div>
+    </div>
+  )
+}
+
+function CardHead({ title, subtitle }: { title: string; subtitle: string }) {
+  return (
+    <div className="mb-6 flex flex-col items-center text-center">
+      <span className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-300 text-gray-950"><Rocket className="h-7 w-7" /></span>
+      <h1 className="text-2xl font-bold tracking-tight text-gray-100">{title}</h1>
+      <p className="mt-1 text-sm text-gray-400">{subtitle}</p>
     </div>
   )
 }
@@ -39,14 +63,17 @@ function OtpInput({ value, onChange }: { value: string; onChange: (v: string) =>
 function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="auth-bg relative flex flex-col overflow-hidden">
-      <JobConstellation className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.12]" />
-      <AccountNavigation />
+      <JobConstellation className="pointer-events-none absolute inset-0 h-full w-full opacity-90" />
+      <Link to="/" aria-label="JobPilot home" className="auth-logo absolute z-20 flex items-center gap-3">
+        <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-300 text-gray-950"><Rocket className="h-5 w-5" /></span>
+        <span className="text-lg font-bold text-gray-100">JobPilot</span>
+      </Link>
       <div className="auth-layout relative z-10 flex-1">
         <div className="hidden min-w-0 self-stretch lg:block">
           <BrandPanel />
         </div>
         <div className="auth-form-panel relative z-10 min-w-0 animate-fade-up">
-          <div className="auth-card card p-5 sm:p-8">{children}</div>
+          <div className="auth-card card p-6 sm:p-8">{children}</div>
         </div>
       </div>
     </div>
@@ -115,26 +142,26 @@ export function LoginPage() {
 
   return (
     <Shell>
-      <h1 className="text-center text-3xl font-extrabold tracking-tight">Welcome back</h1>
-      <p className="mt-2 text-center text-sm text-gray-400">{deviceMode ? 'Use the passkey you enabled in Settings > Security.' : 'Sign in with the 6-digit code from your authenticator app.'}</p>
+      <CardHead title="JobPilot" subtitle="Sign in to your account" />
+      {deviceMode && <p className="-mt-3 mb-4 text-center text-sm text-gray-400">Use the passkey you enabled in Settings &gt; Security.</p>}
       {deviceMode ? (
-        <div className="mt-8 space-y-5">
+        <div className="space-y-5">
           <ErrorBox msg={error} />
           <button type="button" className="btn-primary w-full py-3" disabled={busy} onClick={() => void signInWithDevice()}>{busy ? <Spinner /> : <Fingerprint className="h-5 w-5" />}Sign in with device</button>
           <p className="text-xs text-gray-500">Use your fingerprint, face recognition or screen lock. Enable device sign-in in Settings &gt; Security first.</p>
         </div>
-      ) : <form onSubmit={submit} noValidate className="mt-8 space-y-5">
+      ) : <form onSubmit={submit} noValidate className="space-y-5">
         {state?.justActivated && <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm font-medium text-emerald-300">Account activated — sign in to get started.</div>}
         <ErrorBox msg={error} />
-        <Field label="Email" error={emailErr}>
-          <input className="input" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@gmail.com" />
+        <Field label="Gmail address" error={emailErr}>
+          <IconInput icon={Mail} type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@gmail.com" />
         </Field>
-        <Field label="Authenticator code"><OtpInput value={otp} onChange={setOtp} /></Field>
-        <button className="btn-primary w-full py-3" disabled={busy || !valid}>{busy && <Spinner />}Sign in</button>
+        <Field label="Authenticator OTP"><OtpInput value={otp} onChange={setOtp} /></Field>
+        <button className="btn-primary h-12 w-full text-base" disabled={busy || !valid}>{busy && <Spinner />}Sign In</button>
       </form>}
       {deviceAvailable && <button type="button" className="mt-4 w-full text-center text-xs font-medium text-brand-400 hover:text-brand-300 disabled:opacity-40" disabled={busy} onClick={() => { setDeviceMode((value) => !value); setError('') }}>{deviceMode ? 'Use authenticator code instead' : 'Use device sign-in instead'}</button>}
-      <p className="mt-8 text-center text-sm text-gray-400">
-        Don't have an account? <Link to="/signup" className="font-semibold text-brand-400 hover:text-brand-300">Sign up free</Link>
+      <p className="mt-6 text-center text-sm text-gray-400">
+        Don't have an account? <Link to="/signup" className="font-semibold text-brand-400 hover:text-brand-300">Sign up</Link>
       </p>
       <Modal open={deviceHelpOpen} title="Need help with device sign-in?" onClose={() => setDeviceHelpOpen(false)}>
         <div className="space-y-4 text-sm leading-relaxed text-gray-300">
@@ -209,15 +236,13 @@ export function SignupPage() {
 
   return (
     <Shell>
-      <h1 className="text-center text-3xl font-extrabold tracking-tight">Create your account</h1>
-      <ol aria-label="Account setup progress" className="mb-8 mt-6 grid grid-cols-3 text-center">
-        {STEPS.map((s, i) => (
-          <li key={s} aria-current={step === i + 1 ? 'step' : undefined} className="relative flex min-w-0 flex-col items-center gap-2">
-            <span className={`relative z-10 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-bold ${step > i + 1 ? 'bg-emerald-500 text-white' : step === i + 1 ? 'bg-brand-600 text-white shadow-glow' : 'bg-gray-700 text-gray-400'}`}>
-              {step > i + 1 ? '✓' : i + 1}
-            </span>
-            <span className={`text-xs font-semibold ${step === i + 1 ? 'text-gray-50' : 'text-gray-500'}`}>{s}</span>
-            {i < STEPS.length - 1 && <span aria-hidden="true" className={`absolute left-1/2 top-3.5 h-px w-full ${step > i + 1 ? 'bg-emerald-500' : 'bg-gray-700'}`} />}
+      <CardHead title="Create Account" subtitle="JobPilot" />
+      <ol aria-label="Account setup progress" className="mb-6 flex items-center justify-center gap-2 text-xs">
+        {STEPS.map((label, i) => (
+          <li key={label} aria-current={step === i + 1 ? 'step' : undefined} className="flex items-center gap-2">
+            <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${step > i + 1 ? 'bg-emerald-500 text-white' : step === i + 1 ? 'bg-brand-300 text-gray-950' : 'bg-gray-700 text-gray-400'}`}>{step > i + 1 ? '✓' : i + 1}</span>
+            <span className={`font-semibold ${step === i + 1 ? 'text-gray-100' : 'text-gray-500'}`}>{label}</span>
+            {i < STEPS.length - 1 && <span aria-hidden="true" className={`mx-1 h-px w-8 ${step > i + 1 ? 'bg-emerald-500' : 'bg-gray-700'}`} />}
           </li>
         ))}
       </ol>
@@ -225,16 +250,17 @@ export function SignupPage() {
       {step === 1 && (
         <form onSubmit={register} noValidate className="space-y-5">
           <ErrorBox msg={error} />
-          <Field label="Full name" error={nameErr}>
-            <input className="input" autoComplete="name" maxLength={100} value={name} onChange={(e) => setName(e.target.value)} placeholder="Kishore Kumar" />
-          </Field>
-          <Field label="Date of birth" error={dobErr}>
-            <input className="input" type="date" max={today} value={dob} onChange={(e) => setDob(e.target.value)} />
+          <Field label="Full Name" error={nameErr}>
+            <IconInput icon={User} autoComplete="name" maxLength={100} value={name} onChange={(e) => setName(e.target.value)} placeholder="Kishore Kumar" />
+            <p className="mt-1 text-right text-[11px] text-gray-500">{name.length}/100</p>
           </Field>
           <Field label="Gmail address" error={emailErr}>
-            <input className="input" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@gmail.com" />
+            <IconInput icon={Mail} type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@gmail.com" />
           </Field>
-          <button className="btn-primary w-full py-3" disabled={busy || !formValid}>{busy && <Spinner />}Register</button>
+          <Field label="Date of Birth" error={dobErr}>
+            <IconInput icon={CalendarDays} type="date" max={today} value={dob} onChange={(e) => setDob(e.target.value)} />
+          </Field>
+          <button className="btn-primary h-12 w-full text-base" disabled={busy || !formValid}>{busy && <Spinner />}Register</button>
         </form>
       )}
 
@@ -252,8 +278,8 @@ export function SignupPage() {
               </>
             )}
           </div>
-          <Field label="Enter 6-digit code"><OtpInput value={otp} onChange={setOtp} /></Field>
-          <button className="btn-primary w-full py-3" disabled={busy || otp.length !== 6}>{busy && <Spinner />}Activate account</button>
+          <Field label="Authenticator OTP"><OtpInput value={otp} onChange={setOtp} /></Field>
+          <button className="btn-primary h-12 w-full text-base" disabled={busy || otp.length !== 6}>{busy && <Spinner />}Activate account</button>
           <button type="button" className="btn-ghost w-full" onClick={() => { setStep(1); setOtp(''); setError('') }}>Back</button>
         </form>
       )}
@@ -270,7 +296,7 @@ export function SignupPage() {
       )}
 
       {step < 3 && (
-        <p className="mt-8 text-center text-sm text-gray-400">
+        <p className="mt-6 text-center text-sm text-gray-400">
           Already have an account? <Link to="/login" className="font-semibold text-brand-400 hover:text-brand-300">Sign in</Link>
         </p>
       )}
