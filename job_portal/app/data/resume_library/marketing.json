@@ -1,0 +1,631 @@
+[
+ {
+  "role": "Marketing Manager",
+  "name": "Zanele Dlamini",
+  "location": "Johannesburg, South Africa",
+  "email": "zanele.dlamini@example.com",
+  "phone": "+27 82 555 0217",
+  "links": [
+   "linkedin.com/in/zaneledlaminimktg"
+  ],
+  "headline": "Marketing Manager - Consumer Banking and Insurance",
+  "summary": "Marketing manager leading a team of seven and a ZAR 24 million annual budget for a retail insurer. Her integrated campaigns lifted new policy sign-ups 33 percent while lowering acquisition cost by 18 percent.",
+  "skills": [
+   "Strategy: Annual marketing plans, segmentation, positioning, budget allocation, agency management",
+   "Channels: Above-the-line, digital, partnerships, direct mail, lifecycle email",
+   "Tools: Adobe Campaign, Google Analytics 4, Brandwatch, Looker Studio"
+  ],
+  "experience": [
+   {
+    "title": "Marketing Manager",
+    "company": "Ubuntu Life and General Insurance",
+    "location": "Johannesburg",
+    "period": "Feb 2021 - Present",
+    "bullets": [
+     "Lead seven marketers and manage a ZAR 24 million budget across digital, radio and partnership channels.",
+     "Launched a funeral cover campaign that increased new policy sign-ups 33 percent and cut cost per acquisition by 18 percent.",
+     "Negotiated agency retainers that saved ZAR 2.1 million a year while keeping creative output steady.",
+     "Built a quarterly brand tracker with research partners, lifting prompted awareness from 41 to 54 percent."
+    ]
+   },
+   {
+    "title": "Senior Marketing Executive",
+    "company": "Rand Mutual Finance",
+    "location": "Sandton",
+    "period": "Mar 2017 - Jan 2021",
+    "bullets": [
+     "Ran lifecycle email programmes for 220,000 customers, raising renewal rates by 6 points.",
+     "Managed six product launches including a student savings account that gathered 14,000 accounts in year one.",
+     "Coordinated on-site sponsorship activation at three provincial sports events, including branded stands, sampling and ticket giveaways."
+    ]
+   },
+   {
+    "title": "Marketing Executive",
+    "company": "Highveld Retail Group",
+    "location": "Pretoria",
+    "period": "Jan 2014 - Feb 2017",
+    "bullets": [
+     "Produced catalogues and in-store collateral for 60 stores with a print budget of ZAR 3 million."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BCom Marketing Management",
+    "school": "University of Pretoria",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "Chartered Marketer (SA), Marketing Association of South Africa, 2019"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "achievements": [
+   "Marketing Excellence award for insurance campaign of the year, 2023"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Digital Marketing Specialist",
+  "name": "Yash Trivedi",
+  "location": "Ahmedabad, India",
+  "email": "yash.trivedi@example.com",
+  "phone": "+91 98250 33614",
+  "links": [
+   "linkedin.com/in/yashtrivedidigital"
+  ],
+  "headline": "Digital Marketing Specialist - D2C Ecommerce",
+  "summary": "Digital marketing specialist managing paid social, search and email for a home decor brand with 60,000 monthly visitors. Scaled monthly online revenue from Rs 18 lakh to Rs 46 lakh in 14 months at a steady 3.8x blended ROAS.",
+  "skills": [
+   "Paid Media: Meta Ads, Google Shopping, Performance Max, retargeting, creative testing",
+   "Retention: Klaviyo flows, abandoned cart, segmentation, WhatsApp campaigns",
+   "Analytics: GA4, Looker Studio, UTM governance, cohort analysis"
+  ],
+  "experience": [
+   {
+    "title": "Digital Marketing Specialist",
+    "company": "Aangan Home Studio",
+    "location": "Ahmedabad",
+    "period": "Jan 2022 - Present",
+    "bullets": [
+     "Scaled monthly online revenue from Rs 18 lakh to Rs 46 lakh in 14 months at 3.8x blended ROAS.",
+     "Rebuilt Klaviyo abandoned-cart and post-purchase flows that now generate 28 percent of total revenue.",
+     "Ran weekly creative tests across 40 Meta ad variants, cutting cost per purchase by 22 percent.",
+     "Set up GA4 events and UTM standards so the team could trust channel attribution for the first time."
+    ]
+   },
+   {
+    "title": "Digital Marketing Executive",
+    "company": "Sabarmati Web Solutions",
+    "location": "Ahmedabad",
+    "period": "Aug 2019 - Dec 2021",
+    "bullets": [
+     "Managed Google Ads accounts for 12 local business clients with a combined monthly spend of Rs 9 lakh.",
+     "Produced monthly performance reports that helped retain 10 of 12 clients through two contract renewals.",
+     "Optimised landing pages with A/B tests that improved lead conversion from 2.1 to 3.6 percent."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BBA Marketing",
+    "school": "Gujarat University",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "Google Ads Search Certification, 2023",
+   "Meta Certified Digital Marketing Associate, 2022",
+   "GA4 Certification, Google, 2023"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Content Marketer",
+  "name": "Valeria Cordero",
+  "location": "Buenos Aires, Argentina",
+  "email": "valeria.cordero@example.com",
+  "phone": "+54 11 5550 0182",
+  "links": [
+   "linkedin.com/in/valeriacordero",
+   "valeriacordero.example.com"
+  ],
+  "headline": "Content Marketer - B2B Software and Education Technology",
+  "summary": "Content marketer who builds long-form guides, webinars and newsletters for a B2B learning platform. Grew organic blog traffic from 18,000 to 72,000 monthly visits and sourced 31 percent of new demo requests from content.",
+  "skills": [
+   "Content: Editorial calendars, long-form SEO articles, case studies, webinars, newsletters",
+   "Strategy: Topic clusters, buyer-journey mapping, content audits, repurposing frameworks",
+   "Tools: WordPress, Ahrefs, Notion, HubSpot, Canva, Descript"
+  ],
+  "experience": [
+   {
+    "title": "Content Marketing Lead",
+    "company": "Aula Digital Learning",
+    "location": "Buenos Aires",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Grew organic blog traffic from 18,000 to 72,000 monthly visits through topic clusters and quarterly content refreshes.",
+     "Produced 14 customer case studies that shortened the sales cycle by an estimated 9 days.",
+     "Launched a fortnightly newsletter reaching 22,000 subscribers with a 41 percent open rate.",
+     "Directed a team of three freelance writers and one designer to ship 30 pieces a month."
+    ]
+   },
+   {
+    "title": "Content Writer",
+    "company": "Pampa Media Agency",
+    "location": "Buenos Aires",
+    "period": "Jun 2018 - Feb 2021",
+    "bullets": [
+     "Wrote blog posts, landing pages and scripts for 15 clients across fintech, travel and retail.",
+     "Doubled average time on page for a travel client by restructuring articles with clear headings and visuals.",
+     "Created an internal style guide used by 12 writers to keep tone consistent."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Licenciatura en Comunicacion Social",
+    "school": "Universidad de Buenos Aires",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "HubSpot Content Marketing Certification, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "SEO Specialist",
+  "name": "Uchenna Obi",
+  "location": "Enugu, Nigeria",
+  "email": "uchenna.obi@example.com",
+  "phone": "+234 805 555 0139",
+  "links": [
+   "linkedin.com/in/uchennaobiseo"
+  ],
+  "headline": "SEO Specialist - Ecommerce and Marketplace Growth",
+  "summary": "Technical SEO specialist for a marketplace with 200,000 product pages. Increased non-brand organic sessions by 112 percent in 12 months by fixing crawl budget waste and rebuilding category templates.",
+  "skills": [
+   "Technical SEO: Crawl analysis, log files, canonicalisation, structured data, Core Web Vitals, hreflang",
+   "Content SEO: Keyword clustering, internal linking, category page optimisation, search intent mapping",
+   "Tools: Screaming Frog, Ahrefs, Google Search Console, BigQuery, Looker Studio"
+  ],
+  "experience": [
+   {
+    "title": "SEO Specialist",
+    "company": "Naijakart Online Marketplace",
+    "location": "Lagos",
+    "period": "Jul 2021 - Present",
+    "bullets": [
+     "Raised non-brand organic sessions 112 percent in 12 months by blocking 60,000 faceted URLs wasting crawl budget.",
+     "Added product and review schema across 200,000 pages, earning rich results on 38 percent of listings.",
+     "Improved mobile Largest Contentful Paint from 4.1 to 2.3 seconds by working with developers on image delivery.",
+     "Built a Search Console and BigQuery dashboard that alerts the team within one day of indexing drops."
+    ]
+   },
+   {
+    "title": "Junior SEO Analyst",
+    "company": "Eastland Digital Agency",
+    "location": "Enugu",
+    "period": "Feb 2019 - Jun 2021",
+    "bullets": [
+     "Audited 25 client websites and delivered prioritised fix lists, with 70 percent implemented in 90 days.",
+     "Earned 120 relevant backlinks through local business directories, partner pages and guest articles over 18 months.",
+     "Reported monthly rankings and traffic for a hotel client that lifted direct bookings by 26 percent."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Computer Science",
+    "school": "University of Nigeria, Nsukka",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Google Analytics 4 Certification, 2023",
+   "Semrush SEO Toolkit Certification, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Social Media Manager",
+  "name": "Winston Mutasa",
+  "location": "Bulawayo, Zimbabwe",
+  "email": "winston.mutasa@example.com",
+  "phone": "+263 71 555 0108",
+  "links": [
+   "linkedin.com/in/winstonmutasa",
+   "instagram.com/winston.creates"
+  ],
+  "headline": "Social Media Manager - Lifestyle and Hospitality Brands",
+  "summary": "Social media manager running Instagram, TikTok and LinkedIn for a hotel and restaurant group. Grew combined followers from 14,000 to 96,000 in 18 months and drove 22 percent of weekend table bookings through social.",
+  "skills": [
+   "Social Strategy: Content calendars, community management, influencer partnerships, social listening, crisis response",
+   "Creative: Short-form video, Reels and TikTok scripting, Canva, CapCut, photography basics",
+   "Tools: Meta Business Suite, Sprout Social, Later, Google Analytics, Linktree"
+  ],
+  "experience": [
+   {
+    "title": "Social Media Manager",
+    "company": "Matobo Hills Hospitality Group",
+    "location": "Bulawayo",
+    "period": "Aug 2021 - Present",
+    "bullets": [
+     "Grew combined social following from 14,000 to 96,000 in 18 months using short-form video and local creator collaborations.",
+     "Drove 22 percent of weekend restaurant bookings through trackable Instagram links and story offers.",
+     "Handled a viral complaint within two hours with a public apology, avoiding any drop in review ratings.",
+     "Managed 15 micro-influencer partnerships on a USD 600 monthly budget, averaging 5.4 percent engagement."
+    ]
+   },
+   {
+    "title": "Community Manager",
+    "company": "Kopje Coffee Roasters",
+    "location": "Bulawayo",
+    "period": "Mar 2019 - Jul 2021",
+    "bullets": [
+     "Posted daily across three platforms and replied to 100 percent of comments and messages within four hours.",
+     "Created a customer photo campaign that generated 1,300 user posts in six weeks.",
+     "Reported monthly engagement metrics to the owner and shifted effort toward the best-performing formats."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Digital Media and Communications",
+    "school": "National University of Science and Technology",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Meta Social Media Marketing Professional Certificate, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Brand Manager",
+  "name": "Wanda Pillay",
+  "location": "Durban, South Africa",
+  "email": "wanda.pillay@example.com",
+  "phone": "+27 84 555 0173",
+  "links": [
+   "linkedin.com/in/wandapillay"
+  ],
+  "headline": "Brand Manager - Personal Care and Household",
+  "summary": "Brand manager responsible for a ZAR 310 million skincare brand with category leadership in two provinces. Repositioned the range towards sensitive skin, growing market share from 8.4 to 11.2 percent in two years.",
+  "skills": [
+   "Brand Management: Positioning, portfolio strategy, pricing and pack architecture, innovation pipeline, P&L ownership",
+   "Research: Brand health tracking, concept testing, shopper insights, Nielsen share data",
+   "Tools: Kantar, Nielsen, PowerPoint, Excel, Asana"
+  ],
+  "experience": [
+   {
+    "title": "Brand Manager, Skincare",
+    "company": "Indlovu Consumer Brands",
+    "location": "Durban",
+    "period": "Apr 2021 - Present",
+    "bullets": [
+     "Own the P&L of a ZAR 310 million skincare brand, delivering a 2 point margin improvement through pack mix changes.",
+     "Repositioned the range for sensitive skin, growing market share from 8.4 to 11.2 percent in two years.",
+     "Led the launch of three SKUs that contributed 14 percent of annual brand sales within 12 months.",
+     "Directed TV, digital and in-store plans with a ZAR 38 million media budget and two agencies."
+    ]
+   },
+   {
+    "title": "Assistant Brand Manager",
+    "company": "Natal Household Products",
+    "location": "Pinetown",
+    "period": "Jan 2018 - Mar 2021",
+    "bullets": [
+     "Supported three laundry brands by preparing quarterly business reviews, promotion plans and monthly share reports.",
+     "Ran consumer concept tests with 600 respondents that shaped a successful refill pouch launch.",
+     "Managed a sampling campaign of 120,000 units at taxi ranks and malls."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BCom Marketing",
+    "school": "University of KwaZulu-Natal",
+    "year": "2017"
+   },
+   {
+    "degree": "Postgraduate Diploma in Brand Management",
+    "school": "Vega School",
+    "year": "2019"
+   }
+  ],
+  "certifications": [],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "achievements"
+  ],
+  "achievements": [
+   "Shortlisted for the Brand of the Year award in personal care, 2023"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Marketing Coordinator",
+  "name": "Umar Farouk",
+  "location": "Kano, Nigeria",
+  "email": "umar.farouk@example.com",
+  "phone": "+234 802 555 0194",
+  "links": [],
+  "headline": "Marketing Coordinator - Events and Campaign Support",
+  "summary": "Marketing coordinator supporting a regional telecom reseller with events, collateral and campaign logistics. Organised 18 roadshows in a year that generated 3,400 new SIM registrations.",
+  "skills": [
+   "Coordination: Event logistics, vendor management, campaign calendars, budget tracking, collateral production",
+   "Digital: Mailchimp, social scheduling, basic Canva design, WhatsApp broadcast lists",
+   "Tools: Microsoft Office, Trello, Google Workspace, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Marketing Coordinator",
+    "company": "Arewa Mobile Communications",
+    "location": "Kano",
+    "period": "Jan 2023 - Present",
+    "bullets": [
+     "Organised 18 market roadshows in a year that generated 3,400 new SIM registrations.",
+     "Tracked a N14 million event budget in Excel and brought campaigns in 6 percent under plan.",
+     "Scheduled social posts and WhatsApp broadcasts reaching 25,000 contacts with agent promotion codes.",
+     "Managed relationships with five printers and banner suppliers, cutting collateral lead time to four days."
+    ]
+   },
+   {
+    "title": "Marketing Intern",
+    "company": "Sabon Gari Trading Company",
+    "location": "Kano",
+    "period": "Jun 2022 - Dec 2022",
+    "bullets": [
+     "Designed weekly promotional flyers in Canva and sent them to 4,000 subscribers.",
+     "Collected customer feedback from 250 shoppers to guide a new price list."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Business Administration",
+    "school": "Bayero University Kano",
+    "year": "2022"
+   }
+  ],
+  "certifications": [
+   "HubSpot Email Marketing Certification, 2023"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Performance Marketer",
+  "name": "Yuvraj Chauhan",
+  "location": "Bengaluru, India",
+  "email": "yuvraj.chauhan@example.com",
+  "phone": "+91 98450 61237",
+  "links": [
+   "linkedin.com/in/yuvrajchauhanppc"
+  ],
+  "headline": "Performance Marketer - Fintech User Acquisition",
+  "summary": "Performance marketer managing Rs 1.2 crore monthly paid spend for a lending app. Reduced cost per installed and activated user by 29 percent while scaling monthly new customers from 18,000 to 31,000.",
+  "skills": [
+   "Acquisition: Google UAC, Meta app campaigns, programmatic, affiliate networks, bid strategy, creative testing",
+   "Measurement: MMP attribution, cohort LTV, incrementality tests, CAC payback, fraud detection",
+   "Tools: AppsFlyer, Google Ads, BigQuery, Looker, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Senior Performance Marketer",
+    "company": "Kuberpay Financial Technologies",
+    "location": "Bengaluru",
+    "period": "May 2021 - Present",
+    "bullets": [
+     "Manage Rs 1.2 crore of monthly spend, growing new customers from 18,000 to 31,000 per month.",
+     "Cut cost per activated user by 29 percent through bid strategy changes and weekly creative refreshes.",
+     "Blocked fraudulent installs from two affiliate networks, saving about Rs 14 lakh a quarter.",
+     "Ran geo-based incrementality tests that proved YouTube added 12 percent incremental installs and justified new budget."
+    ]
+   },
+   {
+    "title": "Performance Marketing Executive",
+    "company": "Cartwheel Ecommerce Pvt Ltd",
+    "location": "Bengaluru",
+    "period": "Jul 2018 - Apr 2021",
+    "bullets": [
+     "Ran Google Shopping and Meta catalogue ads with a monthly budget of Rs 35 lakh at 4.2x ROAS.",
+     "Built a daily pacing sheet that prevented overspend on 5 campaign launches.",
+     "Tested 60 landing page variants and raised checkout conversion by 1.4 points."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Tech Information Technology",
+    "school": "RV College of Engineering",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Google Ads Display and Video Certification, 2022",
+   "AppsFlyer Mobile Attribution Certification, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "PR Specialist",
+  "name": "Zodwa Khumalo",
+  "location": "Pretoria, South Africa",
+  "email": "zodwa.khumalo@example.com",
+  "phone": "+27 79 555 0126",
+  "links": [
+   "linkedin.com/in/zodwakhumalopr"
+  ],
+  "headline": "PR Specialist - Corporate and Public Sector Communications",
+  "summary": "PR specialist who builds media relationships and manages reputation for an energy utility. Secured 46 tier-one media placements in a year and handled a power outage crisis with a 24-hour response window.",
+  "skills": [
+   "Media Relations: Press releases, media pitching, spokesperson briefing, press conferences, embargo management",
+   "Reputation: Crisis communications, stakeholder mapping, issues management, reputation tracking",
+   "Tools: Meltwater, Cision, Mailchimp, WordPress, Canva"
+  ],
+  "experience": [
+   {
+    "title": "Public Relations Specialist",
+    "company": "Limpopo Power and Water Utility",
+    "location": "Pretoria",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Secured 46 tier-one media placements in one year by pitching maintenance and infrastructure stories to key reporters.",
+     "Coordinated the crisis response to a regional outage, issuing 11 updates in 24 hours and limiting negative coverage.",
+     "Briefed executives for 30 radio and TV interviews, with message discipline tracked in media reviews.",
+     "Wrote speeches and press statements for the CEO covering annual results and community project launches."
+    ]
+   },
+   {
+    "title": "PR Account Executive",
+    "company": "Jacaranda Communications",
+    "location": "Pretoria",
+    "period": "Jan 2017 - Jan 2020",
+    "bullets": [
+     "Managed media relations for eight clients in mining, health and education, placing about 25 stories per quarter.",
+     "Organised five product launch events with 80 to 150 journalists and bloggers in attendance.",
+     "Produced monthly coverage reports for clients with share-of-voice analysis, sentiment tracking and key message pickup."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Communication Science",
+    "school": "University of South Africa",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "PRISA Accredited Public Relations Practitioner, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Marketing Analyst",
+  "name": "Vivek Raghavan",
+  "location": "Hyderabad, India",
+  "email": "vivek.raghavan@example.com",
+  "phone": "+91 99490 72518",
+  "links": [
+   "linkedin.com/in/vivekraghavananalytics",
+   "github.com/vivekraghavan"
+  ],
+  "headline": "Marketing Analyst - Attribution and Customer Analytics",
+  "summary": "Marketing analyst who connects spend to revenue for a subscription streaming company. His media mix model showed that 17 percent of paid social budget was ineffective, enabling a reallocation that lifted subscriber growth 9 percent.",
+  "skills": [
+   "Analytics: Marketing mix modelling, multi-touch attribution, A/B test design, cohort and LTV analysis, segmentation",
+   "Technical: SQL, Python (pandas, statsmodels), R, BigQuery",
+   "Tools: Tableau, Google Analytics 4, Adobe Analytics, dbt"
+  ],
+  "experience": [
+   {
+    "title": "Marketing Analyst",
+    "company": "Streamora Entertainment Pvt Ltd",
+    "location": "Hyderabad",
+    "period": "Jun 2021 - Present",
+    "bullets": [
+     "Built a media mix model across eight channels that exposed 17 percent of paid social spend as ineffective.",
+     "Reallocated budget based on the model, lifting subscriber growth by 9 percent with flat total spend.",
+     "Designed and analysed 40 email and onboarding A/B tests with sample size calculations and clear decision rules.",
+     "Created Tableau dashboards of CAC, LTV and payback used weekly by the CMO and five channel owners."
+    ]
+   },
+   {
+    "title": "Data Analyst",
+    "company": "Charminar Retail Analytics",
+    "location": "Hyderabad",
+    "period": "Jul 2019 - May 2021",
+    "bullets": [
+     "Wrote SQL queries on 40 million transaction rows to segment shoppers by recency and basket size.",
+     "Delivered a churn propensity model with an AUC of 0.81 that targeted retention offers for 15,000 customers.",
+     "Automated a weekly promotion performance report, saving the team about six hours each week."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Tech Computer Science",
+    "school": "JNTU Hyderabad",
+    "year": "2019"
+   },
+   {
+    "degree": "Postgraduate Certificate in Business Analytics",
+    "school": "Indian School of Business",
+    "year": "2022"
+   }
+  ],
+  "certifications": [
+   "Google Analytics 4 Certification, 2022",
+   "Tableau Desktop Specialist, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ }
+]

@@ -1,19 +1,18 @@
 // Author: Kishore Kumar
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { ArrowRight, CheckCircle2, Copy, FileSearch, LayoutTemplate, Lightbulb, RefreshCw, Sparkles, Wand2, XCircle, FolderOpen } from 'lucide-react'
+import { ArrowLeft, ArrowRight, CheckCircle2, Copy, FileSearch, LayoutTemplate, Lightbulb, RefreshCw, Sparkles, Wand2, XCircle } from 'lucide-react'
 import { toolsApi } from '../api'
 import { errorMessage } from '../api/client'
 import { PageHeader, ProgressRing, Spinner } from '../components/ui'
-import { DocumentEditor, DocumentList, DownloadBar, QuotaHint, useTemplates } from '../components/tools/DocumentTools'
+import { DownloadBar, QuotaHint, useTemplates } from '../components/tools/DocumentTools'
 import { toast } from '../store/toastStore'
 import type { CareerDocument, ResumeAnalysis, TailorResult, ToolsUsage } from '../types'
 
-type Tab = 'analyze' | 'tailor' | 'documents' | 'templates'
+type Tab = 'analyze' | 'tailor' | 'templates'
 const TABS: { id: Tab; label: string; icon: typeof FileSearch }[] = [
   { id: 'analyze', label: 'Analyze', icon: FileSearch },
   { id: 'tailor', label: 'Tailor to a job', icon: Wand2 },
-  { id: 'documents', label: 'My resumes', icon: FolderOpen },
   { id: 'templates', label: 'Templates', icon: LayoutTemplate },
 ]
 
@@ -43,7 +42,7 @@ export function AnalysisReport({ a }: { a: ResumeAnalysis }) {
 
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="card card-pad">
-          <h3 className="mb-3 text-sm font-semibold text-white">Score breakdown</h3>
+          <h3 className="mb-3 text-sm font-semibold text-gray-100">Score breakdown</h3>
           <ul className="space-y-3">
             {a.breakdown.map((b) => (
               <li key={b.key}>
@@ -56,7 +55,7 @@ export function AnalysisReport({ a }: { a: ResumeAnalysis }) {
         </div>
         <div className="space-y-4">
           <div className="card card-pad">
-            <h3 className="mb-3 text-sm font-semibold text-white">ATS checks</h3>
+            <h3 className="mb-3 text-sm font-semibold text-gray-100">ATS checks</h3>
             <ul className="space-y-1.5">
               {a.checks.map((c) => (
                 <li key={c.label} className="flex items-center gap-2 text-sm">
@@ -69,12 +68,12 @@ export function AnalysisReport({ a }: { a: ResumeAnalysis }) {
           <div className="card card-pad space-y-3">
             {a.keywords ? (
               <>
-                <h3 className="text-sm font-semibold text-white">Job keyword match · {a.keywords.match_percent}%</h3>
+                <h3 className="text-sm font-semibold text-gray-100">Job keyword match · {a.keywords.match_percent}%</h3>
                 <div><p className="mb-1 text-xs text-gray-400">In your resume</p><Chips items={a.keywords.matched} tone="good" /></div>
                 <div><p className="mb-1 text-xs text-gray-400">Missing (add only if true)</p><Chips items={a.keywords.missing} tone="bad" /></div>
               </>
             ) : (
-              <><h3 className="text-sm font-semibold text-white">Skills detected</h3><Chips items={a.skills} tone="good" /><p className="text-xs text-gray-500">Add a job description to see which keywords that role needs.</p></>
+              <><h3 className="text-sm font-semibold text-gray-100">Skills detected</h3><Chips items={a.skills} tone="good" /><p className="text-xs text-gray-500">Add a job description to see which keywords that role needs.</p></>
             )}
           </div>
         </div>
@@ -82,7 +81,7 @@ export function AnalysisReport({ a }: { a: ResumeAnalysis }) {
 
       {a.bullet_feedback.length > 0 && (
         <div className="card card-pad">
-          <h3 className="mb-3 text-sm font-semibold text-white">Bullet-by-bullet feedback</h3>
+          <h3 className="mb-3 text-sm font-semibold text-gray-100">Bullet-by-bullet feedback</h3>
           <ul className="space-y-3">
             {a.bullet_feedback.map((f, i) => (
               <li key={i} className="rounded-lg border border-gray-800 p-3">
@@ -91,7 +90,7 @@ export function AnalysisReport({ a }: { a: ResumeAnalysis }) {
                 {f.suggestion && (
                   <div className="mt-2 flex items-start gap-2 rounded-md bg-emerald-500/10 p-2 text-sm text-emerald-200">
                     <Sparkles className="mt-0.5 h-4 w-4 shrink-0" /><span className="flex-1">{f.suggestion}</span>
-                    <button type="button" aria-label="Copy suggestion" className="text-emerald-300 hover:text-white" onClick={() => copy(f.suggestion!)}><Copy className="h-4 w-4" /></button>
+                    <button type="button" aria-label="Copy suggestion" className="text-emerald-300 hover:text-gray-100" onClick={() => copy(f.suggestion!)}><Copy className="h-4 w-4" /></button>
                   </div>
                 )}
               </li>
@@ -115,8 +114,8 @@ function ResumeSource({ hasResume, mode, setMode, text, setText }: { hasResume: 
   return (
     <div className="space-y-2">
       <div className="flex flex-wrap gap-2 text-sm">
-        <button type="button" className={`rounded-full px-3 py-1 ${mode === 'uploaded' ? 'bg-brand-500 text-white' : 'bg-gray-800 text-gray-300'}`} disabled={!hasResume} onClick={() => setMode('uploaded')}>Uploaded resume</button>
-        <button type="button" className={`rounded-full px-3 py-1 ${mode === 'paste' ? 'bg-brand-500 text-white' : 'bg-gray-800 text-gray-300'}`} onClick={() => setMode('paste')}>Paste / edit text</button>
+        <button type="button" className={`rounded-full px-3 py-1 ${mode === 'uploaded' ? 'bg-brand-400/100 text-white' : 'bg-gray-800 text-gray-300'}`} disabled={!hasResume} onClick={() => setMode('uploaded')}>Uploaded resume</button>
+        <button type="button" className={`rounded-full px-3 py-1 ${mode === 'paste' ? 'bg-brand-400/100 text-white' : 'bg-gray-800 text-gray-300'}`} onClick={() => setMode('paste')}>Paste / edit text</button>
       </div>
       {!hasResume && mode === 'uploaded' && <p className="text-xs text-amber-400">No resume uploaded yet. Upload one in Settings → Profile, or paste the text.</p>}
       {mode === 'paste' && <textarea className="input min-h-[220px] font-mono text-xs" placeholder="Paste your resume text here" value={text} onChange={(e) => setText(e.target.value)} />}
@@ -125,9 +124,19 @@ function ResumeSource({ hasResume, mode, setMode, text, setText }: { hasResume: 
 }
 
 function AnalyzeTab({ ctx }: { ctx: ReturnType<typeof useUsage> }) {
+  const [params] = useSearchParams()
+  const docId = params.get('doc')
   const hasResume = !!ctx.usage?.has_resume
   const [mode, setMode] = useState<'uploaded' | 'paste'>('uploaded')
   const [text, setText] = useState('')
+  // "Improve Resume" from My Resumes opens that exact tailored resume as the text to analyze.
+  useEffect(() => {
+    if (!docId) return
+    toolsApi.documents('resume').then((rows) => {
+      const d = rows.find((x) => String(x.id) === docId)
+      if (d) { setMode('paste'); setText(d.content) }
+    }).catch(() => undefined)
+  }, [docId])
   const [jd, setJd] = useState('')
   const [busy, setBusy] = useState(false)
   const [result, setResult] = useState<ResumeAnalysis | null>(null)
@@ -181,6 +190,13 @@ function TailorTab({ ctx, onSaved }: { ctx: ReturnType<typeof useUsage>; onSaved
   const [doc, setDoc] = useState<CareerDocument | null>(null)
   const [template, setTemplate] = useState('classic')
   useEffect(() => { if (ctx.usage && !hasResume) setMode('paste') }, [ctx.usage, hasResume])
+  // A starter template picked in Resume Library arrives here as the text to tailor.
+  useEffect(() => {
+    try {
+      const seed = sessionStorage.getItem('jp_seed_resume')
+      if (seed) { sessionStorage.removeItem('jp_seed_resume'); setMode('paste'); setText(seed) }
+    } catch { /* storage unavailable */ }
+  }, [])
   useEffect(() => {
     if (mode === 'paste' && !text && hasResume) toolsApi.resume().then((r) => setText((t) => t || r.text || '')).catch(() => undefined)
   }, [mode, text, hasResume])
@@ -230,13 +246,13 @@ function TailorTab({ ctx, onSaved }: { ctx: ReturnType<typeof useUsage>; onSaved
           <div className="card card-pad flex flex-wrap items-center gap-6">
             <div className="flex items-center gap-3"><ProgressRing value={result.score_before} size={64} label={`${result.score_before}`} /><ArrowRight className="h-5 w-5 text-gray-500" /><ProgressRing value={result.score_after} size={80} label={`${result.score_after}`} /></div>
             <div className="min-w-0 flex-1">
-              <p className="text-lg font-semibold text-white">ATS score {result.score_after >= result.score_before ? `+${result.score_after - result.score_before}` : result.score_after - result.score_before} for this job</p>
+              <p className="text-lg font-semibold text-gray-100">ATS score {result.score_after >= result.score_before ? `+${result.score_after - result.score_before}` : result.score_after - result.score_before} for this job</p>
               <ul className="mt-1 space-y-0.5">{result.changes.map((c) => <li key={c} className="text-sm text-gray-400">✓ {c}</li>)}</ul>
             </div>
           </div>
           {result.missing_keywords.length > 0 && (
             <div className="card card-pad">
-              <h3 className="text-sm font-semibold text-white">Missing keywords</h3>
+              <h3 className="text-sm font-semibold text-gray-100">Missing keywords</h3>
               <p className="mb-2 text-xs text-gray-400">Select the ones you genuinely have and we'll add them to your skills. We never add skills you don't confirm.</p>
               <div className="flex flex-wrap gap-1.5">
                 {result.missing_keywords.map((k) => {
@@ -249,7 +265,7 @@ function TailorTab({ ctx, onSaved }: { ctx: ReturnType<typeof useUsage>; onSaved
           )}
           <div className="card card-pad space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="text-sm font-semibold text-white">Tailored resume</h3>
+              <h3 className="text-sm font-semibold text-gray-100">Tailored resume</h3>
               <div className="flex gap-2">
                 {doc && <button type="button" className="btn-secondary btn-sm" disabled={content === doc.content && template === doc.template} onClick={save}>Save edits</button>}
                 {doc && <Link className="btn-secondary btn-sm" to={`/cover-letters?doc=${doc.id}`}>Write cover letter</Link>}
@@ -303,7 +319,7 @@ function TemplatesTab() {
                 </div>
               ))}
             </div>
-            <h3 className="font-semibold text-white">{t.name}</h3>
+            <h3 className="font-semibold text-gray-100">{t.name}</h3>
             <p className="mb-3 mt-1 flex-1 text-xs text-gray-400">{t.description}</p>
             <DownloadBar content={base || SAMPLE} kind="resume" title={`${base ? 'My resume' : 'Sample resume'} - ${t.name}`} template={t.id} />
           </div>
@@ -318,30 +334,26 @@ export default function ResumeStudio() {
   const tab = (TABS.some((t) => t.id === params.get('tab')) ? params.get('tab') : params.get('job') ? 'tailor' : 'analyze') as Tab
   const setTab = (t: Tab) => { const next = new URLSearchParams(params); next.set('tab', t); setParams(next, { replace: true }) }
   const ctx = useUsage()
-  const [docs, setDocs] = useState<CareerDocument[]>([])
-  const [open, setOpen] = useState<CareerDocument | null>(null)
-  useEffect(() => { toolsApi.documents('resume').then(setDocs).catch((e) => toast.error(errorMessage(e))) }, [])
-  const upsert = useCallback((d: CareerDocument) => setDocs((list) => [d, ...list.filter((x) => x.id !== d.id)]), [])
+  const [saved, setSaved] = useState(0)
   const subtitle = useMemo(() => 'Analyze your resume for ATS, tailor it to any job description and download it in an ATS-friendly template.', [])
 
   return (
     <>
-      <PageHeader title="Resume studio" subtitle={subtitle} />
-      <div role="tablist" aria-label="Resume studio" className="mb-4 flex gap-1 overflow-x-auto border-b border-gray-800">
+      <Link to="/resume" className="mb-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-300 hover:underline"><ArrowLeft className="h-4 w-4" />My Resumes{saved > 0 ? ` (${saved} saved)` : ''}</Link>
+      <PageHeader title="Resume editor" subtitle={subtitle} />
+      <div role="tablist" aria-label="Resume editor" className="mb-5 flex gap-6 overflow-x-auto border-b border-gray-800">
         {TABS.map(({ id, label, icon: Icon }) => (
           <button key={id} role="tab" aria-selected={tab === id} onClick={() => setTab(id)}
-            className={`flex shrink-0 items-center gap-2 border-b-2 px-3 py-2 text-sm font-medium ${tab === id ? 'border-brand-400 text-brand-300' : 'border-transparent text-gray-400 hover:text-gray-200'}`}>
-            <Icon className="h-4 w-4" />{label}{id === 'documents' && docs.length > 0 && <span className="rounded-full bg-gray-800 px-1.5 text-[10px]">{docs.length}</span>}
+            className={`-mb-px flex shrink-0 items-center gap-2 border-b-2 px-1 py-3 text-sm font-semibold ${tab === id ? 'border-brand-500 text-gray-100' : 'border-transparent text-gray-400 hover:text-gray-200'}`}>
+            <Icon className="h-4 w-4" />{label}
           </button>
         ))}
       </div>
       <div data-guide="workspace">
         {tab === 'analyze' && <AnalyzeTab ctx={ctx} />}
-        {tab === 'tailor' && <TailorTab ctx={ctx} onSaved={upsert} />}
-        {tab === 'documents' && <div className="card card-pad"><DocumentList docs={docs} onOpen={setOpen} empty="Tailored resumes you create appear here." /></div>}
+        {tab === 'tailor' && <TailorTab ctx={ctx} onSaved={() => setSaved((n) => n + 1)} />}
         {tab === 'templates' && <TemplatesTab />}
       </div>
-      {open && <DocumentEditor doc={open} onClose={() => setOpen(null)} onSaved={(d) => { upsert(d); setOpen(d) }} onDeleted={(id) => setDocs((l) => l.filter((x) => x.id !== id))} />}
     </>
   )
 }

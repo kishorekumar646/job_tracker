@@ -719,6 +719,32 @@ class TemplateOut(BaseModel):
     accent: str
 
 
+class LibraryItem(BaseModel):
+    id: str
+    category_id: str
+    category: str
+    role: str
+    name: str
+    template: str
+    preview: str
+
+
+class LibraryCategory(BaseModel):
+    id: str
+    name: str
+    count: int
+    items: list[LibraryItem]
+
+
+class LibraryCatalog(BaseModel):
+    total: int
+    categories: list[LibraryCategory]
+
+
+class LibraryResume(LibraryItem):
+    content: str
+
+
 class ChatIn(BaseModel):
     message: str = Field(..., min_length=1, max_length=8_000)
 

@@ -1,0 +1,2006 @@
+[
+ {
+  "role": "Civil Engineer",
+  "name": "Gaurav Deshpande",
+  "location": "Pune, India",
+  "email": "gaurav.deshpande@example.com",
+  "phone": "+91 90000 41827",
+  "links": [
+   "linkedin.com/in/gauravdeshpande-civil"
+  ],
+  "headline": "Civil Engineer - Urban Roads and Drainage",
+  "summary": "Civil engineer with 8 years delivering municipal road, culvert and stormwater packages from survey through handover. Strong in quantity take-off and contractor coordination, and cut a 14 km arterial road package cost overrun from 9% to 2% through value engineering.",
+  "skills": [
+   "Design: AutoCAD Civil 3D, STAAD.Pro, IRC:37 pavement design, HEC-RAS drainage modelling",
+   "Site: Total station surveys, quantity take-off, RA bill certification, MS Project",
+   "Standards: IRC codes, IS 456, MoRTH specifications, ISO 45001 site safety"
+  ],
+  "experience": [
+   {
+    "title": "Senior Civil Engineer",
+    "company": "Sahyadri Infra Consultants",
+    "location": "Pune",
+    "period": "Apr 2020 - Present",
+    "bullets": [
+     "Designed pavement and side drains for a 14 km arterial road, cutting bituminous quantities by 11% through revised layer thickness.",
+     "Supervised three contractor crews of 60 workers and kept the programme within 3 weeks of baseline despite two monsoon seasons.",
+     "Certified monthly running bills worth INR 6 crore, catching measurement errors that saved the client INR 18 lakh.",
+     "Introduced a drone survey routine that replaced manual levelling and shortened earthwork verification from five days to one."
+    ]
+   },
+   {
+    "title": "Site Engineer",
+    "company": "Deccan Roadworks Pvt Ltd",
+    "location": "Nashik",
+    "period": "Jul 2016 - Mar 2020",
+    "bullets": [
+     "Set out alignments and culvert positions for a 22 km state highway widening, holding level tolerance within 10 mm.",
+     "Managed concrete cube testing for 4,000 cubic metres of structural concrete, rejecting two batches that failed 28 day strength.",
+     "Coordinated utility shifting with the electricity board and water authority, clearing 31 obstructions before paving began."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.E. Civil Engineering",
+    "school": "College of Engineering Pune",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Chartered Engineer (India), Institution of Engineers, 2022",
+   "NEBOSH International General Certificate, 2019"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Mechanical Engineer",
+  "name": "Hannah Whitlock",
+  "location": "Sheffield, UK",
+  "email": "hannah.whitlock@example.com",
+  "phone": "07700 900142",
+  "links": [
+   "linkedin.com/in/hannahwhitlock-mech",
+   "github.com/hwhitlock-cad"
+  ],
+  "headline": "Mechanical Engineer - Pumps and Thermal Systems",
+  "summary": "Mechanical engineer specialising in centrifugal pump design and heat exchanger sizing for the process industry. Lifted a pump range efficiency by 4 points through impeller redesign and FEA-led weight reduction on casings.",
+  "skills": [
+   "CAD/Analysis: SolidWorks, ANSYS Mechanical, ANSYS Fluent, MATLAB",
+   "Methods: DFMEA, GD&T per ASME Y14.5, tolerance stack-up, test rig design",
+   "Standards: ISO 9906 pump testing, API 610, PED 2014/68/EU"
+  ],
+  "experience": [
+   {
+    "title": "Design Engineer, Pumps",
+    "company": "Pennine Fluid Systems",
+    "location": "Sheffield",
+    "period": "Sep 2019 - Present",
+    "bullets": [
+     "Redesigned the impeller of a 75 kW end-suction pump, raising hydraulic efficiency from 71% to 75% at duty point.",
+     "Ran ANSYS static and modal analysis on cast iron volutes, removing 6.2 kg per unit without breaching stress limits.",
+     "Specified a test rig with 0.5% flow accuracy and wrote the ISO 9906 test procedure now used on every production unit.",
+     "Mentored two apprentices through their first design reviews and drawing release under the company ECN process."
+    ]
+   },
+   {
+    "title": "Graduate Mechanical Engineer",
+    "company": "Calder Thermal Ltd",
+    "location": "Leeds",
+    "period": "Aug 2017 - Aug 2019",
+    "bullets": [
+     "Sized plate heat exchangers for 40 district heating quotations using in-house spreadsheets and verified results with vendor software.",
+     "Produced fabrication drawings with full GD&T callouts, cutting workshop queries by roughly a third over twelve months.",
+     "Investigated a recurring seal failure and traced it to shaft deflection, leading to a bearing change that ended warranty returns."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MEng Mechanical Engineering",
+    "school": "University of Sheffield",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "IMechE Incorporated Engineer registration, 2022",
+   "Certified SolidWorks Professional, Dassault Systemes, 2018"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Electrical Engineer",
+  "name": "Ibrahim Okafor",
+  "location": "Lagos, Nigeria",
+  "email": "ibrahim.okafor@example.com",
+  "phone": "+234 803 555 0114",
+  "links": [
+   "linkedin.com/in/ibrahimokafor-power"
+  ],
+  "headline": "Electrical Engineer - Substations and Power Distribution",
+  "summary": "Electrical engineer with 9 years on 11 kV and 33 kV distribution networks and industrial substations. Led protection coordination that reduced unplanned feeder trips by 27% across a 120 MVA network.",
+  "skills": [
+   "Power systems: ETAP load flow and short circuit, DIgSILENT PowerFactory, protection relay coordination",
+   "Equipment: 33/11 kV transformers, vacuum circuit breakers, SCADA RTUs, earthing design",
+   "Standards: IEC 60076, IEC 61850, IEEE 80, Nigerian NESIS regulations"
+  ],
+  "experience": [
+   {
+    "title": "Lead Electrical Engineer",
+    "company": "Lekki Power Distribution Company",
+    "location": "Lagos",
+    "period": "Jan 2019 - Present",
+    "bullets": [
+     "Reviewed relay settings on 48 feeders using ETAP studies, reducing unplanned trips by 27% within the first year.",
+     "Commissioned four 33/11 kV substations, witnessing factory and site acceptance tests for transformers rated 15 MVA each.",
+     "Designed an earthing grid upgrade that brought step and touch voltages below IEEE 80 limits at a high-risk site.",
+     "Directed a team of 14 technicians and cut average fault restoration time from 4.5 hours to 2.8 hours."
+    ]
+   },
+   {
+    "title": "Electrical Design Engineer",
+    "company": "Niger Delta Engineering Services",
+    "location": "Port Harcourt",
+    "period": "Jun 2015 - Dec 2018",
+    "bullets": [
+     "Prepared single line diagrams and cable schedules for a 6 MW industrial plant using AutoCAD Electrical.",
+     "Calculated cable sizing and voltage drop for 200 circuits, saving about 8% in copper cost through optimised routes.",
+     "Supported energisation of two gas turbine generator sets and logged punch items to closure within 5 weeks."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Eng. Electrical and Electronic Engineering",
+    "school": "University of Lagos",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "COREN Registered Engineer, 2018",
+   "Certified Energy Manager, AEE, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Structural Engineer",
+  "name": "Jasmine Tan",
+  "location": "Singapore",
+  "email": "jasmine.tan@example.com",
+  "phone": "+65 5550 0123",
+  "links": [
+   "linkedin.com/in/jasminetan-structures"
+  ],
+  "headline": "Structural Engineer - Reinforced Concrete and Steel Buildings",
+  "summary": "Structural engineer designing mid-rise residential and commercial buildings in reinforced concrete and structural steel. Optimised a 28-storey transfer structure to save 640 tonnes of rebar while meeting Eurocode requirements.",
+  "skills": [
+   "Analysis: ETABS, SAFE, Tekla Structural Designer, RAM Connection",
+   "Detailing: Revit Structure, Tekla Structures, BIM coordination with Navisworks",
+   "Codes: Eurocode 2, 3 and 8, Singapore NA, BCA submission requirements"
+  ],
+  "experience": [
+   {
+    "title": "Structural Engineer",
+    "company": "Merlion Structures Partnership",
+    "location": "Singapore",
+    "period": "Mar 2018 - Present",
+    "bullets": [
+     "Designed the transfer plate and core walls of a 28-storey tower, trimming 640 tonnes of reinforcement through iterative ETABS modelling.",
+     "Prepared BCA structural submissions for 11 projects with no resubmission requests from the authority.",
+     "Led weekly BIM clash meetings that resolved 300 plus clashes between structure and services before shop drawings issued.",
+     "Checked temporary works and basement shoring designs for excavations up to 14 m deep beside an operating MRT line."
+    ]
+   },
+   {
+    "title": "Graduate Structural Engineer",
+    "company": "Straits Design Consultants",
+    "location": "Singapore",
+    "period": "Jul 2015 - Feb 2018",
+    "bullets": [
+     "Modelled steel portal frames for four logistics warehouses and cut steel weight by 9% through member optimisation.",
+     "Drafted connection details and calculation packages reviewed by senior checkers with under two comments per package.",
+     "Inspected pile caps and slab pours on site, recording non-conformances that were closed out within two days."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Eng. Civil and Structural Engineering",
+    "school": "Nanyang Technological University",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Professional Engineer (Civil), PEB Singapore, 2021"
+  ],
+  "achievements": [
+   "Singapore Structural Steel Society design award shortlist, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "achievements",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Chemical Engineer",
+  "name": "Kavita Iyer",
+  "location": "Vadodara, India",
+  "email": "kavita.iyer@example.com",
+  "phone": "+91 90000 53216",
+  "links": [
+   "linkedin.com/in/kavitaiyer-chem"
+  ],
+  "headline": "Chemical Engineer - Batch Process Scale-up",
+  "summary": "Chemical engineer who scales specialty chemical batches from pilot to plant while holding yield and safety targets. Raised an intermediate yield from 82% to 91% by redesigning the dosing and crystallisation profile.",
+  "skills": [
+   "Process: Aspen Plus, HYSYS, P&ID reading, mass and energy balances, scale-up",
+   "Safety: HAZOP facilitation, LOPA, SIL assessment, MSDS review",
+   "Plant: Reactors, centrifuges, dryers, distillation columns, DCS operation"
+  ],
+  "experience": [
+   {
+    "title": "Process Development Engineer",
+    "company": "Narmada Specialty Chemicals",
+    "location": "Vadodara",
+    "period": "Jun 2018 - Present",
+    "bullets": [
+     "Redesigned the crystallisation cooling curve for an agrochemical intermediate, lifting yield from 82% to 91% over 20 batches.",
+     "Facilitated HAZOP sessions on three new reactor trains and closed 46 action items before the first campaign.",
+     "Scaled a 5 L lab route to a 6,000 L reactor, reconciling heat transfer data to avoid a thermal runaway risk.",
+     "Trained 30 operators on revised batch records, reducing deviations per campaign from 11 to 4."
+    ]
+   },
+   {
+    "title": "Trainee Process Engineer",
+    "company": "Gujarat Solvents Ltd",
+    "location": "Ankleshwar",
+    "period": "Jul 2016 - May 2018",
+    "bullets": [
+     "Monitored a solvent recovery column and raised recovery from 93% to 96% by adjusting reflux ratio and feed tray.",
+     "Prepared mass balance sheets for six product lines used in the annual cost audit.",
+     "Investigated effluent COD exceedances and recommended a pre-treatment step that brought discharge within consent limits."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Tech. Chemical Engineering",
+    "school": "Institute of Chemical Technology, Mumbai",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Process Safety Management Certificate, IChemE, 2020",
+   "Six Sigma Green Belt, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Project Engineer",
+  "name": "Liam Gallagher-Ross",
+  "location": "Brisbane, Australia",
+  "email": "liam.gallagherross@example.com",
+  "phone": "0491 570 118",
+  "links": [
+   "linkedin.com/in/liamgallagherross"
+  ],
+  "headline": "Project Engineer - Industrial Construction",
+  "summary": "Project engineer coordinating mechanical and electrical packages on mining and industrial construction projects. Recovered a seven week schedule slip on a conveyor upgrade through re-sequenced shutdown works and daily subcontractor lookaheads.",
+  "skills": [
+   "Controls: Primavera P6, Procore, cost reporting, change order management, RFI tracking",
+   "Delivery: Subcontractor management, shutdown planning, handover documentation",
+   "Compliance: AS/NZS 4801, Queensland WHS Act, ITP and quality hold points"
+  ],
+  "experience": [
+   {
+    "title": "Project Engineer",
+    "company": "Burdekin Industrial Contractors",
+    "location": "Brisbane",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Managed a AUD 14 million conveyor replacement, recovering seven weeks of delay by re-sequencing shutdown tasks.",
+     "Processed 85 variations and RFIs, keeping approved cost growth to 3.1% of contract value.",
+     "Ran daily lookaheads with six subcontractors and lifted planned-versus-actual progress from 78% to 94%.",
+     "Compiled handover dossiers with ITPs, test records and as-built drawings accepted by the client in one review."
+    ]
+   },
+   {
+    "title": "Assistant Project Engineer",
+    "company": "Coral Coast Engineering",
+    "location": "Gladstone",
+    "period": "Jan 2017 - Jan 2020",
+    "bullets": [
+     "Tracked material deliveries for a gas processing upgrade, expediting 19 late items that threatened the critical path.",
+     "Maintained the project risk register with 40 entries and reported movements at fortnightly steering meetings.",
+     "Audited contractor safety documentation for 150 workers and closed all non-conformances before mobilisation."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Engineering (Honours) Mechanical",
+    "school": "University of Queensland",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "White Card and Working at Heights, 2020",
+   "PMP, Project Management Institute, 2023"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Graduate Engineer",
+  "name": "Lakshmi Narayanan",
+  "location": "Chennai, India",
+  "email": "lakshmi.narayanan@example.com",
+  "phone": "+91 90000 62471",
+  "links": [
+   "linkedin.com/in/lakshminarayanan-eng"
+  ],
+  "headline": "Graduate Engineer - Mechanical, Automotive Focus",
+  "summary": "Recent mechanical engineering graduate with internship experience in an automotive components plant and a final-year project on brake disc thermal analysis. Reduced rejection rate on a pilot line by 12% through a simple fixture change.",
+  "skills": [
+   "Tools: SolidWorks, AutoCAD, ANSYS basics, MS Excel, Minitab",
+   "Methods: 5S, Kaizen, root cause analysis, basic GD&T",
+   "Workshop: Lathe, milling, CMM inspection, vernier and micrometer measurement"
+  ],
+  "experience": [
+   {
+    "title": "Graduate Engineer Trainee",
+    "company": "Coromandel Auto Components",
+    "location": "Chennai",
+    "period": "Jul 2024 - Present",
+    "bullets": [
+     "Rotate through machining, assembly and quality departments, completing three process improvement mini-projects in the first six months.",
+     "Redesigned a drilling fixture that cut part loading time by 18 seconds and lowered rejection by 12% on a pilot line.",
+     "Record daily rejection data in Minitab and present weekly Pareto charts to the production head."
+    ]
+   },
+   {
+    "title": "Engineering Intern",
+    "company": "Adyar Precision Works",
+    "location": "Chennai",
+    "period": "May 2023 - Jul 2023",
+    "bullets": [
+     "Measured 250 shaft samples on a CMM and flagged a taper trend that led to a tool change.",
+     "Drew 14 jigs and fixtures in AutoCAD for the tool room, each checked and approved by a senior designer."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.E. Mechanical Engineering, 8.6 CGPA",
+    "school": "Anna University, College of Engineering Guindy",
+    "year": "2024"
+   }
+  ],
+  "certifications": [
+   "CSWA SolidWorks Associate, 2023",
+   "Lean Six Sigma Yellow Belt, 2024"
+  ],
+  "achievements": [
+   "Final-year project on brake disc thermal analysis rated best in department"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "skills",
+   "experience",
+   "certifications",
+   "achievements"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Environmental Engineer",
+  "name": "Grace Mwangi",
+  "location": "Nairobi, Kenya",
+  "email": "grace.mwangi@example.com",
+  "phone": "+254 700 555 019",
+  "links": [
+   "linkedin.com/in/gracemwangi-env"
+  ],
+  "headline": "Environmental Engineer - Water Quality and EIA",
+  "summary": "Environmental engineer who prepares impact assessments and designs wastewater treatment for agro-processing and municipal clients. Brought a flower farm effluent system into NEMA compliance and cut discharge BOD by 88%.",
+  "skills": [
+   "Assessment: ESIA preparation, baseline surveys, GIS with QGIS, stakeholder consultation",
+   "Treatment: Constructed wetlands, activated sludge, anaerobic digesters, BOD and COD testing",
+   "Standards: NEMA regulations, IFC Performance Standards, ISO 14001"
+  ],
+  "experience": [
+   {
+    "title": "Environmental Engineer",
+    "company": "Rift Valley Environmental Consultants",
+    "location": "Nairobi",
+    "period": "Feb 2019 - Present",
+    "bullets": [
+     "Designed a constructed wetland and settling system for a flower farm, cutting discharge BOD by 88% to meet NEMA limits.",
+     "Authored ESIA reports for nine projects, all approved by the regulator without a request for major revision.",
+     "Led consultations with 400 community members near a proposed quarry and logged concerns into the mitigation plan.",
+     "Mapped groundwater monitoring wells in QGIS and set a quarterly sampling plan covering 22 boreholes."
+    ]
+   },
+   {
+    "title": "Junior Environmental Engineer",
+    "company": "Lake Victoria Water Services",
+    "location": "Kisumu",
+    "period": "Aug 2016 - Jan 2019",
+    "bullets": [
+     "Operated bench tests for a 5,000 cubic metre per day treatment plant and tuned alum dosing to cut chemical spend by 14%.",
+     "Audited sludge handling practices at six sites and issued corrective actions tracked to closure.",
+     "Compiled monthly effluent compliance returns with no late submissions across 30 months."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Sc. Environmental Engineering",
+    "school": "Jomo Kenyatta University of Agriculture and Technology",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "NEMA Registered EIA/EA Lead Expert, 2020",
+   "ISO 14001 Lead Auditor, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Quality Engineer",
+  "name": "Harpreet Gill",
+  "location": "Toronto, Canada",
+  "email": "harpreet.gill@example.com",
+  "phone": "416-555-0137",
+  "links": [
+   "linkedin.com/in/harpreetgill-quality"
+  ],
+  "headline": "Quality Engineer - Automotive Supplier Quality",
+  "summary": "Quality engineer experienced in IATF 16949 environments, PPAP submissions and supplier corrective actions. Reduced customer PPM from 420 to 95 in two years by tightening control plans and introducing in-process SPC.",
+  "skills": [
+   "Core tools: APQP, PPAP, FMEA, control plans, MSA gauge R&R, SPC with Minitab",
+   "Problem solving: 8D, 5 Why, Ishikawa, containment and escape point analysis",
+   "Systems: IATF 16949, ISO 9001, internal and supplier audits, CMM programming review"
+  ],
+  "experience": [
+   {
+    "title": "Senior Quality Engineer",
+    "company": "Ontario Stamping and Assembly",
+    "location": "Mississauga",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Cut customer returns from 420 PPM to 95 PPM by adding SPC on three critical bore dimensions and revising control plans.",
+     "Submitted 37 PPAP packages at level 3 and obtained customer approval on first submission for 33 of them.",
+     "Closed 52 customer 8D reports with an average response time of 6 days against a 10 day requirement.",
+     "Audited 18 sub-tier suppliers and placed four on a controlled shipping plan until capability exceeded Cpk 1.67."
+    ]
+   },
+   {
+    "title": "Quality Engineer",
+    "company": "Great Lakes Fasteners",
+    "location": "Hamilton",
+    "period": "Jun 2016 - Feb 2020",
+    "bullets": [
+     "Ran gauge R&R studies on 60 gauges and replaced eleven that exceeded 20% study variation.",
+     "Led internal audits for two IATF surveillance cycles, finishing with zero major nonconformities.",
+     "Introduced mistake-proofing on a thread rolling cell, eliminating a recurring mixed-part escape within one quarter."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.A.Sc. Mechanical Engineering",
+    "school": "University of Waterloo",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "ASQ Certified Quality Engineer, 2019",
+   "IATF 16949 Internal Auditor, 2018",
+   "ASQ Six Sigma Black Belt, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Engineering Manager",
+  "name": "Ian Mackenzie",
+  "location": "Edinburgh, UK",
+  "email": "ian.mackenzie@example.com",
+  "phone": "07700 900268",
+  "links": [
+   "linkedin.com/in/ianmackenzie-engmgr"
+  ],
+  "headline": "Engineering Manager - Offshore Energy Equipment",
+  "summary": "Engineering manager leading 42 mechanical, electrical and controls engineers across subsea equipment programmes. Delivered a GBP 22 million product line on budget and raised on-time design release from 61% to 90%.",
+  "skills": [
+   "Leadership: Resource planning, hiring, performance reviews, engineering budget ownership",
+   "Delivery: Stage-gate NPI, design reviews, risk registers, supplier technical management",
+   "Technical: Subsea systems, API 17 series, DNV class approval, change control"
+  ],
+  "experience": [
+   {
+    "title": "Engineering Manager, Subsea Products",
+    "company": "Forth Subsea Technologies",
+    "location": "Aberdeen",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Lead 42 engineers across four disciplines and delivered a GBP 22 million product line on budget with no safety incidents.",
+     "Raised on-time design release from 61% to 90% by introducing weekly gate readiness reviews and clearer ownership.",
+     "Hired 14 engineers and cut attrition from 16% to 7% through structured career ladders and mentoring.",
+     "Negotiated technical scope with two Tier 1 customers and avoided GBP 1.8 million of unfunded rework."
+    ]
+   },
+   {
+    "title": "Lead Mechanical Engineer",
+    "company": "Forth Subsea Technologies",
+    "location": "Aberdeen",
+    "period": "Apr 2016 - Dec 2020",
+    "bullets": [
+     "Directed design of a 10,000 psi manifold system from concept to qualification testing with a team of eight.",
+     "Introduced a design review checklist that lowered late engineering changes by 35% in two projects.",
+     "Presented DNV class submissions and closed all comments within the programme window."
+    ]
+   },
+   {
+    "title": "Mechanical Engineer",
+    "company": "Tay Marine Engineering",
+    "location": "Dundee",
+    "period": "Aug 2011 - Mar 2016",
+    "bullets": [
+     "Calculated and detailed pressure vessels and skids for North Sea projects under PED and ASME VIII.",
+     "Supported factory acceptance tests for 25 packages and logged punch lists to closure."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MEng Mechanical Engineering",
+    "school": "Heriot-Watt University",
+    "year": "2011"
+   },
+   {
+    "degree": "MBA (part-time)",
+    "school": "University of Edinburgh Business School",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "Chartered Engineer, Engineering Council UK, 2016"
+  ],
+  "achievements": [
+   "Company Engineering Leadership Award, 2023"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Mechatronics Engineer",
+  "name": "Jun Kobayashi",
+  "location": "Nagoya, Japan",
+  "email": "jun.kobayashi@example.com",
+  "phone": "+81 90 5550 0145",
+  "links": [
+   "linkedin.com/in/junkobayashi-mechatronics",
+   "github.com/jkobayashi-mecha"
+  ],
+  "headline": "Mechatronics Engineer - Robotic Assembly Cells",
+  "summary": "Mechatronics engineer building robotic pick and place and screw-driving cells that blend mechanical design, servo control and vision. Shortened a cell cycle time from 9.4 s to 6.8 s while holding 99.7% first-pass yield.",
+  "skills": [
+   "Mechanical and electrical: SolidWorks, EPLAN, servo and stepper drive sizing, pneumatics",
+   "Control: Mitsubishi and Omron PLCs, ladder and structured text, EtherCAT, ROS 2 basics",
+   "Vision and robotics: Keyence vision systems, 6-axis robot programming, OpenCV, Python"
+  ],
+  "experience": [
+   {
+    "title": "Mechatronics Engineer",
+    "company": "Chubu Automation Systems",
+    "location": "Nagoya",
+    "period": "Apr 2020 - Present",
+    "bullets": [
+     "Developed a robotic screw-driving cell that cut cycle time from 9.4 s to 6.8 s with 99.7% first-pass yield.",
+     "Integrated a Keyence vision inspection step that detected missing washers and removed one manual inspector per shift.",
+     "Wrote PLC sequences and an operator HMI for four cells, reducing commissioning time on site by 30%.",
+     "Documented electrical drawings in EPLAN and trained maintenance staff on fault recovery routines."
+    ]
+   },
+   {
+    "title": "Junior Controls Engineer",
+    "company": "Aichi Motion Components",
+    "location": "Toyota City",
+    "period": "Apr 2017 - Mar 2020",
+    "bullets": [
+     "Tuned servo loops on three linear axes and reduced settling time by 22% without introducing vibration.",
+     "Built a Python data logger that captured motor current trends and warned of bearing wear two weeks ahead.",
+     "Assisted with a ROS 2 prototype for an autonomous cart and tested it on a 600 square metre shop floor."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "M.Eng. Mechanical Systems and Robotics",
+    "school": "Nagoya Institute of Technology",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Industrial Robot Teaching Safety Training, JISHA, 2018",
+   "Mitsubishi Electric FA Certified Engineer, 2019"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Biomedical Engineer",
+  "name": "Kiran Rao",
+  "location": "Bengaluru, India",
+  "email": "kiran.rao@example.com",
+  "phone": "+91 90000 74392",
+  "links": [
+   "linkedin.com/in/kiranrao-biomed"
+  ],
+  "headline": "Biomedical Engineer - Clinical Equipment and Regulatory",
+  "summary": "Biomedical engineer maintaining and validating infusion pumps, ventilators and patient monitors across a multi-site hospital group. Raised equipment uptime from 93% to 98.5% and prepared the group for NABH accreditation.",
+  "skills": [
+   "Equipment: Ventilators, infusion pumps, defibrillators, patient monitors, anaesthesia machines",
+   "Testing: Fluke electrical safety analysers, flow analysers, calibration, preventive maintenance planning",
+   "Quality: IEC 60601, ISO 13485 basics, NABH standards, CMMS asset management"
+  ],
+  "experience": [
+   {
+    "title": "Biomedical Engineer",
+    "company": "Medicus Hospital Group",
+    "location": "Bengaluru",
+    "period": "Sep 2019 - Present",
+    "bullets": [
+     "Managed 2,100 clinical assets across three hospitals and raised equipment uptime from 93% to 98.5% via planned servicing.",
+     "Introduced a CMMS and barcode asset tags, cutting emergency call-outs by 24% in the first year.",
+     "Performed IEC 60601 electrical safety tests on 600 devices annually, withdrawing 19 units found out of tolerance.",
+     "Prepared documentation for NABH accreditation and passed the biomedical equipment standards audit with no findings."
+    ]
+   },
+   {
+    "title": "Service Engineer",
+    "company": "Vitalcare Medical Systems",
+    "location": "Hyderabad",
+    "period": "Jul 2016 - Aug 2019",
+    "bullets": [
+     "Installed and commissioned patient monitors at 35 hospitals and trained nursing staff in safe operation.",
+     "Diagnosed ventilator pressure sensor faults and cut repeat service visits by 20% with a revised checklist.",
+     "Calibrated infusion pumps to within 2% flow accuracy and maintained traceable calibration records."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.E. Biomedical Engineering",
+    "school": "R.V. College of Engineering",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Certified Biomedical Equipment Technician, AAMI, 2021",
+   "Medical Device Quality Systems (ISO 13485) Internal Auditor, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Geotechnical Engineer",
+  "name": "Gareth Llewellyn",
+  "location": "Cardiff, UK",
+  "email": "gareth.llewellyn@example.com",
+  "phone": "07700 900377",
+  "links": [
+   "linkedin.com/in/garethllewellyn-geotech"
+  ],
+  "headline": "Geotechnical Engineer - Foundations and Slope Stability",
+  "summary": "Geotechnical engineer designing piled foundations, retaining walls and embankments for rail and housing schemes. Redesigned a cutting slope to save GBP 480,000 of earthworks while maintaining a factor of safety above 1.4.",
+  "skills": [
+   "Analysis: PLAXIS 2D, Slope/W, Oasys Pile, settlement and bearing capacity calculations",
+   "Investigation: Borehole logging, CPT interpretation, laboratory test scheduling, ground models",
+   "Codes: Eurocode 7, BS 5930, BS EN 1997, CIRIA guidance"
+  ],
+  "experience": [
+   {
+    "title": "Senior Geotechnical Engineer",
+    "company": "Severn Ground Engineering",
+    "location": "Cardiff",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Redesigned a 12 m railway cutting slope, saving GBP 480,000 of earthworks with a factor of safety of 1.4.",
+     "Specified CFA pile layouts for four housing sites and reduced pile count by 15% using load test data.",
+     "Interpreted CPT and borehole data into ground models for 25 sites and wrote Geotechnical Design Reports to Eurocode 7.",
+     "Supervised ground investigation contractors and reduced sample rejection by tightening logging and storage procedures."
+    ]
+   },
+   {
+    "title": "Geotechnical Engineer",
+    "company": "Brecon Geosciences",
+    "location": "Newport",
+    "period": "Sep 2015 - Dec 2019",
+    "bullets": [
+     "Logged boreholes and trial pits on 40 plus investigations and scheduled laboratory testing against project specifications.",
+     "Modelled consolidation settlement beneath a 5 m embankment on soft clay using PLAXIS and proposed wick drains.",
+     "Monitored inclinometers and settlement markers on a retaining wall and flagged movement above trigger levels."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSc Geotechnical Engineering",
+    "school": "Cardiff University",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Chartered Engineer (ICE), 2020",
+   "Registered Ground Engineering Professional, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Process Engineer",
+  "name": "Indira Pillai",
+  "location": "Kochi, India",
+  "email": "indira.pillai@example.com",
+  "phone": "+91 90000 85147",
+  "links": [
+   "linkedin.com/in/indirapillai-process"
+  ],
+  "headline": "Process Engineer - Food and Beverage Processing",
+  "summary": "Process engineer optimising thermal processing, CIP and packaging lines in beverage plants. Increased line OEE from 68% to 81% and reduced water use per litre by 19% through CIP optimisation.",
+  "skills": [
+   "Process: P&IDs, heat and mass balance, pasteurisation validation, CIP design, utilities sizing",
+   "Improvement: OEE analysis, value stream mapping, SMED, statistical process control",
+   "Compliance: HACCP, FSSAI, ISO 22000, GMP documentation"
+  ],
+  "experience": [
+   {
+    "title": "Process Engineer",
+    "company": "Malabar Beverages Pvt Ltd",
+    "location": "Kochi",
+    "period": "Aug 2019 - Present",
+    "bullets": [
+     "Optimised CIP cycles on four filling lines and cut water use per litre produced by 19%.",
+     "Raised line OEE from 68% to 81% using changeover reduction and loss tracking dashboards.",
+     "Validated a tunnel pasteuriser for 12,000 bottles per hour and documented lethality calculations for audits.",
+     "Managed a Rs 1.4 crore heat recovery project that now saves roughly 160 tonnes of steam per year."
+    ]
+   },
+   {
+    "title": "Production Trainee Engineer",
+    "company": "Periyar Dairy Cooperative",
+    "location": "Aluva",
+    "period": "Jul 2017 - Jul 2019",
+    "bullets": [
+     "Monitored pasteuriser and homogeniser performance and logged deviations against HACCP critical limits.",
+     "Redrew P&IDs for the milk reception area and corrected 27 discrepancies against the installed plant.",
+     "Cut product loss at changeover by 8% by revising flush volumes and sequence."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Tech. Chemical Engineering",
+    "school": "National Institute of Technology Calicut",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "HACCP Level 3, 2018",
+   "Lean Six Sigma Green Belt, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Manufacturing Engineer",
+  "name": "Jacob Steinberg",
+  "location": "Milwaukee, USA",
+  "email": "jacob.steinberg@example.com",
+  "phone": "414-555-0161",
+  "links": [
+   "linkedin.com/in/jacobsteinberg-mfg"
+  ],
+  "headline": "Manufacturing Engineer - CNC Machining and Lean Cells",
+  "summary": "Manufacturing engineer for precision machined components in hydraulic and off-highway equipment. Cut cycle times on high-volume parts by 24% and saved 380,000 dollars annually by consolidating tooling.",
+  "skills": [
+   "Machining: Mastercam, 5-axis CNC programming, fixture design, cutting tool selection",
+   "Lean: Cell layout, SMED, standard work, time studies, 5S, Kanban",
+   "Quality and ERP: CMM, SPC, Epicor, work instructions, PFMEA"
+  ],
+  "experience": [
+   {
+    "title": "Senior Manufacturing Engineer",
+    "company": "Lakeshore Hydraulic Components",
+    "location": "Milwaukee",
+    "period": "May 2019 - Present",
+    "bullets": [
+     "Reprogrammed toolpaths in Mastercam for valve bodies, cutting cycle time 24% and extending insert life by 30%.",
+     "Consolidated 140 cutting tool types to 95 and saved 380,000 dollars per year in inventory and purchasing costs.",
+     "Designed a lean machining cell for three product families, reducing work in process by 42% and floor space by 18%.",
+     "Wrote standard work and training for 25 machinists, lowering scrap on the cell from 3.4% to 1.6%."
+    ]
+   },
+   {
+    "title": "Manufacturing Engineer",
+    "company": "Badger State Gear Works",
+    "location": "Racine",
+    "period": "Jun 2015 - Apr 2019",
+    "bullets": [
+     "Specified fixtures and workholding for gear housings, achieving positional repeatability within 0.02 mm.",
+     "Ran time studies on six assembly stations and rebalanced the line to lift output by 15% without overtime.",
+     "Maintained PFMEA documents and drove corrective actions on the top five scrap causes."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.S. Industrial and Manufacturing Engineering",
+    "school": "Marquette University",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "SME Certified Manufacturing Engineer, 2018",
+   "Lean Six Sigma Green Belt, 2020"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Aerospace Engineer",
+  "name": "Katherine Doyle",
+  "location": "Bristol, UK",
+  "email": "katherine.doyle@example.com",
+  "phone": "07700 900486",
+  "links": [
+   "linkedin.com/in/katherinedoyle-aero"
+  ],
+  "headline": "Aerospace Engineer - Aircraft Structures and Stress",
+  "summary": "Aerospace stress engineer with 7 years analysing composite and metallic airframe structures for regional aircraft. Released repair schemes that returned a grounded fleet to service three weeks early and trimmed 38 kg from a fuselage section.",
+  "skills": [
+   "Analysis: MSC Nastran, Patran, hand calculations, fatigue and damage tolerance, composite laminate analysis",
+   "Design: CATIA V5, fasteners and joints, repair schemes, material allowables from CMH-17",
+   "Certification: EASA Part 21J, CS-25, configuration control, stress reports"
+  ],
+  "experience": [
+   {
+    "title": "Stress Engineer",
+    "company": "Avon Aerostructures",
+    "location": "Bristol",
+    "period": "Oct 2019 - Present",
+    "bullets": [
+     "Produced Nastran and hand-calculated stress reports for fuselage frames, supporting a 38 kg weight reduction on one section.",
+     "Authored structural repair schemes for a fatigue crack finding that returned grounded aircraft to service three weeks early.",
+     "Validated composite panel layups against CMH-17 allowables and closed all certification authority comments within the window.",
+     "Reviewed supplier stress data for 120 plus components and rejected eight packages with insufficient margins."
+    ]
+   },
+   {
+    "title": "Graduate Structures Engineer",
+    "company": "Severnside Aviation Services",
+    "location": "Filton",
+    "period": "Sep 2017 - Sep 2019",
+    "bullets": [
+     "Assessed damage on wing lower skin panels and assigned disposition within the structural repair manual limits.",
+     "Modelled bolted joints with local finite element models and correlated results to coupon test data within 6%.",
+     "Maintained configuration records for 60 engineering orders under the Part 21J design organisation."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MEng Aerospace Engineering",
+    "school": "University of Bristol",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Chartered Engineer, Royal Aeronautical Society, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Water Resources Engineer",
+  "name": "Joseph Banda",
+  "location": "Lusaka, Zambia",
+  "email": "joseph.banda@example.com",
+  "phone": "+260 97 555 0182",
+  "links": [
+   "linkedin.com/in/josephbanda-water"
+  ],
+  "headline": "Water Resources Engineer - Irrigation and Hydrology",
+  "summary": "Water resources engineer designing smallholder irrigation schemes and flood protection in the Zambezi basin. Delivered irrigation for 1,800 hectares and raised water use efficiency by 30% over flood methods.",
+  "skills": [
+   "Hydrology: HEC-HMS, rainfall-runoff analysis, flood frequency, CROPWAT, reservoir yield studies",
+   "Design: Canal and pipe network design, weirs, EPANET, AutoCAD Civil 3D",
+   "Field: Stream gauging, topographic survey, community water user association training"
+  ],
+  "experience": [
+   {
+    "title": "Water Resources Engineer",
+    "company": "Zambezi Basin Development Agency",
+    "location": "Lusaka",
+    "period": "Feb 2018 - Present",
+    "bullets": [
+     "Designed a gravity-fed irrigation scheme for 1,800 hectares, raising water use efficiency by 30% compared with flood methods.",
+     "Built HEC-HMS flood models for three catchments and set design discharges used for six bridge crossings.",
+     "Trained 12 water user associations in canal operation and fee collection, lifting collection rates from 40% to 72%.",
+     "Supervised construction of two diversion weirs and rejected defective concrete pours before commissioning."
+    ]
+   },
+   {
+    "title": "Assistant Engineer, Hydrology",
+    "company": "Kafue Catchment Authority",
+    "location": "Kitwe",
+    "period": "Aug 2014 - Jan 2018",
+    "bullets": [
+     "Maintained 18 river gauging stations and rebuilt rating curves after the 2016 floods.",
+     "Compiled monthly hydrological bulletins for water allocation decisions affecting 250 permit holders.",
+     "Surveyed canal alignments using GNSS and prepared longitudinal profiles for rehabilitation design."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Eng. Civil Engineering (Water)",
+    "school": "University of Zambia",
+    "year": "2014"
+   },
+   {
+    "degree": "MSc Water Resources Management",
+    "school": "University of Cape Town",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "Registered Engineer, Engineering Institution of Zambia, 2019"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Transport Engineer",
+  "name": "Gwen Ashworth",
+  "location": "Manchester, UK",
+  "email": "gwen.ashworth@example.com",
+  "phone": "07700 900595",
+  "links": [
+   "linkedin.com/in/gwenashworth-transport"
+  ],
+  "headline": "Transport Engineer - Junction Design and Traffic Modelling",
+  "summary": "Transport engineer designing signalised junctions and active travel schemes and modelling their performance. Re-timed a corridor of 9 junctions to cut average peak delay by 17% without new road space.",
+  "skills": [
+   "Modelling: Junctions 10, LinSig, VISSIM, TRANSYT, TRICS trip generation",
+   "Design: AutoCAD, swept path analysis, LTN 1/20 cycle design, DMRB geometric standards",
+   "Delivery: Road safety audits, transport assessments, consultation reports"
+  ],
+  "experience": [
+   {
+    "title": "Senior Transport Engineer",
+    "company": "Mersey Mobility Consultants",
+    "location": "Manchester",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Re-timed signals on a nine-junction corridor using LinSig and VISSIM, cutting average peak delay by 17%.",
+     "Designed protected cycle lanes on a 3.2 km route to LTN 1/20 and secured funding approval from the combined authority.",
+     "Authored transport assessments for five housing developments of up to 800 homes using TRICS and local survey data.",
+     "Coordinated stage 2 road safety audits and resolved 30 audit problems before technical approval."
+    ]
+   },
+   {
+    "title": "Graduate Transport Planner",
+    "company": "Pennine Highways Partnership",
+    "location": "Leeds",
+    "period": "Sep 2016 - Feb 2020",
+    "bullets": [
+     "Ran swept path analysis for bus and refuse vehicles at 60 plus site accesses using AutoCAD.",
+     "Processed ATC and turning count data for 70 survey sites and produced growth-adjusted flow diagrams.",
+     "Prepared technical notes supporting a bus priority scheme that later reduced journey times by about 6 minutes."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSc Transport Planning and Engineering",
+    "school": "University of Leeds",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Member, Institution of Civil Engineers, 2019",
+   "Road Safety Audit Certificate of Competency, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Mining Engineer",
+  "name": "Johan Kruger",
+  "location": "Rustenburg, South Africa",
+  "email": "johan.kruger@example.com",
+  "phone": "+27 82 555 0126",
+  "links": [
+   "linkedin.com/in/johankruger-mining"
+  ],
+  "headline": "Mining Engineer - Underground Platinum Operations",
+  "summary": "Underground mining engineer planning stopes, ventilation and ground support at a mechanised platinum mine. Lifted development advance from 78 to 96 metres per crew per month and kept lost time injuries to zero for 14 months.",
+  "skills": [
+   "Planning: Deswik, Datamine, stope design, scheduling, cut-off grade analysis",
+   "Operations: Ground support design, ventilation surveys, drill and blast design, reconciliation",
+   "Compliance: Mine Health and Safety Act, SANS standards, risk assessment (BRA and IBRA)"
+  ],
+  "experience": [
+   {
+    "title": "Senior Mining Engineer",
+    "company": "Bushveld Platinum Operations",
+    "location": "Rustenburg",
+    "period": "Jan 2019 - Present",
+    "bullets": [
+     "Lifted development advance from 78 to 96 metres per crew per month by redesigning cycle sequencing and drill patterns.",
+     "Planned stopes in Deswik for a 220,000 tonne per month section and held dilution below 9%.",
+     "Updated ground support standards after seismic review, reducing fall of ground incidents by 40% year on year.",
+     "Led baseline risk assessments across 12 working places and closed all high-rated actions within quarter."
+    ]
+   },
+   {
+    "title": "Mine Planning Engineer",
+    "company": "Magaliesberg Mining Services",
+    "location": "Brits",
+    "period": "Feb 2015 - Dec 2018",
+    "bullets": [
+     "Prepared 12-month schedules and reconciled planned tonnes to survey measured tonnes within 3%.",
+     "Carried out ventilation surveys on 8 levels and recommended auxiliary fans that cut face temperatures by 2 degrees.",
+     "Optimised blast designs on a decline, lowering explosives consumption by 7% while keeping fragmentation targets."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Eng. Mining Engineering",
+    "school": "University of Pretoria",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Mine Manager's Certificate of Competency (underground), 2021",
+   "Professional Engineer, ECSA, 2020"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Petroleum Engineer",
+  "name": "Kwame Larbi",
+  "location": "Accra, Ghana",
+  "email": "kwame.larbi@example.com",
+  "phone": "+233 24 555 0173",
+  "links": [
+   "linkedin.com/in/kwamelarbi-petroleum"
+  ],
+  "headline": "Petroleum Engineer - Reservoir and Production Optimisation",
+  "summary": "Petroleum engineer working on offshore oil production wells and reservoir surveillance. Recovered 1,900 barrels per day through well intervention planning and gas lift optimisation across a 14-well field.",
+  "skills": [
+   "Production: Nodal analysis with PROSPER, gas lift optimisation, well testing, decline curve analysis",
+   "Reservoir: Petrel basics, Eclipse simulation review, material balance, PVT analysis",
+   "Operations: Well intervention planning, workover programmes, HSE case, allocation reporting"
+  ],
+  "experience": [
+   {
+    "title": "Production Engineer",
+    "company": "Gulf of Guinea Energy Services",
+    "location": "Takoradi",
+    "period": "Mar 2018 - Present",
+    "bullets": [
+     "Optimised gas lift allocation across 14 wells with PROSPER models, adding 1,900 barrels of oil per day.",
+     "Planned and supervised eight well interventions and delivered 6% below AFE cost on average.",
+     "Maintained decline curves and monthly forecasts that improved production prediction accuracy to within 4%.",
+     "Investigated sand production in two wells and recommended choke changes that stopped erosion damage."
+    ]
+   },
+   {
+    "title": "Reservoir Engineering Assistant",
+    "company": "Atlantic Basin Petroleum Ltd",
+    "location": "Accra",
+    "period": "Aug 2014 - Feb 2018",
+    "bullets": [
+     "Analysed pressure build-up tests on 20 wells and updated permeability and skin estimates for the reservoir model.",
+     "Built PVT correlation sets from laboratory reports and reduced fluid property mismatches in simulation by 12%.",
+     "Prepared quarterly surveillance reports for the regulator covering production, injection and reservoir pressure."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Sc. Petroleum Engineering",
+    "school": "Kwame Nkrumah University of Science and Technology",
+    "year": "2014"
+   },
+   {
+    "degree": "MSc Petroleum Engineering",
+    "school": "University of Aberdeen",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "IWCF Well Control Level 4, 2019",
+   "SPE Member, 2015"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Controls Engineer",
+  "name": "Leila Haddad",
+  "location": "Dubai, UAE",
+  "email": "leila.haddad@example.com",
+  "phone": "+971 50 555 0188",
+  "links": [
+   "linkedin.com/in/leilahaddad-controls"
+  ],
+  "headline": "Controls Engineer - PLC, SCADA and Water Treatment Automation",
+  "summary": "Controls engineer programming PLC and SCADA systems for desalination and water treatment plants. Commissioned automation for a 60,000 cubic metre per day plant and cut nuisance alarms by 70%.",
+  "skills": [
+   "PLC and DCS: Siemens S7-1500, TIA Portal, Allen-Bradley ControlLogix, function block diagrams",
+   "SCADA and networks: WinCC, Ignition, Modbus TCP, Profinet, OPC UA",
+   "Engineering: Loop tuning, I/O lists, FAT and SAT, IEC 61511 basics, alarm rationalisation"
+  ],
+  "experience": [
+   {
+    "title": "Senior Controls Engineer",
+    "company": "Gulf Desalination Engineering",
+    "location": "Dubai",
+    "period": "Jun 2019 - Present",
+    "bullets": [
+     "Programmed and commissioned Siemens PLC control for a 60,000 cubic metre per day RO plant with zero outstanding punch items.",
+     "Rationalised the alarm database of 2,400 tags, cutting nuisance alarms by 70% and operator acknowledgements per shift by half.",
+     "Tuned PID loops for chemical dosing and brought pH control within 0.1 of setpoint.",
+     "Led factory acceptance tests for seven control panels and recorded all deviations in a formal punch register."
+    ]
+   },
+   {
+    "title": "Automation Engineer",
+    "company": "Emirates Process Systems",
+    "location": "Abu Dhabi",
+    "period": "Sep 2015 - May 2019",
+    "bullets": [
+     "Developed Allen-Bradley programs for pumping stations and standardised function blocks reused across 15 sites.",
+     "Built Ignition dashboards that shortened fault diagnosis time for operators from 25 minutes to under 10.",
+     "Prepared I/O lists and loop diagrams for a 3,500 point project and kept drawings aligned through commissioning."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Sc. Electrical and Control Engineering",
+    "school": "American University of Sharjah",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Siemens Certified Programmer TIA Portal, 2018",
+   "ISA Certified Automation Professional, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Design Engineer",
+  "name": "Hugo Lindqvist",
+  "location": "Gothenburg, Sweden",
+  "email": "hugo.lindqvist@example.com",
+  "phone": "+46 70 555 01 94",
+  "links": [
+   "linkedin.com/in/hugolindqvist-design"
+  ],
+  "headline": "Design Engineer - Heavy Vehicle Components",
+  "summary": "Design engineer developing drivetrain brackets, housings and cooling components for heavy trucks. Cut part count on a cooling module by 22 percent and removed 4.1 kg per vehicle through topology optimisation.",
+  "skills": [
+   "CAD and PLM: CATIA V5, Siemens Teamcenter, drawing release, DFMEA",
+   "Simulation: Altair OptiStruct, topology optimisation, fatigue life estimation",
+   "Design practice: DFM and DFA, GD&T, casting and sheet metal design, vibration testing support"
+  ],
+  "experience": [
+   {
+    "title": "Design Engineer, Cooling Systems",
+    "company": "Nordvik Truck Components",
+    "location": "Gothenburg",
+    "period": "Aug 2019 - Present",
+    "bullets": [
+     "Reduced cooling module part count by 22% and assembly time by 3 minutes per vehicle through integrated brackets.",
+     "Applied topology optimisation to a cast bracket and removed 4.1 kg per vehicle while passing the fatigue target.",
+     "Released 180 drawings in Teamcenter with GD&T applied and cut supplier queries by half over one year.",
+     "Supported vibration rig tests and converted failure findings into two design revisions before production start."
+    ]
+   },
+   {
+    "title": "Junior Design Engineer",
+    "company": "Bohus Mekaniska",
+    "location": "Trollhattan",
+    "period": "Jan 2017 - Jul 2019",
+    "bullets": [
+     "Modelled sheet metal housings in CATIA and checked bend relief and tooling constraints with the supplier.",
+     "Created a design checklist adopted by the team of nine that caught 15 recurring drawing errors earlier.",
+     "Compared three cast and forged bracket concepts and recommended the option that cost 11% less per unit."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSc Mechanical Engineering",
+    "school": "Chalmers University of Technology",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Certified CATIA V5 Professional, 2018"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Reliability Engineer",
+  "name": "Imran Khalid",
+  "location": "Karachi, Pakistan",
+  "email": "imran.khalid@example.com",
+  "phone": "+92 300 5550 192",
+  "links": [
+   "linkedin.com/in/imrankhalid-reliability"
+  ],
+  "headline": "Reliability Engineer - Rotating Equipment and Asset Integrity",
+  "summary": "Reliability engineer in a fertiliser complex using condition monitoring and failure analysis to extend equipment life. Increased compressor MTBF from 14 to 26 months and trimmed maintenance cost by 1.2 million dollars per year.",
+  "skills": [
+   "Analysis: RCM, FMECA, Weibull analysis, RCFA, bad actor reviews",
+   "Condition monitoring: Vibration analysis, oil analysis, thermography, ultrasound",
+   "Systems: SAP PM, maintenance KPI dashboards, criticality ranking, ISO 55000"
+  ],
+  "experience": [
+   {
+    "title": "Senior Reliability Engineer",
+    "company": "Indus Fertilizer Complex",
+    "location": "Karachi",
+    "period": "Jan 2018 - Present",
+    "bullets": [
+     "Raised the MTBF of syngas compressors from 14 to 26 months after finding misalignment and lubrication root causes.",
+     "Built a vibration monitoring programme covering 340 machines and detected 25 developing bearing faults before failure.",
+     "Ran RCM studies on 12 critical systems and removed unnecessary tasks, cutting preventive hours by 18%.",
+     "Reduced annual maintenance spend by 1.2 million dollars through bad actor elimination and spare part optimisation."
+    ]
+   },
+   {
+    "title": "Maintenance Engineer",
+    "company": "Sind Power Generation",
+    "location": "Hyderabad",
+    "period": "Jul 2013 - Dec 2017",
+    "bullets": [
+     "Analysed boiler feed pump failures using Weibull methods and moved overhaul intervals from fixed to condition based.",
+     "Led root cause investigations on 30 breakdowns and tracked corrective actions in SAP PM.",
+     "Introduced infrared thermography rounds for switchgear that identified 14 hot joints before outages."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.E. Mechanical Engineering",
+    "school": "NED University of Engineering and Technology",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "CMRP Certified Maintenance and Reliability Professional, SMRP, 2020",
+   "Vibration Analyst Category II, ISO 18436-2, 2019"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Hydraulic Engineer",
+  "name": "Jacinta Morales",
+  "location": "Santiago, Chile",
+  "email": "jacinta.morales@example.com",
+  "phone": "+56 9 5550 0167",
+  "links": [
+   "linkedin.com/in/jacintamorales-hydraulics"
+  ],
+  "headline": "Hydraulic Engineer - Dams, Spillways and Pipelines",
+  "summary": "Hydraulic engineer designing spillway structures and penstocks for small hydropower and mining water supply. Raised a spillway capacity to pass the 1,000 year flood and cut pumping energy by 15% on a 40 km pipeline.",
+  "skills": [
+   "Modelling: HEC-RAS 2D, FLOW-3D basics, HEC-HMS, WaterGEMS, surge analysis with Hammer",
+   "Design: Spillways, stilling basins, penstocks, pump stations, AutoCAD Civil 3D",
+   "Standards: ICOLD guidelines, Chilean DGA regulations, physical model testing review"
+  ],
+  "experience": [
+   {
+    "title": "Hydraulic Engineer",
+    "company": "Andes Water Engineering",
+    "location": "Santiago",
+    "period": "Mar 2019 - Present",
+    "bullets": [
+     "Upgraded a spillway to pass the 1,000 year flood using HEC-RAS 2D and a revised stilling basin geometry.",
+     "Redesigned a 40 km mining water pipeline profile with surge protection and cut pumping energy by 15%.",
+     "Ran transient analysis in Hammer for 9 pump stations and specified air valves that prevented column separation.",
+     "Reviewed a physical model study with a university laboratory and reconciled results with numerical models within 5%."
+    ]
+   },
+   {
+    "title": "Junior Hydraulic Engineer",
+    "company": "Biobio Hydro Projects",
+    "location": "Concepcion",
+    "period": "Jan 2016 - Feb 2019",
+    "bullets": [
+     "Sized penstocks and intakes for three run-of-river hydropower plants totalling 18 MW and checked head losses against turbine supplier limits.",
+     "Prepared rating curves and flood frequency analysis for 11 gauging stations in the southern Andes.",
+     "Supervised intake structure construction and verified concrete finishes on flow surfaces against hydraulic tolerances."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Civil Engineering degree (hydraulics specialisation)",
+    "school": "Universidad de Chile",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Engineer registration, Colegio de Ingenieros de Chile, 2017"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Renewable Energy Engineer",
+  "name": "Kofi Lartey",
+  "location": "Cape Town, South Africa",
+  "email": "kofi.lartey@example.com",
+  "phone": "+27 71 555 0152",
+  "links": [
+   "linkedin.com/in/kofilartey-solar"
+  ],
+  "headline": "Renewable Energy Engineer - Utility Solar and Storage",
+  "summary": "Renewable energy engineer designing utility-scale solar PV and battery storage plants. Designed a 75 MWp plant with a measured performance ratio of 84% and trimmed DC cabling cost by 6% through layout optimisation.",
+  "skills": [
+   "Design: PVsyst, Helioscope, AutoCAD, string sizing, DC and AC cable design, bankable energy yield",
+   "Grid and storage: Grid code compliance, PPC control, BESS sizing, protection studies",
+   "Delivery: EPC design review, commissioning, performance ratio testing, IEC 62446"
+  ],
+  "experience": [
+   {
+    "title": "Senior Renewable Energy Engineer",
+    "company": "Karoo Sun Power",
+    "location": "Cape Town",
+    "period": "Feb 2019 - Present",
+    "bullets": [
+     "Designed a 75 MWp solar plant in PVsyst with a measured performance ratio of 84% in the first year.",
+     "Optimised DC layout and cable routes, saving 6% of cabling cost across the project.",
+     "Sized a 20 MWh battery system to firm evening supply and passed the grid operator compliance tests first time.",
+     "Reviewed EPC contractor drawings for three plants and returned 90 comments, all closed before construction."
+    ]
+   },
+   {
+    "title": "Electrical Engineer",
+    "company": "Western Cape Wind and Solar",
+    "location": "Saldanha",
+    "period": "Aug 2015 - Jan 2019",
+    "bullets": [
+     "Analysed SCADA data from a 100 MW wind farm and identified a yaw misalignment recovering 1.5% of annual output.",
+     "Prepared energy yield assessments for 12 prospective sites using measured irradiance and satellite data.",
+     "Witnessed commissioning of two substations and completed IEC 62446 inspection and test records."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Sc. Electrical Engineering",
+    "school": "University of Cape Town",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Professional Engineer, ECSA, 2020",
+   "PVsyst Certified Training, 2018"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Materials Engineer",
+  "name": "Isabel Hartmann",
+  "location": "Stuttgart, Germany",
+  "email": "isabel.hartmann@example.com",
+  "phone": "+49 151 5550 0143",
+  "links": [
+   "linkedin.com/in/isabelhartmann-materials"
+  ],
+  "headline": "Materials Engineer - Metallurgy and Failure Analysis",
+  "summary": "Materials engineer investigating failures and selecting alloys and heat treatments for automotive and industrial parts. Resolved a gear fatigue failure that had caused 2 percent field returns and lifted case hardness consistency to within 2 HRC.",
+  "skills": [
+   "Characterisation: SEM and EDS, optical metallography, hardness and tensile testing, XRD basics",
+   "Processes: Carburising, nitriding, heat treatment specification, welding metallurgy",
+   "Methods: Failure analysis, material selection with Granta, DIN EN and ASTM standards, 8D"
+  ],
+  "experience": [
+   {
+    "title": "Materials Engineer",
+    "company": "Neckar Antriebstechnik GmbH",
+    "location": "Stuttgart",
+    "period": "Oct 2018 - Present",
+    "bullets": [
+     "Traced a gear tooth fatigue failure to retained austenite and revised the carburising cycle, ending 2% field returns.",
+     "Specified case hardness and depth windows and held lot consistency within 2 HRC across 90 consecutive batches.",
+     "Performed SEM fractography on 60 failed parts a year and issued reports used for customer 8D responses.",
+     "Qualified a new steel supplier through chemistry, inclusion rating and Jominy testing, saving 9% on bar stock."
+    ]
+   },
+   {
+    "title": "Research Associate, Metallurgy",
+    "company": "Swabian Institute for Materials Research",
+    "location": "Esslingen",
+    "period": "Feb 2015 - Sep 2018",
+    "bullets": [
+     "Studied weld heat affected zone toughness in high strength steels and published two conference papers.",
+     "Prepared and etched 300 plus metallographic specimens and maintained the lab hardness tester calibration.",
+     "Developed a heat treatment trial plan that cut distortion in thin shafts by 35%."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "M.Sc. Materials Science and Engineering",
+    "school": "University of Stuttgart",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "ISO 17025 Laboratory Auditor training, 2020",
+   "Welding Coordinator IWE, 2019"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Systems Engineer",
+  "name": "Greg Novak",
+  "location": "Huntsville, USA",
+  "email": "greg.novak@example.com",
+  "phone": "256-555-0184",
+  "links": [
+   "linkedin.com/in/gregnovak-sysE"
+  ],
+  "headline": "Systems Engineer - Defence Communications Systems",
+  "summary": "Systems engineer managing requirements, interfaces and verification for secure communications equipment. Traced 1,400 requirements to test cases and led integration that passed qualification with zero major discrepancies.",
+  "skills": [
+   "Requirements: DOORS, Jama, requirements decomposition, traceability, verification matrices",
+   "Architecture: SysML in Cameo, interface control documents, trade studies, MBSE",
+   "Lifecycle: Integration and test planning, risk management, configuration control, INCOSE practices"
+  ],
+  "experience": [
+   {
+    "title": "Senior Systems Engineer",
+    "company": "Redstone Secure Communications",
+    "location": "Huntsville",
+    "period": "Jun 2018 - Present",
+    "bullets": [
+     "Maintained 1,400 requirements in DOORS and traced each to a verification method and test case.",
+     "Led system integration of a vehicle radio suite and passed qualification testing with zero major discrepancies.",
+     "Built SysML architecture models that exposed three interface conflicts months before hardware build.",
+     "Ran trade studies on antenna options and recommended a design that saved 2.3 kg and 14 percent of unit cost."
+    ]
+   },
+   {
+    "title": "Systems Engineer",
+    "company": "Tennessee Valley Avionics",
+    "location": "Decatur",
+    "period": "Aug 2013 - May 2018",
+    "bullets": [
+     "Wrote interface control documents for six subsystems and chaired weekly interface working groups.",
+     "Planned and executed environmental and EMI test campaigns on prototype radio units, closing 12 failures before qualification.",
+     "Managed engineering change proposals through the configuration control board and cut average turnaround from 21 to 12 days."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "M.S. Systems Engineering",
+    "school": "University of Alabama in Huntsville",
+    "year": "2016"
+   },
+   {
+    "degree": "B.S. Electrical Engineering",
+    "school": "Auburn University",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "INCOSE Certified Systems Engineering Professional, 2021",
+   "OMG Certified Systems Modeling Professional, 2020"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Field Service Engineer",
+  "name": "Lukas Brandt",
+  "location": "Perth, Australia",
+  "email": "lukas.brandt@example.com",
+  "phone": "0412 340 175",
+  "links": [
+   "linkedin.com/in/lukasbrandt-field"
+  ],
+  "headline": "Field Service Engineer - Mining Compressors and Generators",
+  "summary": "Field service engineer commissioning and repairing industrial compressors and gensets at remote mine sites. Achieved a 91% first-visit fix rate and restored a failed 2 MW generator in 38 hours against a 72 hour target.",
+  "skills": [
+   "Equipment: Screw compressors, diesel generators, transfer switchgear, hydraulic systems",
+   "Diagnostics: Vibration and thermal checks, oil analysis, PLC fault finding, multimeter and clamp testing",
+   "Field practice: Isolation and LOTO, service reports, spare parts planning, customer training"
+  ],
+  "experience": [
+   {
+    "title": "Field Service Engineer",
+    "company": "Pilbara Power and Air Services",
+    "location": "Perth",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Restored a failed 2 MW generator at a remote iron ore site in 38 hours against a 72 hour target.",
+     "Achieved a 91% first-visit fix rate by pre-staging common spares and reviewing fault history before travel.",
+     "Commissioned 22 screw compressors and trained site operators on daily checks and early fault signs.",
+     "Completed detailed service reports with photos for every visit, which reduced warranty disputes with customers."
+    ]
+   },
+   {
+    "title": "Service Technician",
+    "company": "Swan Valley Engines",
+    "location": "Welshpool",
+    "period": "Mar 2016 - Dec 2019",
+    "bullets": [
+     "Serviced more than 120 diesel gensets to scheduled intervals, including injector, cooling and governor adjustments.",
+     "Diagnosed turbocharger failures through oil analysis and borescope checks and advised on three early replacements.",
+     "Worked under permit systems and LOTO on high voltage sites with no lost time incidents."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Advanced Diploma of Engineering Technology (Mechanical)",
+    "school": "TAFE Western Australia",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Electrical Licence (restricted), Western Australia, 2018",
+   "Confined Space and Working at Heights, 2024",
+   "Standard 11 Induction, 2020"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Drafter",
+  "name": "Judith Okoye",
+  "location": "Enugu, Nigeria",
+  "email": "judith.okoye@example.com",
+  "phone": "+234 805 555 0166",
+  "links": [],
+  "headline": "Drafter - Architectural and Structural Drawings",
+  "summary": "Drafter producing accurate construction drawing sets in AutoCAD and Revit for residential and commercial buildings. Reduced drawing revision rounds by 30 percent through a standard layer and title block template.",
+  "skills": [
+   "Drafting: AutoCAD, Revit, ArchiCAD basics, plan, section and elevation drawings, detail sheets",
+   "Standards: Nigerian building regulations, drawing conventions, BS 1192 layering, plot and PDF publishing",
+   "Coordination: Markup tracking, revision control, as-built updates, document registers"
+  ],
+  "experience": [
+   {
+    "title": "Senior Drafter",
+    "company": "Enugu Design and Build Associates",
+    "location": "Enugu",
+    "period": "May 2019 - Present",
+    "bullets": [
+     "Produced complete permit and construction drawing sets for 35 residential and commercial buildings up to six storeys.",
+     "Created a standard layer, text style and title block template that reduced revision rounds by 30%.",
+     "Converted 60 legacy paper drawings into accurate CAD files for renovation projects.",
+     "Maintained a drawing register and revision log that kept site teams working from current issues."
+    ]
+   },
+   {
+    "title": "Junior Drafter",
+    "company": "Coal City Architects",
+    "location": "Enugu",
+    "period": "Jan 2016 - Apr 2019",
+    "bullets": [
+     "Drafted floor plans, sections and door and window schedules from architects hand sketches.",
+     "Updated as-built drawings after site visits using measurements from laser distance meters.",
+     "Plotted and checked A1 and A3 drawing sets for submission to the local planning authority with no returned sheets."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Higher National Diploma, Architectural Technology",
+    "school": "Institute of Management and Technology Enugu",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Autodesk Certified Professional AutoCAD, 2018"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "CAD Technician",
+  "name": "Hari Krishnan",
+  "location": "Coimbatore, India",
+  "email": "hari.krishnan@example.com",
+  "phone": "+91 90000 96318",
+  "links": [
+   "linkedin.com/in/harikrishnan-cad"
+  ],
+  "headline": "CAD Technician - Mechanical Parts and Assemblies",
+  "summary": "CAD technician modelling machined parts and assemblies for textile machinery and preparing manufacturing drawings. Delivered 450 drawings last year with a checker rejection rate under 3 percent.",
+  "skills": [
+   "CAD: SolidWorks, Inventor, AutoCAD 2D, sheet metal and weldment modelling, BOM generation",
+   "Drawing: GD&T basics, fit and tolerance selection, ISO and IS drawing standards",
+   "Data: PDM vault control, revision management, STEP and DXF export for CNC and laser cutting"
+  ],
+  "experience": [
+   {
+    "title": "CAD Technician",
+    "company": "Kovai Textile Machinery Works",
+    "location": "Coimbatore",
+    "period": "Aug 2020 - Present",
+    "bullets": [
+     "Prepared 450 manufacturing drawings in a year for spinning machine parts with a checker rejection rate below 3%.",
+     "Modelled sheet metal guards and weldment frames and exported DXF files that cut laser programming time by 40%.",
+     "Created and maintained BOMs for 18 assemblies in the PDM vault with strict revision control.",
+     "Updated legacy 2D drawings into 3D models, which helped the design team reuse 60 standard parts."
+    ]
+   },
+   {
+    "title": "Junior Draughtsman",
+    "company": "Sri Murugan Engineering",
+    "location": "Coimbatore",
+    "period": "Jun 2018 - Jul 2020",
+    "bullets": [
+     "Drew pump casings and pulley parts in AutoCAD from workshop sketches and customer samples.",
+     "Checked dimensions against vernier measurements of physical parts and corrected 25 sketch errors.",
+     "Printed and filed drawing sets for the workshop, ensuring that obsolete revisions were removed from the shop floor."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Mechanical Engineering",
+    "school": "PSG Polytechnic College",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "CSWA SolidWorks Associate, 2020",
+   "Autodesk Certified User Inventor, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Engineering Technician",
+  "name": "Kyle Brennan",
+  "location": "Cork, Ireland",
+  "email": "kyle.brennan@example.com",
+  "phone": "+353 85 555 0171",
+  "links": [],
+  "headline": "Engineering Technician - Medical Device Production Support",
+  "summary": "Engineering technician supporting validated production of disposable medical devices. Cut downtime on an injection moulding cell by 28 percent and completed 40 equipment qualification protocols without deviations.",
+  "skills": [
+   "Support: Equipment troubleshooting, IQ OQ PQ execution, calibration, process monitoring",
+   "Tools: Injection moulding, vision inspection systems, pneumatics, PLC fault tracing, SPC charts",
+   "Quality: GMP, ISO 13485, change control, deviation reports, cleanroom gowning"
+  ],
+  "experience": [
+   {
+    "title": "Engineering Technician",
+    "company": "Lee Valley Medical Devices",
+    "location": "Cork",
+    "period": "Oct 2019 - Present",
+    "bullets": [
+     "Cut injection moulding cell downtime by 28% by reworking changeover steps and replacing worn ejector pins on schedule.",
+     "Executed 40 IQ, OQ and PQ protocols for new equipment and recorded results with no deviations.",
+     "Traced intermittent vision system rejects to a lighting fault and removed 1,500 false rejects per week.",
+     "Updated SPC charts daily and escalated trends on critical dimensions before parts went out of specification."
+    ]
+   },
+   {
+    "title": "Maintenance Technician",
+    "company": "Munster Plastics Ltd",
+    "location": "Mallow",
+    "period": "Sep 2016 - Sep 2019",
+    "bullets": [
+     "Maintained 14 injection moulding machines through planned servicing and hydraulic and heater repairs.",
+     "Calibrated pressure and temperature sensors to traceable standards and held calibration records current for audits.",
+     "Assisted a PLC upgrade project and tested new sequences with engineers before restart."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Higher Certificate in Engineering (Manufacturing)",
+    "school": "Munster Technological University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Cleanroom and GMP Practices Certificate, 2019",
+   "Certified Calibration Technician, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Principal Engineer",
+  "name": "Lorraine Whitfield",
+  "location": "Melbourne, Australia",
+  "email": "lorraine.whitfield@example.com",
+  "phone": "0422 560 193",
+  "links": [
+   "linkedin.com/in/lorrainewhitfield-principal"
+  ],
+  "headline": "Principal Engineer - Rail Infrastructure and Asset Strategy",
+  "summary": "Principal engineer with 18 years setting technical direction for rail infrastructure renewal programmes. Led design assurance on a AUD 640 million programme and reduced whole-of-life track cost by 12 percent.",
+  "skills": [
+   "Technical leadership: Design assurance, independent verification, technical authority, standards development",
+   "Rail engineering: Track geometry, structures, signalling interfaces, overhead wiring, EN and AS 7000 series",
+   "Asset management: ISO 55001, lifecycle costing, risk-based inspection, tender evaluation"
+  ],
+  "experience": [
+   {
+    "title": "Principal Engineer, Rail Assets",
+    "company": "Victoria Rail Infrastructure Authority",
+    "location": "Melbourne",
+    "period": "Jul 2018 - Present",
+    "bullets": [
+     "Led design assurance on a AUD 640 million renewal programme covering 90 km of track and eleven bridges.",
+     "Reduced whole-of-life track cost by 12% through a lifecycle model that shifted renewals from time-based to condition-based.",
+     "Chaired a technical review panel of 15 senior engineers and signed off 200 plus design packages.",
+     "Authored the authority track maintenance standard that is now used by all four maintenance contractors on the network."
+    ]
+   },
+   {
+    "title": "Senior Engineer, Track and Civil",
+    "company": "Southern Cross Rail Consulting",
+    "location": "Melbourne",
+    "period": "Feb 2012 - Jun 2018",
+    "bullets": [
+     "Designed turnout and formation upgrades for a freight corridor carrying 30 million gross tonnes a year.",
+     "Managed a team of nine on interface coordination with signalling and overhead teams.",
+     "Delivered options studies for four level crossing removals that informed AUD 220 million of government funding."
+    ]
+   },
+   {
+    "title": "Civil Engineer",
+    "company": "Gippsland Infrastructure Group",
+    "location": "Traralgon",
+    "period": "Jan 2007 - Jan 2012",
+    "bullets": [
+     "Designed culverts and drainage for regional lines and supervised construction on site.",
+     "Managed surveys and condition inspections on 60 plus bridges and recommended a prioritised repair plan."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Civil Engineering (Honours)",
+    "school": "University of Melbourne",
+    "year": "2006"
+   },
+   {
+    "degree": "Master of Engineering Management",
+    "school": "Monash University",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Chartered Professional Engineer (CPEng), Engineers Australia, 2013",
+   "Registered Professional Engineer of Victoria, 2014"
+  ],
+  "achievements": [
+   "Engineers Australia Victoria Rail Excellence Award, 2022"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "executive"
+ }
+]

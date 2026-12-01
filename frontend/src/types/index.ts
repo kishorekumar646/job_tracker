@@ -361,3 +361,8 @@ export interface ToolsUsage {
   has_resume: boolean
   ai_model: boolean
 }
+
+export interface LibraryItem { id: string; category_id: string; category: string; role: string; name: string; template: string; preview: string }
+export interface LibraryCategory { id: string; name: string; count: number; items: LibraryItem[] }
+export interface LibraryCatalog { total: number; categories: LibraryCategory[] }
+export interface LibraryResume extends LibraryItem { content: string }

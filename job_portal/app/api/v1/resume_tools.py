@@ -10,6 +10,8 @@ AI resume tools, mounted at ``/api/v1/tools``. Metered per plan each calendar mo
     GET    /tools/documents[?kind=]         saved tailored resumes and cover letters
     GET/PATCH/DELETE /tools/documents/{id}
     GET    /tools/templates                 ATS-friendly templates
+    GET    /tools/library                   Resume Library: sample resumes by industry (previews)
+    GET    /tools/library/{id}              one sample resume (full text + suggested template)
     POST   /tools/render                    download text as PDF / DOCX / TXT in a template
     GET    /tools/assistant                 chat history, suggestions and credits
     POST   /tools/assistant/messages        send a message to the resume assistant ("chat")
@@ -28,9 +30,10 @@ from ...database import get_async_db
 from ...deps import get_current_user
 from ...models import CareerDocument, ChatMessage, Job, User, UserProfile
 from ...schemas import (
-    AnalyzeRequest, ChatIn, ChatMessageOut, ChatState, CoverLetterRequest, DocumentOut, DocumentUpdate, RenderRequest,
+    AnalyzeRequest, ChatIn, LibraryCatalog, LibraryResume, ChatMessageOut, ChatState, CoverLetterRequest, DocumentOut, DocumentUpdate, RenderRequest,
     TailorRequest, TailorResult, TemplateOut, ToolsUsage,
 )
+from ...services import resume_library
 from ...services.ai import assistant, cover_letter, llm
 from ...services.ai import text as T
 from ...services.ai.analysis import analyze as run_analysis
@@ -197,6 +200,20 @@ async def delete_document(doc_id: int, user: User = Depends(get_current_user), d
 @router.get("/templates", response_model=list[TemplateOut])
 async def templates():
     return [TemplateOut(id=t.id, name=t.name, description=t.description, accent=t.accent) for t in TEMPLATES.values()]
+
+
+@router.get("/library", response_model=LibraryCatalog)
+async def library(user: User = Depends(get_current_user)):
+    cats = resume_library.catalog()
+    return LibraryCatalog(total=sum(c["count"] for c in cats), categories=cats)
+
+
+@router.get("/library/{item_id}", response_model=LibraryResume)
+async def library_item(item_id: str, user: User = Depends(get_current_user)):
+    item = resume_library.get(item_id)
+    if not item:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Resume not found")
+    return item
 
 
 @router.post("/render")

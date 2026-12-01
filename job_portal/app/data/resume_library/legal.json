@@ -1,0 +1,633 @@
+[
+ {
+  "role": "Paralegal",
+  "name": "Sunita Rao",
+  "location": "Bengaluru, India",
+  "email": "sunita.rao@example.com",
+  "phone": "+91 90000 41211",
+  "links": [
+   "linkedin.com/in/sunitarao-legal"
+  ],
+  "headline": "Paralegal - Commercial Litigation",
+  "summary": "Detail-focused paralegal with four years supporting commercial litigation teams on arbitration and recovery suits. Built a document index system that cut bundle preparation time by 35% across 60 active matters.",
+  "skills": [
+   "Litigation support: pleadings, affidavits, discovery indexing, hearing bundles, court filing",
+   "Tools: Manupatra, SCC Online, MS Word styles, Adobe Acrobat redaction, Relativity basics",
+   "Procedure: Code of Civil Procedure, Commercial Courts Act, limitation tracking"
+  ],
+  "experience": [
+   {
+    "title": "Paralegal",
+    "company": "Menon & Iyer Associates",
+    "location": "Bengaluru",
+    "period": "Jul 2021 - Present",
+    "bullets": [
+     "Prepared and paginated hearing bundles of up to 2,500 pages for commercial court and arbitration matters with zero rejected filings in two years.",
+     "Maintained a limitation and listing diary for 60 live matters, flagging deadlines early enough that no hearing date was missed.",
+     "Drafted first versions of affidavits, vakalatnamas and interim applications for senior associate review, saving roughly six hours per week.",
+     "Indexed and coded 18,000 disclosure documents for a payment recovery suit, helping the team locate key emails within minutes."
+    ]
+   },
+   {
+    "title": "Legal Intern",
+    "company": "District Court Chambers, Bar Association",
+    "location": "Bengaluru",
+    "period": "Jan 2020 - Jun 2021",
+    "bullets": [
+     "Researched case law on cheque dishonour and summary suits and compiled digest notes used in six client opinions.",
+     "Attended hearings and recorded orders accurately in a shared case tracker for a team of four advocates."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "LLB",
+    "school": "Christ University School of Law",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "Certificate in Legal Technology and e-Discovery, NLSIU Continuing Education, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Legal Assistant",
+  "name": "Tomasz Kowalski",
+  "location": "Manchester, UK",
+  "email": "tomasz.kowalski@example.com",
+  "phone": "07700 900314",
+  "links": [],
+  "headline": "Legal Assistant - Family and Private Client",
+  "summary": "Organised legal assistant supporting a busy high street family and wills team of five fee earners. Reduced client onboarding time from nine days to four by redesigning the ID and conflict check workflow.",
+  "skills": [
+   "Practice support: client onboarding, AML and ID checks, diary management, billing queries",
+   "Systems: Clio, LEAP, Microsoft 365, DocuSign, Land Registry portal",
+   "Documents: wills, lasting powers of attorney, probate forms, court bundles"
+  ],
+  "experience": [
+   {
+    "title": "Legal Assistant",
+    "company": "Harcastle & Pryor Solicitors",
+    "location": "Manchester",
+    "period": "Sep 2022 - Present",
+    "bullets": [
+     "Opened and maintained around 120 new client files a year, completing AML and conflict checks before any chargeable work started.",
+     "Prepared lasting power of attorney applications and probate forms for solicitor review with a first-time acceptance rate above 95%.",
+     "Redesigned the engagement letter template pack, which cut onboarding from nine days to four and reduced client chasers by a third.",
+     "Managed three fee earners' diaries and court deadlines, resolving booking clashes before they reached clients."
+    ]
+   },
+   {
+    "title": "Legal Administrator",
+    "company": "Northgate Law Centre",
+    "location": "Salford",
+    "period": "Jan 2020 - Aug 2022",
+    "bullets": [
+     "Supported housing advice clinics by preparing case summaries and gathering evidence for 40 possession defence cases.",
+     "Handled reception, telephone triage and referral logging for up to 30 enquiries a day."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Legal Executive Level 3 Diploma",
+    "school": "CILEx Law School",
+    "year": "2021"
+   }
+  ],
+  "certifications": [
+   "CILEx Level 3 Professional Diploma in Law and Practice, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Associate Solicitor",
+  "name": "Serena Whitfield",
+  "location": "London, UK",
+  "email": "serena.whitfield@example.com",
+  "phone": "07700 900428",
+  "links": [
+   "linkedin.com/in/serenawhitfield"
+  ],
+  "headline": "Associate Solicitor - Employment Law",
+  "summary": "Employment solicitor qualified four years, acting for mid-market employers on tribunal claims, restructures and settlement agreements. Secured early settlement in 14 of 17 tribunal claims at an average 40% below exposure.",
+  "skills": [
+   "Employment law: unfair dismissal, discrimination, TUPE, settlement agreements, redundancy consultation",
+   "Advocacy: employment tribunal preliminary hearings, ACAS early conciliation, witness statements",
+   "Tools: Practical Law, Lexis+, iManage, Excel exposure modelling"
+  ],
+  "experience": [
+   {
+    "title": "Associate Solicitor",
+    "company": "Ashdown Frere LLP",
+    "location": "London",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Ran a caseload of 35 contentious employment matters, achieving early settlement in 14 of 17 tribunal claims at 40% below modelled exposure.",
+     "Advised a retailer on a 220-employee redundancy exercise, drafting consultation documents and scoring criteria that withstood three internal challenges.",
+     "Drafted 90 settlement agreements and director service contracts, reviewing restrictive covenants for enforceability against recent case law.",
+     "Supervised two trainee solicitors and delivered quarterly training on TUPE and holiday pay developments to HR clients."
+    ]
+   },
+   {
+    "title": "Trainee Solicitor",
+    "company": "Corbett Lyle Solicitors",
+    "location": "London",
+    "period": "Sep 2017 - Feb 2021",
+    "bullets": [
+     "Completed seats in employment, commercial litigation and property, assisting on tribunal bundles for six final hearings.",
+     "Researched whistleblowing detriment claims and produced memos adopted into counsel instructions across four live employment tribunal matters in the department."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Legal Practice Course (Distinction)",
+    "school": "BPP University",
+    "year": "2017"
+   },
+   {
+    "degree": "LLB (Hons)",
+    "school": "University of Leeds",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Solicitor of England and Wales, admitted 2019",
+   "Employment Law Association member, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Corporate Counsel",
+  "name": "Thabo Nkosi",
+  "location": "Johannesburg, South Africa",
+  "email": "thabo.nkosi@example.com",
+  "phone": "+27 82 555 0147",
+  "links": [
+   "linkedin.com/in/thabonkosi-counsel"
+  ],
+  "headline": "Corporate Counsel - Mining and Energy",
+  "summary": "In-house counsel with eight years advising listed mining and energy businesses on M&A, BEE transactions and regulatory compliance. Led legal workstreams on a R2.4 billion acquisition closed three weeks ahead of schedule.",
+  "skills": [
+   "Transactions: M&A, joint ventures, BEE ownership structures, offtake and supply agreements",
+   "Governance: JSE listing requirements, Companies Act, board and committee papers, King IV",
+   "Regulatory: Mineral and Petroleum Resources Development Act, competition filings, anti-corruption"
+  ],
+  "experience": [
+   {
+    "title": "Senior Corporate Counsel",
+    "company": "Kgalagadi Resources Holdings",
+    "location": "Johannesburg",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Led legal due diligence and SPA negotiation on a R2.4 billion acquisition, closing three weeks ahead of the long-stop date.",
+     "Restructured a BEE ownership scheme for three operating subsidiaries, securing Mining Charter compliance without disrupting dividend flows.",
+     "Rolled out an anti-bribery policy and training for 1,400 staff, lifting completion to 98% and reducing reported gifts breaches by half.",
+     "Managed an external panel of nine law firms, renegotiating rates that saved the group R3.1 million annually."
+    ]
+   },
+   {
+    "title": "Associate",
+    "company": "Dube Mokoena Attorneys",
+    "location": "Johannesburg",
+    "period": "Jan 2016 - Jan 2020",
+    "bullets": [
+     "Acted on 22 private M&A transactions and drafted shareholder agreements for founder-led energy companies.",
+     "Prepared Competition Commission merger filings and coordinated responses to information requests for six transactions, meeting every statutory deadline set by the regulator."
+    ]
+   },
+   {
+    "title": "Candidate Attorney",
+    "company": "Dube Mokoena Attorneys",
+    "location": "Johannesburg",
+    "period": "Jan 2014 - Dec 2015",
+    "bullets": [
+     "Supported corporate and commercial teams on contracts review and CIPC company secretarial filings."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "LLM Mercantile Law",
+    "school": "University of the Witwatersrand",
+    "year": "2015"
+   },
+   {
+    "degree": "LLB",
+    "school": "University of Pretoria",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "Admitted Attorney of the High Court of South Africa, 2016"
+  ],
+  "achievements": [
+   "Named in-house legal team of the year finalist, Corporate Counsel Awards Africa, 2023"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "achievements",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Compliance Lawyer",
+  "name": "Sanjay Iyer",
+  "location": "Mumbai, India",
+  "email": "sanjay.iyer@example.com",
+  "phone": "+91 90000 52378",
+  "links": [
+   "linkedin.com/in/sanjayiyer-compliance"
+  ],
+  "headline": "Compliance Lawyer - Banking and Financial Services",
+  "summary": "Compliance lawyer with six years in regulated banking, specialising in KYC, AML and RBI directions. Remediated 1,200 high-risk accounts and closed an internal audit finding two months before the regulator's deadline.",
+  "skills": [
+   "Regulation: RBI Master Directions, PMLA, FEMA, SEBI LODR, data protection obligations",
+   "Controls: KYC refresh, transaction monitoring alerts, STR filing, policy gap analysis",
+   "Tools: Actimize alert review, Archer GRC, Excel, policy management portals"
+  ],
+  "experience": [
+   {
+    "title": "Assistant Vice President, Legal Compliance",
+    "company": "Bharat Sahakari Finance Bank",
+    "location": "Mumbai",
+    "period": "Apr 2021 - Present",
+    "bullets": [
+     "Remediated 1,200 high-risk accounts against updated KYC norms, closing an audit finding two months ahead of the regulatory deadline.",
+     "Reviewed 300 monitoring alerts monthly and filed 48 suspicious transaction reports with a clean regulator feedback record.",
+     "Rewrote six internal policies after RBI circular changes, reducing policy conflicts flagged by internal audit from 11 to 2.",
+     "Delivered AML refreshers to 650 branch staff and measured pass rates, which rose from 71% to 93%."
+    ]
+   },
+   {
+    "title": "Associate, Regulatory Practice",
+    "company": "Rajan Desai & Co Advocates",
+    "location": "Mumbai",
+    "period": "Aug 2018 - Mar 2021",
+    "bullets": [
+     "Advised NBFC clients on licence applications, FEMA reporting and RBI inspection responses across 25 mandates.",
+     "Drafted regulatory opinions and board notes summarising circulars within 48 hours of publication."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "LLB",
+    "school": "Government Law College Mumbai",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Certified Anti-Money Laundering Specialist (CAMS), ACAMS, 2022",
+   "ICA Advanced Certificate in Compliance, 2020"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Legal Secretary",
+  "name": "Tamsin Hartley",
+  "location": "Leeds, UK",
+  "email": "tamsin.hartley@example.com",
+  "phone": "07700 900552",
+  "links": [],
+  "headline": "Legal Secretary - Residential Property",
+  "summary": "Accurate, fast legal secretary with eleven years in residential conveyancing support, typing at 95 words per minute. Cut dictation turnaround to under four hours while handling files for three partners.",
+  "skills": [
+   "Secretarial: audio typing, document formatting, correspondence, diary and file management",
+   "Property: completion statements, SDLT forms, Land Registry applications, TA6 and TA10 forms",
+   "Systems: Epitome, Microsoft Word templates, Outlook, DocuSign, Teams"
+  ],
+  "experience": [
+   {
+    "title": "Senior Legal Secretary",
+    "company": "Yorkshire Bridge Solicitors",
+    "location": "Leeds",
+    "period": "Feb 2017 - Present",
+    "bullets": [
+     "Typed and returned partners' dictation within four hours on average while supporting around 150 live property files.",
+     "Prepared completion statements and SDLT returns to a standard that required corrections on fewer than 2% of files.",
+     "Created a template library for contract packs in Epitome, saving each fee earner about three hours a week.",
+     "Trained two new secretaries on file opening, Land Registry portal use and AML paperwork."
+    ]
+   },
+   {
+    "title": "Legal Secretary",
+    "company": "Aire Valley Law",
+    "location": "Leeds",
+    "period": "Mar 2013 - Jan 2017",
+    "bullets": [
+     "Supported two conveyancing fee earners with correspondence, enquiries and exchange paperwork on 80 files at a time.",
+     "Managed client calls and completion day logistics, keeping chains informed to avoid delays."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Legal Secretarial Practice",
+    "school": "Leeds City College",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Level 3 Award in Legal Secretarial Skills, ILEX Professional Standards, 2013"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Contracts Manager",
+  "name": "Sipho Dlamini",
+  "location": "Cape Town, South Africa",
+  "email": "sipho.dlamini@example.com",
+  "phone": "+27 83 555 0192",
+  "links": [
+   "linkedin.com/in/siphodlamini-contracts"
+  ],
+  "headline": "Contracts Manager - Infrastructure and Utilities",
+  "summary": "Contracts manager overseeing a portfolio of 85 supplier and construction agreements worth R1.8 billion. Introduced a clause playbook that shortened average negotiation from 41 to 24 days.",
+  "skills": [
+   "Contract lifecycle: tendering, negotiation, variations, claims, renewals, close-out",
+   "Standards: JBCC, NEC4, FIDIC, GCC 2015, SLAs and KPIs",
+   "Tools: Icertis CLM, SAP Ariba, Excel, Power BI contract dashboards"
+  ],
+  "experience": [
+   {
+    "title": "Contracts Manager",
+    "company": "Table Bay Water and Power",
+    "location": "Cape Town",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Managed 85 active agreements worth R1.8 billion, with a renewal calendar that eliminated lapsed contracts across the portfolio.",
+     "Introduced a clause playbook and fallback positions, reducing average negotiation time from 41 to 24 days.",
+     "Settled eleven contractor claims for time and cost, avoiding adjudication and saving an estimated R6.5 million against claimed values.",
+     "Built a Power BI dashboard of KPI performance and penalties that drove quarterly supplier reviews for 20 key vendors."
+    ]
+   },
+   {
+    "title": "Senior Contracts Administrator",
+    "company": "Cape Civil Engineering Group",
+    "location": "Cape Town",
+    "period": "May 2015 - Dec 2019",
+    "bullets": [
+     "Administered NEC and GCC subcontracts for road projects, issuing compensation event assessments within contract timeframes.",
+     "Negotiated retention and payment terms with 30 subcontractors, improving cash flow by eight days."
+    ]
+   },
+   {
+    "title": "Contracts Officer",
+    "company": "Southern Rail Services",
+    "location": "Cape Town",
+    "period": "Jan 2012 - Apr 2015",
+    "bullets": [
+     "Drafted procurement agreements and tracked insurance and guarantee expiries for 60 suppliers."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BCom Law",
+    "school": "University of Cape Town",
+    "year": "2011"
+   }
+  ],
+  "certifications": [
+   "Certified Commercial Manager, Institute of Commercial Management, 2018",
+   "NEC4 Accredited Practitioner, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Litigation Support",
+  "name": "Tara O'Donnell",
+  "location": "Dublin, Ireland",
+  "email": "tara.odonnell@example.com",
+  "phone": "+353 85 555 0126",
+  "links": [
+   "linkedin.com/in/taraodonnell-ediscovery"
+  ],
+  "headline": "Litigation Support Specialist - eDiscovery",
+  "summary": "Litigation support specialist managing document review for regulatory investigations and commercial disputes. Processed and delivered a 3.2 million document review in six weeks while holding error rates under 1%.",
+  "skills": [
+   "eDiscovery: processing, deduplication, TAR and predictive coding, privilege logging, production sets",
+   "Platforms: Relativity, Nuix, Everlaw, Brainspace, Excel",
+   "Process: chain of custody, review protocols, QC sampling, reviewer training"
+  ],
+  "experience": [
+   {
+    "title": "Litigation Support Specialist",
+    "company": "Liffey Law Partners",
+    "location": "Dublin",
+    "period": "Oct 2020 - Present",
+    "bullets": [
+     "Processed and delivered a 3.2 million document review in six weeks, keeping coding error rates under 1% through weekly QC sampling.",
+     "Applied technology assisted review to cut human review volumes by 58% on a competition investigation.",
+     "Built privilege log templates and training guides that onboarded 25 contract reviewers in two days.",
+     "Maintained chain of custody records for forensic images from 40 custodians, supporting data protection compliance."
+    ]
+   },
+   {
+    "title": "Document Review Analyst",
+    "company": "Clarion Legal Services",
+    "location": "Dublin",
+    "period": "Sep 2018 - Sep 2020",
+    "bullets": [
+     "Reviewed and coded documents for responsiveness and privilege on three high court discovery exercises.",
+     "Ran searches and analytics reports for case teams, reducing review sets by up to 40% through deduplication."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Law and Information Systems",
+    "school": "Trinity College Dublin",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Relativity Certified Administrator, Relativity, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Conveyancer",
+  "name": "Stephen Achterberg",
+  "location": "Perth, Australia",
+  "email": "stephen.achterberg@example.com",
+  "phone": "0491 570 112",
+  "links": [
+   "linkedin.com/in/stephenachterberg"
+  ],
+  "headline": "Licensed Conveyancer - Residential and Strata",
+  "summary": "Licensed conveyancer settling around 280 residential and strata transactions a year with a settlement-on-time rate above 98%. Known for resolving title and finance issues early so buyers keep their contracts on track.",
+  "skills": [
+   "Settlements: PEXA, contract review, title searches, duty and GST adjustments, vendor disclosure",
+   "Property types: residential, strata, off-the-plan, small commercial",
+   "Compliance: Landgate requirements, trust account reconciliation, client ID verification"
+  ],
+  "experience": [
+   {
+    "title": "Licensed Conveyancer",
+    "company": "Swan River Settlements",
+    "location": "Perth",
+    "period": "Mar 2018 - Present",
+    "bullets": [
+     "Completed about 280 settlements a year through PEXA, achieving on-time settlement above 98% despite finance delays.",
+     "Reviewed contracts and strata by-laws for first home buyers, identifying special conditions that led to renegotiation in 35 sales.",
+     "Reconciled the trust account monthly with zero discrepancies at two external audits.",
+     "Mentored two trainee conveyancers through the licensing pathway, both qualifying within 18 months."
+    ]
+   },
+   {
+    "title": "Settlement Clerk",
+    "company": "Fremantle Property Law",
+    "location": "Fremantle",
+    "period": "Feb 2014 - Feb 2018",
+    "bullets": [
+     "Prepared settlement statements and lodgement packs for 150 files a year under licensed supervision.",
+     "Liaised with lenders, agents and Landgate to clear requisitions within five business days."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma of Conveyancing",
+    "school": "Curtin College",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Real Estate and Business Agents Conveyancing Licence, Western Australia, 2018",
+   "PEXA Accredited Subscriber, 2018"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "skills",
+   "experience",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Legal Researcher",
+  "name": "Tanvi Deshpande",
+  "location": "Pune, India",
+  "email": "tanvi.deshpande@example.com",
+  "phone": "+91 90000 63421",
+  "links": [
+   "linkedin.com/in/tanvideshpande-law"
+  ],
+  "headline": "Legal Researcher - Constitutional and Environmental Law",
+  "summary": "Legal researcher producing case digests and policy briefs for public interest litigation on environmental clearances. Authored research that supported a successful petition protecting 900 hectares of forest land.",
+  "skills": [
+   "Research: case law digests, statutory comparison, legislative history, secondary sources",
+   "Subjects: constitutional remedies, environmental clearances, forest rights, NGT jurisprudence",
+   "Tools: SCC Online, Manupatra, Zotero, Bluebook and OSCOLA citation"
+  ],
+  "experience": [
+   {
+    "title": "Research Associate",
+    "company": "Sahyadri Public Interest Law Initiative",
+    "location": "Pune",
+    "period": "Jun 2022 - Present",
+    "bullets": [
+     "Authored research notes on environmental clearance violations that supported a successful petition protecting 900 hectares of forest land.",
+     "Compiled a digest of 240 NGT and High Court judgments, searchable by statute and relief, used by 12 litigators.",
+     "Drafted three policy briefs on forest rights implementation presented to state legislators and civil society groups.",
+     "Verified citations and cross-checked facts for 30 pleadings, reducing partner revisions by a quarter."
+    ]
+   },
+   {
+    "title": "Research Intern",
+    "company": "Centre for Law and Policy Studies",
+    "location": "Delhi",
+    "period": "Jan 2021 - May 2022",
+    "bullets": [
+     "Summarised Supreme Court constitution bench decisions for a quarterly bulletin read by 2,000 subscribers.",
+     "Assisted with comparative research on right to a clean environment across five jurisdictions."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "LLM Constitutional Law",
+    "school": "Symbiosis Law School",
+    "year": "2022"
+   },
+   {
+    "degree": "BA LLB (Hons)",
+    "school": "ILS Law College Pune",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "Certificate in Environmental Law and Policy, Centre for Environment Education, 2021"
+  ],
+  "achievements": [
+   "Best research paper, National Environmental Law Moot and Symposium, 2021"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "achievements",
+   "certifications"
+  ],
+  "template": "classic"
+ }
+]

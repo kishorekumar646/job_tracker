@@ -1,0 +1,613 @@
+[
+ {
+  "role": "Registered Nurse",
+  "name": "Susan Mwangi",
+  "location": "Nairobi, Kenya",
+  "email": "susan.mwangi@example.com",
+  "phone": "+254 722 555 041",
+  "links": [],
+  "headline": "Registered Nurse - Medical-Surgical and Emergency Care",
+  "summary": "Registered nurse with seven years on busy medical-surgical and emergency units in a 400-bed regional hospital. Led a sepsis screening initiative that cut time to first antibiotic dose from 95 to 52 minutes.",
+  "skills": [
+   "Clinical: IV therapy, wound care, medication administration, early warning scores, ECG, catheterisation",
+   "Patient safety: sepsis screening, falls prevention, infection control, handover SBAR",
+   "Systems: electronic patient records, e-prescribing, pressure injury charting"
+  ],
+  "experience": [
+   {
+    "title": "Senior Staff Nurse",
+    "company": "Lakeview Regional Hospital",
+    "location": "Nairobi",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Led a sepsis screening initiative that cut time to first antibiotic dose from 95 to 52 minutes across a 36-bed ward.",
+     "Cared for six to eight acute patients per shift, escalating deterioration using early warning scores within 10 minutes of triggers.",
+     "Trained 20 new graduate nurses on IV cannulation, medication safety and SBAR handover over two years.",
+     "Reduced ward pressure injuries by 40% by introducing two-hourly repositioning rounds and audit feedback."
+    ]
+   },
+   {
+    "title": "Staff Nurse",
+    "company": "Mombasa Road County Hospital",
+    "location": "Nairobi",
+    "period": "Jan 2017 - Jan 2020",
+    "bullets": [
+     "Delivered emergency triage and resuscitation support for up to 150 patients per shift in a casualty department.",
+     "Documented care plans and administered medicines accurately, with zero reportable drug errors in three years."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Nursing",
+    "school": "University of Nairobi",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Registered Nurse, Nursing Council of Kenya, 2016",
+   "Advanced Cardiac Life Support, 2024",
+   "Basic Life Support, 2025"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Medical Assistant",
+  "name": "Tracy Hollis",
+  "location": "Phoenix, AZ",
+  "email": "tracy.hollis@example.com",
+  "phone": "602-555-0138",
+  "links": [],
+  "headline": "Certified Medical Assistant - Family Practice",
+  "summary": "Certified medical assistant supporting four physicians in a busy family practice seeing 90 patients a day. Cut patient rooming time by two minutes per visit through standardised workflow.",
+  "skills": [
+   "Clinical: vitals, phlebotomy, EKG, injections, vaccine administration, specimen handling",
+   "Administrative: patient intake, scheduling, referrals, prior authorisations, insurance verification",
+   "Systems: Epic, eClinicalWorks, HIPAA privacy, CLIA-waived testing"
+  ],
+  "experience": [
+   {
+    "title": "Medical Assistant",
+    "company": "Saguaro Family Health",
+    "location": "Phoenix",
+    "period": "Jun 2021 - Present",
+    "bullets": [
+     "Roomed up to 25 patients a day, recording vitals and medication lists and cutting rooming time by two minutes per visit.",
+     "Performed venipuncture and in-house CLIA-waived tests, with a recollection rate below 2%.",
+     "Administered over 1,500 vaccines in a season following protocol and entering each dose in the state registry.",
+     "Processed 40 prior authorisation requests a week and reduced denials by a quarter through complete documentation."
+    ]
+   },
+   {
+    "title": "Medical Receptionist and MA Extern",
+    "company": "Desert Sky Urgent Care",
+    "location": "Tempe, AZ",
+    "period": "Jan 2020 - May 2021",
+    "bullets": [
+     "Completed a 160-hour clinical externship, assisting with ECGs, wound dressings and splinting.",
+     "Registered patients and verified insurance for 60 visits per day at the front desk of a busy urgent care centre, keeping check-in under five minutes."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Certificate in Medical Assisting",
+    "school": "Maricopa Community College",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "Certified Medical Assistant (CMA), AAMA, 2020",
+   "Basic Life Support for Healthcare Providers, American Heart Association, 2025"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "skills",
+   "experience",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Physiotherapist",
+  "name": "Thomas Eriksen",
+  "location": "Auckland, New Zealand",
+  "email": "thomas.eriksen@example.com",
+  "phone": "021 555 0172",
+  "links": [
+   "linkedin.com/in/thomaseriksen-physio"
+  ],
+  "headline": "Physiotherapist - Musculoskeletal and Sports Rehabilitation",
+  "summary": "Physiotherapist treating musculoskeletal injuries in a private clinic and community sports club. Average patient outcomes improved by 62% on functional scores over six sessions, with 94% rating care excellent.",
+  "skills": [
+   "Assessment: musculoskeletal exam, movement analysis, special tests, outcome measures like PSFS and DASH",
+   "Treatment: manual therapy, exercise prescription, taping, dry needling, return-to-sport planning",
+   "Systems: Cliniko, ACC claim documentation, telehealth rehab platforms"
+  ],
+  "experience": [
+   {
+    "title": "Physiotherapist",
+    "company": "Harbourside Physio and Sport",
+    "location": "Auckland",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Treated 28 patients a week with musculoskeletal injuries, achieving 62% average improvement in functional outcome scores over six sessions.",
+     "Designed progressive return-to-sport programmes for 40 ACL reconstruction patients, with 85% returning to competition within 12 months.",
+     "Delivered injury prevention workshops to eight rugby clubs, which reduced hamstring injuries by 20% in a season.",
+     "Completed ACC claim documentation accurately, with a 98% first-time approval rate and tracked each claim through to payment for the clinic's funded patients."
+    ]
+   },
+   {
+    "title": "Rotational Physiotherapist",
+    "company": "North Shore District Hospital",
+    "location": "Auckland",
+    "period": "Feb 2017 - Dec 2019",
+    "bullets": [
+     "Rotated through orthopaedics, ICU and outpatients, mobilising post-operative patients to meet discharge goals.",
+     "Led balance and falls prevention classes for older adults, reducing recorded falls in the programme group by 30%."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Physiotherapy",
+    "school": "Auckland University of Technology",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Registered Physiotherapist, Physiotherapy Board of New Zealand, 2016",
+   "Dry Needling Level 2, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Pharmacist",
+  "name": "Sheetal Joshi",
+  "location": "Mumbai, India",
+  "email": "sheetal.joshi@example.com",
+  "phone": "+91 90000 85213",
+  "links": [
+   "linkedin.com/in/sheetaljoshi-pharma"
+  ],
+  "headline": "Clinical Pharmacist - Hospital Pharmacy",
+  "summary": "Clinical pharmacist in a 600-bed teaching hospital, reviewing prescriptions and advising on antimicrobial use. Antibiotic stewardship interventions reduced broad-spectrum use by 19% and saved 14 lakh rupees annually.",
+  "skills": [
+   "Clinical pharmacy: prescription review, drug interaction checks, renal dose adjustment, TDM, antimicrobial stewardship",
+   "Dispensing: ward stock, cold chain, controlled drugs register, compounding, adverse drug reaction reporting",
+   "Systems: hospital information system, PvPI reporting, formulary management"
+  ],
+  "experience": [
+   {
+    "title": "Clinical Pharmacist",
+    "company": "Marine Lines Teaching Hospital",
+    "location": "Mumbai",
+    "period": "Aug 2019 - Present",
+    "bullets": [
+     "Reviewed 80 inpatient prescriptions daily and prevented about 30 potential medication errors a month through documented interventions.",
+     "Led antibiotic stewardship rounds that reduced broad-spectrum use by 19% and saved 14 lakh rupees annually.",
+     "Counselled 20 discharge patients a day on anticoagulants and insulin, improving teach-back accuracy to 92%.",
+     "Managed controlled drugs registers and audits with no discrepancies in four consecutive inspections."
+    ]
+   },
+   {
+    "title": "Retail Pharmacist",
+    "company": "CityCare Pharmacy",
+    "location": "Thane",
+    "period": "Jul 2016 - Jul 2019",
+    "bullets": [
+     "Dispensed around 150 prescriptions a day and counselled patients on chronic disease medicines.",
+     "Monitored cold chain storage for vaccines and insulin, preventing loss of stock during outages."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Master of Pharmacy (Pharmacy Practice)",
+    "school": "Bombay College of Pharmacy",
+    "year": "2019"
+   },
+   {
+    "degree": "Bachelor of Pharmacy",
+    "school": "Bombay College of Pharmacy",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Registered Pharmacist, Maharashtra State Pharmacy Council, 2016",
+   "Antimicrobial Stewardship Certificate, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "education",
+   "certifications",
+   "skills"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Healthcare Administrator",
+  "name": "Samuel Adeyemi",
+  "location": "Lagos, Nigeria",
+  "email": "samuel.adeyemi@example.com",
+  "phone": "+234 803 555 0127",
+  "links": [
+   "linkedin.com/in/samueladeyemi-health"
+  ],
+  "headline": "Healthcare Administrator - Hospital Operations",
+  "summary": "Healthcare administrator running operations for a 250-bed private hospital with 600 staff. Reduced outpatient waiting times by 28% and improved billing collection rates from 82% to 94%.",
+  "skills": [
+   "Operations: staffing plans, bed management, outpatient flow, vendor contracts, capital planning",
+   "Finance: departmental budgets, revenue cycle, HMO claims, cost control",
+   "Quality: patient safety indicators, accreditation readiness, complaint handling, KPI dashboards"
+  ],
+  "experience": [
+   {
+    "title": "Hospital Operations Manager",
+    "company": "Ikoyi Specialist Hospital",
+    "location": "Lagos",
+    "period": "Mar 2019 - Present",
+    "bullets": [
+     "Directed daily operations for a 250-bed hospital and 600 staff, maintaining 99% departmental roster coverage.",
+     "Reduced outpatient waiting times by 28% through redesigned registration flow and appointment scheduling.",
+     "Raised billing collection from 82% to 94% by training claims staff and tightening HMO pre-authorisation checks.",
+     "Led preparation for accreditation survey, closing 46 audit gaps in six months and achieving a full pass."
+    ]
+   },
+   {
+    "title": "Administrative Officer",
+    "company": "Surulere General Hospital",
+    "location": "Lagos",
+    "period": "Jan 2014 - Feb 2019",
+    "bullets": [
+     "Coordinated procurement of medical supplies worth 180 million naira each year and cut stockouts by half.",
+     "Supervised records and reception teams of 24, resolving patient complaints within 48 hours."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MBA Healthcare Management",
+    "school": "University of Lagos",
+    "year": "2018"
+   },
+   {
+    "degree": "BSc Health Administration",
+    "school": "Obafemi Awolowo University",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "Certified Healthcare Administrator, Institute of Hospital Administrators of Nigeria, 2020"
+  ],
+  "achievements": [
+   "Hospital operational excellence award, Lagos Private Healthcare Forum, 2023"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "achievements",
+   "education",
+   "certifications",
+   "skills"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Dental Hygienist",
+  "name": "Tahlia Morgan",
+  "location": "Brisbane, Australia",
+  "email": "tahlia.morgan@example.com",
+  "phone": "0466 555 028",
+  "links": [],
+  "headline": "Dental Hygienist - General and Periodontal Practice",
+  "summary": "Dental hygienist treating 10 to 12 patients a day with a focus on periodontal maintenance and prevention education. Improved recall attendance by 17% through a personalised oral health plan approach.",
+  "skills": [
+   "Clinical: scaling and root planing, periodontal charting, fluoride and sealants, radiograph exposure",
+   "Prevention: oral hygiene instruction, diet counselling, smoking cessation, paediatric prevention",
+   "Infection control: sterilisation, autoclave logs, PPE protocols, ADA guidelines, Exact dental software"
+  ],
+  "experience": [
+   {
+    "title": "Dental Hygienist",
+    "company": "Southport Smiles Dental",
+    "location": "Gold Coast",
+    "period": "Feb 2021 - Present",
+    "bullets": [
+     "Treated 10 to 12 patients daily, carrying out full-mouth periodontal charting and scaling consistent with clinical guidelines.",
+     "Improved recall attendance by 17% by giving every patient a written oral health plan and follow-up reminder.",
+     "Ran school oral health sessions for 600 children and referred 45 with early decay to the dentists.",
+     "Maintained sterilisation logs and instrument traceability with zero non-compliance during accreditation reviews, and trained two new assistants to follow the same autoclave cycle checks."
+    ]
+   },
+   {
+    "title": "Dental Hygienist",
+    "company": "Brisbane City Dental Group",
+    "location": "Brisbane",
+    "period": "Jan 2019 - Jan 2021",
+    "bullets": [
+     "Took bitewing radiographs and recorded findings for dentists, supporting treatment plans for 15 new patients weekly.",
+     "Applied sealants and fluoride varnish for children, recording a 30% drop in new caries over two years."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Oral Health",
+    "school": "Griffith University",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Registered Dental Hygienist, AHPRA Dental Board, 2019",
+   "Radiography Licence, Queensland Health, 2019",
+   "Advanced Life Support Level 2, 2025"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "certifications",
+   "experience",
+   "skills"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Occupational Therapist",
+  "name": "Sunil Varghese",
+  "location": "Kochi, India",
+  "email": "sunil.varghese@example.com",
+  "phone": "+91 90000 96347",
+  "links": [
+   "linkedin.com/in/sunilvarghese-ot"
+  ],
+  "headline": "Occupational Therapist - Neurological Rehabilitation",
+  "summary": "Occupational therapist working with stroke and spinal cord injury patients in an inpatient rehabilitation unit. Helped 78% of stroke patients return to independent self-care within eight weeks.",
+  "skills": [
+   "Assessment: Barthel Index, FIM, cognitive screening, home safety assessment, upper limb function",
+   "Intervention: ADL retraining, splinting, constraint-induced movement therapy, adaptive equipment, caregiver training",
+   "Systems: rehab case records, goal setting with SMART goals, telerehabilitation"
+  ],
+  "experience": [
+   {
+    "title": "Senior Occupational Therapist",
+    "company": "Malabar Rehabilitation Institute",
+    "location": "Kochi",
+    "period": "Mar 2019 - Present",
+    "bullets": [
+     "Treated 12 inpatients daily after stroke and spinal injury, helping 78% reach independent self-care within eight weeks.",
+     "Fabricated custom resting hand splints for 120 patients, preventing contractures and reducing spasticity pain scores.",
+     "Completed 60 home safety assessments before discharge and recommended modifications that cut post-discharge falls by 25%.",
+     "Trained family caregivers in transfer and feeding techniques, with 95% passing a competency check before discharge."
+    ]
+   },
+   {
+    "title": "Occupational Therapist",
+    "company": "Kerala Community Health Centre",
+    "location": "Ernakulam",
+    "period": "Jul 2016 - Feb 2019",
+    "bullets": [
+     "Delivered paediatric sensory integration sessions for 35 children with developmental delay and reviewed each child's goals with parents and teachers every term.",
+     "Set up a mobile outreach clinic that reached 300 elderly residents in rural panchayats."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Master of Occupational Therapy (Neurology)",
+    "school": "Manipal Academy of Higher Education",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Registered Occupational Therapist, Indian Association of Occupational Therapists, 2016",
+   "Bobath Concept Course, 2021"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "certifications",
+   "skills"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Clinical Coordinator",
+  "name": "Teresa Almeida",
+  "location": "Lisbon, Portugal",
+  "email": "teresa.almeida@example.com",
+  "phone": "+351 912 555 013",
+  "links": [
+   "linkedin.com/in/teresaalmeida-clinical"
+  ],
+  "headline": "Clinical Coordinator - Oncology Day Unit",
+  "summary": "Clinical coordinator managing scheduling, patient pathways and nursing rosters in a 22-chair oncology day unit. Raised chair utilisation from 71% to 88% and reduced treatment delays by a third.",
+  "skills": [
+   "Coordination: chemotherapy scheduling, multidisciplinary team meetings, pathway tracking, referrals",
+   "Leadership: nurse rostering, competency tracking, incident review, audit preparation",
+   "Systems: hospital EMR, appointment systems, REDCap trial logs, KPI reporting in Excel"
+  ],
+  "experience": [
+   {
+    "title": "Clinical Coordinator",
+    "company": "Tejo Cancer Centre",
+    "location": "Lisbon",
+    "period": "Sep 2019 - Present",
+    "bullets": [
+     "Raised chair utilisation in a 22-chair unit from 71% to 88% by rebuilding the daily treatment schedule around drug preparation times.",
+     "Cut treatment start delays by a third after introducing a day-before readiness check of bloods and consent.",
+     "Managed a roster of 18 nurses and healthcare assistants, keeping competency records current for chemotherapy administration.",
+     "Coordinated weekly multidisciplinary meetings for 45 patients and tracked actions to completion in the EMR."
+    ]
+   },
+   {
+    "title": "Oncology Staff Nurse",
+    "company": "Tejo Cancer Centre",
+    "location": "Lisbon",
+    "period": "Jul 2014 - Aug 2019",
+    "bullets": [
+     "Administered cytotoxic treatments and monitored patients for adverse reactions according to protocol.",
+     "Supported a clinical trial team by maintaining accurate visit logs for 30 participants."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSc Health Services Management",
+    "school": "Nova University of Lisbon",
+    "year": "2019"
+   },
+   {
+    "degree": "BSc Nursing",
+    "school": "Escola Superior de Enfermagem de Lisboa",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Cytotoxic Drug Administration Certificate, European Oncology Nursing Society, 2016",
+   "Lean Healthcare Yellow Belt, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Care Worker",
+  "name": "Shannon Pretorius",
+  "location": "Cape Town, South Africa",
+  "email": "shannon.pretorius@example.com",
+  "phone": "+27 84 555 0191",
+  "links": [],
+  "headline": "Care Worker - Residential Care for Older Adults",
+  "summary": "Compassionate care worker supporting 12 residents with dementia and mobility needs in a residential care home. Known for calm communication and having maintained zero falls with injury on her unit for 18 months.",
+  "skills": [
+   "Personal care: dressing, hygiene, continence care, mobility transfers, feeding and hydration",
+   "Dementia care: person-centred routines, reminiscence activities, distress de-escalation",
+   "Records: care plan notes, observations, medication prompts, safeguarding reporting"
+  ],
+  "experience": [
+   {
+    "title": "Care Worker",
+    "company": "Silvermine Residential Care",
+    "location": "Cape Town",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Provided daily personal care for 12 residents with dementia and mobility needs, recording changes in a digital care log.",
+     "Maintained zero falls with injury on the unit for 18 months by setting up safe walkways and hourly checks.",
+     "Led weekly reminiscence and music sessions that improved participation among quiet residents from 4 to 10 people.",
+     "Reported two safeguarding concerns promptly through the manager, leading to protective action within 24 hours."
+    ]
+   },
+   {
+    "title": "Home Care Assistant",
+    "company": "Peninsula Home Support",
+    "location": "Cape Town",
+    "period": "Jan 2019 - Feb 2021",
+    "bullets": [
+     "Visited eight clients daily, helping with meals, bathing and medication prompts according to individual care plans.",
+     "Reassured isolated clients and updated families by phone after each visit and recorded any changes in mood, appetite or mobility in the shared care notes."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Higher Certificate in Community Care",
+    "school": "False Bay TVET College",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Community Health Worker Qualification, NQF Level 4, 2019",
+   "First Aid Level 2, 2025",
+   "Dementia Care Certificate, 2022"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Medical Receptionist",
+  "name": "Tina Banerjee",
+  "location": "Kolkata, India",
+  "email": "tina.banerjee@example.com",
+  "phone": "+91 90000 31872",
+  "links": [],
+  "headline": "Medical Receptionist - Multispecialty Clinic",
+  "summary": "Medical receptionist welcoming 200 patients a day at a multispecialty clinic with calm, accurate registration. Introduced a token-based queue that reduced average front-desk waiting time from 18 to 9 minutes.",
+  "skills": [
+   "Front desk: patient registration, appointment booking, billing, insurance and TPA desk, telephone triage basics",
+   "Records: patient files, consent forms, lab report distribution, data privacy practices",
+   "Systems: HMS software, Practo Ray, Tally billing entries, MS Excel"
+  ],
+  "experience": [
+   {
+    "title": "Senior Receptionist",
+    "company": "Ballygunge Multispecialty Clinic",
+    "location": "Kolkata",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Registered and directed around 200 patients a day, reducing average waiting from 18 to 9 minutes with a token-based queue.",
+     "Booked appointments across 14 specialists, cutting double-booking incidents to near zero using the HMS calendar.",
+     "Prepared TPA and cashless insurance paperwork for 35 patients weekly, with a 96% first-pass approval rate.",
+     "Trained three new reception staff in privacy practice, emergency escalation and billing entries."
+    ]
+   },
+   {
+    "title": "Front Office Executive",
+    "company": "Salt Lake Diagnostic Centre",
+    "location": "Kolkata",
+    "period": "Jun 2018 - Dec 2020",
+    "bullets": [
+     "Handled sample collection bookings and report delivery for 120 patients a day.",
+     "Reconciled daily cash and card collections with a 99.8% accurate close and submitted the end-of-day report to the accounts manager before the clinic closed."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Com",
+    "school": "University of Calcutta",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Diploma in Hospital Front Office Management, 2018",
+   "Basic Life Support Awareness, Red Cross, 2023"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ }
+]

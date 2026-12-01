@@ -8,6 +8,8 @@ import type {
   BillingCycle,
   CareerDocument,
   ChatState,
+  LibraryCatalog,
+  LibraryResume,
   Checkout,
   DocumentKind,
   PlanCatalog,
@@ -301,6 +303,8 @@ export const toolsApi = {
     apiClient.patch<CareerDocument>(`/tools/documents/${id}`, body).then((r) => r.data),
   deleteDocument: (id: number) => apiClient.delete(`/tools/documents/${id}`).then((r) => r.data),
   templates: () => apiClient.get<ResumeTemplate[]>('/tools/templates').then((r) => r.data),
+  library: () => apiClient.get<LibraryCatalog>('/tools/library').then((r) => r.data),
+  libraryItem: (id: string) => apiClient.get<LibraryResume>(`/tools/library/${encodeURIComponent(id)}`).then((r) => r.data),
   download: async (body: { content: string; format: 'pdf' | 'docx' | 'txt'; template: string; kind: DocumentKind; title: string }) => {
     const res = await apiClient.post('/tools/render', body, { responseType: 'blob', timeout: 60_000 })
     const name = body.title.replace(/[^A-Za-z0-9._ -]+/g, '').trim().replace(/ /g, '_').slice(0, 80) || 'document'

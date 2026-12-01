@@ -13,24 +13,24 @@ interface PageGuide {
 
 export const PAGE_GUIDES: Record<string, PageGuide> = {
   '/dashboard': {
-    title: 'Dashboard', summary: 'Read your pipeline totals and application activity.', href: '/dashboard',
+    title: 'Dashboard', summary: 'Follow the three steps to a stronger application: resume, tailoring, cover letter.', href: '/dashboard',
     steps: [
-      { target: 'page-header', title: 'Your search at a glance', text: 'Start here to review your application totals and pipeline. Date filters change the reporting period, not the underlying records.' },
-      { target: 'workspace', title: 'Follow your momentum', text: 'Use Applications over time to see your activity as a chart. Open Applications to update a stage or record your next interview; saved changes refresh your dashboard.' },
+      { target: 'page-header', title: 'Three steps to your next job', text: 'Resume Building shows your best ATS score, Resume Tailoring tracks how many saved jobs have a tailored resume, and Cover Letter shows your drafts. Click a step to see what to do next.' },
+      { target: 'workspace', title: 'Everything in one place', text: 'Use the tabs at the bottom for your tailored resumes, cover letters and Job Tracker totals. Open My Jobs to move applications between stages.' },
     ],
   },
   '/jobs': {
-    title: 'Find jobs', summary: 'Import listings, narrow your search and compare matches.', href: '/jobs',
+    title: 'AI Job Search', summary: 'Describe a role, then save, tailor and apply.', href: '/jobs',
     steps: [
-      { target: 'page-header', title: 'Build a relevant shortlist', text: 'Search and filter the saved catalogue by role, location, source and match. Your resume skills and preferences influence match scores.' },
-      { target: 'workspace', title: 'Fresh listings, deliberate applications', text: 'Fetch live jobs imports new external listings. The regular page refresh only reloads saved data. Open the original listing to apply, then add or update its tracker entry.' },
+      { target: 'page-header', title: 'Describe the role you want', text: 'Type something like "python developer in Bangalore". The role and location are used to search listings, ranked by how well each matches your resume skills and preferences.' },
+      { target: 'workspace', title: 'Save, tailor, apply', text: 'Save adds a job to My Jobs, Tailor resume opens the resume editor for that job, and Apply records an application. Fetch live jobs imports new external listings.' },
     ],
   },
   '/applications': {
-    title: 'Applications', summary: 'Manage stages, interview details, notes and offers.', href: '/applications',
+    title: 'My Jobs', summary: 'A board of your applications by stage.', href: '/applications',
     steps: [
-      { target: 'page-header', title: 'Keep every application in view', text: 'Search your applications and filter by stage or source. Tracker entries can be added manually or created by an eligible auto-apply run.' },
-      { target: 'workspace', title: 'Keep the record accurate', text: 'Update stages, notes, interview dates and offer details as your search progresses. Deleting an entry removes it from this tracker and its totals; it does not withdraw an external application.' },
+      { target: 'page-header', title: 'Track every stage', text: 'Saved, Applied, Interviewing, Offered and Rejected. Drag a card to another column or use its menu to move it. Add Job lets you track a role you found elsewhere.' },
+      { target: 'workspace', title: 'Keep the record accurate', text: 'Use Edit details for notes, interview dates and offer amounts. Removing a job only removes it from this tracker; it does not withdraw an external application.' },
     ],
   },
   '/auto-apply': {
@@ -48,14 +48,28 @@ export const PAGE_GUIDES: Record<string, PageGuide> = {
     ],
   },
   '/resume': {
-    title: 'Resume studio', summary: 'Score your resume for ATS, tailor it to a job and download templates.', href: '/resume',
+    title: 'My Resumes', summary: 'Your base resume and every tailored copy, with ATS strength.', href: '/resume',
+    steps: [
+      { target: 'page-header', title: 'All your resumes', text: 'Your uploaded base resume and each tailored resume live here with their ATS strength. Use New Resume to tailor, analyze, upload or start from the library.' },
+      { target: 'workspace', title: 'Improve or tailor', text: 'Improve Resume opens the analyzer on that resume. Once a resume scores 80+, tailor it to a job. The menu lets you edit, download a PDF or delete.' },
+    ],
+  },
+  '/resume/tools': {
+    title: 'Resume editor', summary: 'Analyze for ATS, tailor to a job and download templates.', href: '/resume/tools',
     steps: [
       { target: 'page-header', title: 'Know where you stand', text: 'Analyze gives an ATS score out of 100 with a breakdown, keyword match against an optional job description and bullet-by-bullet suggestions.' },
       { target: 'workspace', title: 'Tailor for every application', text: 'Paste a job description to get a tailored copy: targeted summary, relevant skills and bullets first, and stronger verbs. Missing keywords are only added when you confirm you have them. Download PDF, DOCX or TXT in an ATS-friendly template.' },
     ],
   },
+  '/resume-library': {
+    title: 'Resume Library', summary: 'Role-based starter resumes you can download.', href: '/resume-library',
+    steps: [
+      { target: 'page-header', title: 'Start from a role', text: 'Search by job title or pick an industry. Every sample is written for its own role, with its own content and ATS-friendly layout.' },
+      { target: 'workspace', title: 'Make it yours', text: 'Open a sample to read it, download it as PDF, DOCX or TXT, or send it to the tailor tool. The people in samples are fictional, so replace everything with your own true details.' },
+    ],
+  },
   '/cover-letters': {
-    title: 'Cover letters', summary: 'Generate, edit and download role-specific cover letters.', href: '/cover-letters',
+    title: 'Cover Letters', summary: 'Generate, edit and download role-specific cover letters.', href: '/cover-letters',
     steps: [
       { target: 'workspace', title: 'Write from your real experience', text: 'Pick your uploaded resume or a tailored one, add the role and job description and choose a tone. The letter uses only facts from your resume; edit it before sending.' },
     ],

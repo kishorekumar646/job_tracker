@@ -1,0 +1,604 @@
+[
+ {
+  "role": "Site Manager",
+  "name": "Sean Gallagher",
+  "location": "Glasgow, UK",
+  "email": "sean.gallagher@example.com",
+  "phone": "07700 900274",
+  "links": [
+   "linkedin.com/in/seangallagher-sitemgr"
+  ],
+  "headline": "Site Manager - Residential and Mixed-Use Developments",
+  "summary": "Chartered site manager delivering residential schemes up to 28 million pounds with a team of 60 operatives and subcontractors. Completed the last three projects on programme with an accident frequency rate below the industry average.",
+  "skills": [
+   "Site management: programme control, subcontractor coordination, quality inspections, snagging, handover",
+   "Health and safety: CDM 2015, RAMS review, permits to work, toolbox talks, incident investigation",
+   "Tools: Asta Powerproject, Procore, Bluebeam, Microsoft Project, NEC4 contracts"
+  ],
+  "experience": [
+   {
+    "title": "Site Manager",
+    "company": "Clydeside Construction Group",
+    "location": "Glasgow",
+    "period": "Feb 2019 - Present",
+    "bullets": [
+     "Delivered three residential schemes worth up to 28 million pounds on programme, directing 60 operatives and 14 subcontractors.",
+     "Maintained an accident frequency rate below the industry average through daily briefings and weekly safety inspections.",
+     "Reduced snagging items per unit from 45 to 18 by introducing stage quality checks before plaster and final fix.",
+     "Controlled the three-week look-ahead programme in Asta Powerproject and recovered a five-week delay through resequencing."
+    ]
+   },
+   {
+    "title": "Assistant Site Manager",
+    "company": "Kelvin Build",
+    "location": "Glasgow",
+    "period": "Jun 2014 - Jan 2019",
+    "bullets": [
+     "Supported site management on a 120-unit housing development, managing deliveries and setting-out checks.",
+     "Coordinated building control and NHBC inspections, closing all issues before handover deadlines."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Construction Management",
+    "school": "Glasgow Caledonian University",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "SMSTS Site Management Safety Training Scheme, CITB, 2019",
+   "CSCS Black Manager Card, 2019",
+   "Chartered Construction Manager (MCIOB), 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Construction Project Manager",
+  "name": "Tapiwa Chikwanha",
+  "location": "Johannesburg, South Africa",
+  "email": "tapiwa.chikwanha@example.com",
+  "phone": "+27 79 555 0116",
+  "links": [
+   "linkedin.com/in/tapiwachikwanha-pm"
+  ],
+  "headline": "Construction Project Manager - Commercial and Industrial",
+  "summary": "Construction project manager with ten years delivering warehouses, retail centres and factory fit-outs worth up to R420 million. Brought the last seven projects in on or below budget with an average 4% programme saving.",
+  "skills": [
+   "Project controls: budgeting, cash flow forecasts, earned value, risk registers, change control",
+   "Procurement: tender evaluation, JBCC and NEC contracts, subcontractor negotiation, claims",
+   "Tools: MS Project, Primavera P6, Procore, Costx, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Construction Project Manager",
+    "company": "Gauteng Build and Develop",
+    "location": "Johannesburg",
+    "period": "Jan 2018 - Present",
+    "bullets": [
+     "Delivered seven commercial and industrial projects up to R420 million on or below budget, saving an average of 4% in programme time.",
+     "Managed risk registers and change control that held scope creep below 2% of contract value on a 310,000 square metre distribution centre.",
+     "Negotiated subcontractor packages on JBCC terms, achieving R18 million in savings against the cost plan.",
+     "Led weekly client and design team meetings, resolving 95% of RFIs within five working days."
+    ]
+   },
+   {
+    "title": "Project Engineer",
+    "company": "Rand Civil and Building",
+    "location": "Johannesburg",
+    "period": "Mar 2014 - Dec 2017",
+    "bullets": [
+     "Prepared progress claims, variation assessments and programme updates for three retail developments.",
+     "Supervised site engineers on quality documentation and as-built records for the structural packages, ensuring every inspection request was signed before the next pour."
+    ]
+   },
+   {
+    "title": "Graduate Engineer",
+    "company": "Rand Civil and Building",
+    "location": "Johannesburg",
+    "period": "Jan 2012 - Feb 2014",
+    "bullets": [
+     "Set out structures, checked reinforcement and concrete cubes on a 12-storey office block."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Civil Engineering",
+    "school": "University of the Witwatersrand",
+    "year": "2011"
+   }
+  ],
+  "certifications": [
+   "Professional Construction Project Manager, SACPCMP, 2019",
+   "PMP, Project Management Institute, 2020"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Quantity Surveyor",
+  "name": "Stella Marchetti",
+  "location": "Melbourne, Australia",
+  "email": "stella.marchetti@example.com",
+  "phone": "0477 555 038",
+  "links": [
+   "linkedin.com/in/stellamarchetti-qs"
+  ],
+  "headline": "Quantity Surveyor - Commercial Building",
+  "summary": "Quantity surveyor managing cost plans and contracts for commercial fit-out and multi-residential projects. Identified 2.3 million dollars of savings through value engineering across a 60 million dollar portfolio.",
+  "skills": [
+   "Cost management: take-off, cost plans, elemental estimates, tender analysis, final accounts",
+   "Contract administration: progress claims, variations, extension of time, security of payment",
+   "Tools: Costx, Buildsoft, Bluebeam Revu, Excel, AIQS standards, AS 4000"
+  ],
+  "experience": [
+   {
+    "title": "Quantity Surveyor",
+    "company": "Southern Cross Cost Consultants",
+    "location": "Melbourne",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Managed cost plans on a 60 million dollar portfolio and identified 2.3 million dollars of savings through value engineering workshops.",
+     "Produced take-offs in Costx for 14 tender packages and recommended awards within the budget allowance.",
+     "Assessed monthly progress claims under AS 4000 and Security of Payment legislation, paying on time with no disputes.",
+     "Prepared final accounts for six projects, settling variations at 5% below contractors' submitted values."
+    ]
+   },
+   {
+    "title": "Graduate Quantity Surveyor",
+    "company": "Yarra Valley Constructions",
+    "location": "Melbourne",
+    "period": "Jan 2017 - Jan 2020",
+    "bullets": [
+     "Assisted with site measurement and subcontractor payment certificates on three apartment projects.",
+     "Built bills of quantities for fit-out tenders with variance under 3% against final costs."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Property and Construction (Honours)",
+    "school": "RMIT University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Certified Quantity Surveyor, Australian Institute of Quantity Surveyors, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Carpenter",
+  "name": "Trent Hoskins",
+  "location": "Auckland, New Zealand",
+  "email": "trent.hoskins@example.com",
+  "phone": "027 555 0183",
+  "links": [],
+  "headline": "Qualified Carpenter - Residential Framing and Finishing",
+  "summary": "Qualified carpenter with eight years framing, cladding and finishing new homes and renovations. Completed 38 house frames in a year with a rework rate below 1%.",
+  "skills": [
+   "Framing: wall and roof framing, trusses, subfloors, structural bracing, NZS 3604",
+   "Finishing: stairs, doors, skirtings, kitchen installs, decking, weatherboard cladding",
+   "Tools: laser levels, nail guns, drop saws, routers, plan reading and set-out"
+  ],
+  "experience": [
+   {
+    "title": "Lead Carpenter",
+    "company": "Kauri Coast Homes",
+    "location": "Auckland",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Framed and clad 38 homes in a year with a rework rate below 1% by checking plumb and square at each stage.",
+     "Fitted stairs, internal doors and kitchens for premium homes, finishing joinery to a tolerance of 2 millimetres.",
+     "Led a crew of four and two apprentices, scheduling materials so frame stages finished on average a day ahead.",
+     "Installed cavity battens and flashings in line with the code of compliance, passing all council inspections first time."
+    ]
+   },
+   {
+    "title": "Carpenter",
+    "company": "Harbour View Builders",
+    "location": "Auckland",
+    "period": "Jan 2016 - Feb 2020",
+    "bullets": [
+     "Built decks, retaining walls and additions on 50 renovation projects for private clients.",
+     "Read plans and set out foundations and floors using a laser level and builder's square."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "New Zealand Certificate in Carpentry (Level 4)",
+    "school": "Manukau Institute of Technology",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Licensed Building Practitioner - Carpentry, MBIE, 2018",
+   "Site Safe Passport, 2020"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Site Engineer",
+  "name": "Sanjeev Bhatt",
+  "location": "Hyderabad, India",
+  "email": "sanjeev.bhatt@example.com",
+  "phone": "+91 90000 20456",
+  "links": [
+   "linkedin.com/in/sanjeevbhatt-civil"
+  ],
+  "headline": "Site Engineer - Structures and Roadworks",
+  "summary": "Civil site engineer managing structural concrete works and highway sections on a 900 crore infrastructure project. Cut concrete rejection rates from 6% to 1.5% through stricter cube test and pour sequencing controls.",
+  "skills": [
+   "Execution: setting out, total station survey, reinforcement checks, concrete pours, formwork, quality control",
+   "Documents: drawing interpretation, BBS, daily progress reports, RFIs, measurement books",
+   "Software: AutoCAD, Primavera P6, Excel, MS Project, IS 456 and MORTH specifications"
+  ],
+  "experience": [
+   {
+    "title": "Site Engineer",
+    "company": "Deccan Infra Projects",
+    "location": "Hyderabad",
+    "period": "Jun 2021 - Present",
+    "bullets": [
+     "Supervised structural concrete works for three bridges, coordinating pours of up to 180 cubic metres with batching plants.",
+     "Cut concrete rejection from 6% to 1.5% by tightening cube test sampling and pour sequencing checks.",
+     "Set out alignments and levels with a total station, keeping embankment layers within 10 millimetres of design.",
+     "Prepared daily progress reports and measurement records used to raise monthly bills of 6 crore rupees."
+    ]
+   },
+   {
+    "title": "Graduate Engineer Trainee",
+    "company": "Godavari Constructions",
+    "location": "Warangal",
+    "period": "Jul 2019 - May 2021",
+    "bullets": [
+     "Checked bar bending schedules and formwork on residential tower slabs under senior supervision.",
+     "Maintained material reconciliation for cement and steel, reducing wastage by 4% on three residential tower sites by checking delivery challans against the bar bending schedule."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Tech Civil Engineering",
+    "school": "JNTU Hyderabad",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "Certified Site Engineer, Construction Industry Development Council, 2022",
+   "AutoCAD Civil 3D Essentials, Autodesk, 2021"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Estimator",
+  "name": "Toby Fairweather",
+  "location": "Leeds, UK",
+  "email": "toby.fairweather@example.com",
+  "phone": "07700 900386",
+  "links": [],
+  "headline": "Senior Estimator - Civil Engineering and Groundworks",
+  "summary": "Senior estimator preparing tenders for civil engineering, drainage and groundworks packages from 1 to 30 million pounds. Won 31% of submitted bids with a margin variance within 1.5% of target.",
+  "skills": [
+   "Estimating: quantity take-off, rate build-up, plant and labour, subcontractor enquiries, preliminaries",
+   "Tender management: bid programmes, risk and opportunity register, value engineering, clarifications",
+   "Tools: Causeway Estimating, Candy, Bluebeam, Excel, Asta Powerproject"
+  ],
+  "experience": [
+   {
+    "title": "Senior Estimator",
+    "company": "Pennine Civils",
+    "location": "Leeds",
+    "period": "Jan 2018 - Present",
+    "bullets": [
+     "Priced 55 tenders a year for civil and drainage works up to 30 million pounds, winning 31% against a company target of 25%.",
+     "Kept final margin within 1.5% of target on awarded projects by reviewing rates against actual site outturn costs.",
+     "Led value engineering sessions that cut one highway scheme's cost by 1.2 million pounds, securing the award.",
+     "Built a subcontractor rate database of 250 suppliers, shortening enquiry turnaround from ten days to five."
+    ]
+   },
+   {
+    "title": "Assistant Estimator",
+    "company": "Aire and Calder Contractors",
+    "location": "Wakefield",
+    "period": "Aug 2013 - Dec 2017",
+    "bullets": [
+     "Measured quantities from drawings and priced earthworks, kerbing and drainage items in Causeway.",
+     "Assisted with tender returns and post-contract handover to commercial and operations teams."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Quantity Surveying",
+    "school": "Leeds Beckett University",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "Associate Member, Chartered Institute of Building (ACIOB), 2016",
+   "CSCS Gold Card, 2018"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Safety Officer",
+  "name": "Segun Balogun",
+  "location": "Lagos, Nigeria",
+  "email": "segun.balogun@example.com",
+  "phone": "+234 805 555 0164",
+  "links": [
+   "linkedin.com/in/segunbalogun-hse"
+  ],
+  "headline": "Construction Safety Officer - High-Rise and Infrastructure",
+  "summary": "HSE officer covering a 1,100-worker high-rise site with a focus on work at height and lifting operations. Reduced recordable incidents by 52% and achieved 2.4 million man-hours without a lost-time injury.",
+  "skills": [
+   "Site safety: work at height, scaffolding inspection, lifting plans, excavation safety, fire prevention",
+   "Systems: ISO 45001, permit to work, JSA and risk assessment, incident investigation, audits",
+   "Training: toolbox talks, induction, emergency response drills, PPE compliance, near-miss reporting"
+  ],
+  "experience": [
+   {
+    "title": "Senior HSE Officer",
+    "company": "Atlantic Towers Construction",
+    "location": "Lagos",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Reduced recordable incidents by 52% across a 1,100-worker site and reached 2.4 million man-hours without a lost-time injury.",
+     "Inspected scaffolds and lifting equipment weekly, red-tagging 140 non-compliant items before use.",
+     "Delivered inductions for 3,000 workers and daily toolbox talks, lifting near-miss reporting by 70%.",
+     "Investigated 18 incidents using root cause methods and closed all corrective actions within 14 days."
+    ]
+   },
+   {
+    "title": "HSE Officer",
+    "company": "Lekki Civil Works",
+    "location": "Lagos",
+    "period": "Mar 2016 - Dec 2019",
+    "bullets": [
+     "Enforced permit to work and PPE compliance on road and drainage projects employing 400 workers.",
+     "Ran quarterly emergency drills and first aid refreshers for 12 site teams."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Environmental Management and Toxicology",
+    "school": "Federal University of Agriculture Abeokuta",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "NEBOSH International General Certificate, 2018",
+   "IOSH Managing Safely, 2017",
+   "ISO 45001 Lead Auditor, 2022"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Foreman",
+  "name": "Tomas Silva",
+  "location": "Toronto, Canada",
+  "email": "tomas.silva@example.com",
+  "phone": "647-555-0129",
+  "links": [],
+  "headline": "Concrete and Formwork Foreman",
+  "summary": "Working foreman leading crews of 12 on cast-in-place concrete for mid-rise buildings. Averaged a 7-day floor cycle on a 22-storey tower, a day faster than the baseline schedule.",
+  "skills": [
+   "Crew leadership: daily task allocation, productivity tracking, mentoring, toolbox talks",
+   "Concrete work: formwork, reinforcement placement, pours, finishing, post-tensioning support",
+   "Controls: drawings and layout, material take-off, timecards, safety documentation, OHSA"
+  ],
+  "experience": [
+   {
+    "title": "Concrete Foreman",
+    "company": "Lakefront Structures",
+    "location": "Toronto",
+    "period": "Apr 2019 - Present",
+    "bullets": [
+     "Led a crew of 12 and averaged a seven-day floor cycle on a 22-storey tower, one day ahead of baseline.",
+     "Planned and supervised 85 slab and wall pours, coordinating pump trucks and testing agencies to avoid cold joints.",
+     "Tracked crew productivity daily and reduced rework on formwork by 20% with pre-pour inspection checklists.",
+     "Completed daily safety documentation and fall protection checks with zero lost-time injuries over four years."
+    ]
+   },
+   {
+    "title": "Formwork Carpenter",
+    "company": "Don Valley Concrete",
+    "location": "Toronto",
+    "period": "Jun 2012 - Mar 2019",
+    "bullets": [
+     "Built and stripped wall and column forms for parking structures and condominiums.",
+     "Trained six apprentices on form layout, bracing and tie spacing and signed off their log books, with five of them achieving their certificate of qualification."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Carpentry and Renovation Technician Diploma",
+    "school": "George Brown College",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Ontario Carpenter 433A Certificate of Qualification, 2015",
+   "Working at Heights Training, 2023",
+   "Supervisor Health and Safety Awareness, 2020"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Building Inspector",
+  "name": "Steven Qureshi",
+  "location": "Manchester, UK",
+  "email": "steven.qureshi@example.com",
+  "phone": "07700 900497",
+  "links": [],
+  "headline": "Building Control Surveyor - Residential and Commercial",
+  "summary": "Building control surveyor checking designs and site work against the Building Regulations on 150 live projects. Maintained a 96% right-first-time rate on approved plans and trained 12 site managers on Part L compliance.",
+  "skills": [
+   "Regulations: Approved Documents A, B, F, L and M, Building Safety Act, fire strategy review",
+   "Inspection: foundations, structure, drainage, fire stopping, insulation, completion certificates",
+   "Tools: plan checking, thermal bridging checks, moisture meters, photo reporting, building control software"
+  ],
+  "experience": [
+   {
+    "title": "Building Control Surveyor",
+    "company": "Northwest Building Control Services",
+    "location": "Manchester",
+    "period": "Oct 2018 - Present",
+    "bullets": [
+     "Managed 150 live projects, completing plan checks within the statutory 15 working days on 98% of applications.",
+     "Inspected fire stopping and compartmentation on 12 mid-rise schemes and issued notices that corrected 85 defects before cladding.",
+     "Trained 12 site managers on Part L energy compliance, lifting right-first-time inspections to 96%.",
+     "Issued completion certificates after reviewing commissioning data and air tightness test reports for 70 projects."
+    ]
+   },
+   {
+    "title": "Trainee Building Control Officer",
+    "company": "Salford City Council",
+    "location": "Salford",
+    "period": "Aug 2014 - Sep 2018",
+    "bullets": [
+     "Inspected foundations, drainage and structural work on 200 domestic extensions with a senior surveyor.",
+     "Responded to dangerous structure reports and attended out-of-hours call-outs for the council, making buildings safe and recording each incident in the emergency log."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Building Surveying",
+    "school": "University of Salford",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Registered Building Inspector, Building Safety Regulator, 2020",
+   "Member, Chartered Institute of Building Control (MCABE), 2019"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Civil Labourer",
+  "name": "Tegan Doyle",
+  "location": "Brisbane, Australia",
+  "email": "tegan.doyle@example.com",
+  "phone": "0488 555 052",
+  "links": [],
+  "headline": "Civil Labourer - Roadworks and Drainage",
+  "summary": "Fit, reliable civil labourer with a white card and a traffic control ticket, experienced on road reconstruction and stormwater crews. Worked 3,400 hours across two years without a lost-time incident.",
+  "skills": [
+   "Site work: excavation support, trench shoring, pipe laying, kerb and channel, backfill and compaction",
+   "Equipment: plate compactor, concrete saw, jackhammer, laser level, light vehicle operation",
+   "Safety: traffic management, spotter duties, manual handling, silica dust controls"
+  ],
+  "experience": [
+   {
+    "title": "Civil Labourer",
+    "company": "Moreton Civil Contractors",
+    "location": "Brisbane",
+    "period": "Feb 2024 - Present",
+    "bullets": [
+     "Laid 1,800 metres of stormwater pipe with a crew of six, checking grades with a laser to within 5 millimetres.",
+     "Worked 3,400 hours on road reconstruction jobs without a lost-time incident, following daily pre-start and SWMS briefings.",
+     "Acted as spotter and traffic controller on live roads, keeping crews safe during 14 night shift closures.",
+     "Operated plate compactors and concrete saws to finish trench reinstatement to council specification."
+    ]
+   },
+   {
+    "title": "General Labourer",
+    "company": "Logan Landscape and Civil",
+    "location": "Logan",
+    "period": "Jan 2022 - Jan 2024",
+    "bullets": [
+     "Prepared subgrade and placed base course for concrete paths and driveways on 40 residential jobs.",
+     "Supported pipe laying and pit construction under a leading hand, learning set-out and levelling basics."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Certificate II in Civil Construction",
+    "school": "TAFE Queensland",
+    "year": "2022"
+   }
+  ],
+  "certifications": [
+   "White Card General Construction Induction, 2022",
+   "Traffic Controller Ticket, 2023",
+   "Class C Licence, 2019"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "classic"
+ }
+]

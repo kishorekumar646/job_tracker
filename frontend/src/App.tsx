@@ -18,6 +18,8 @@ import Billing from './pages/Billing'
 import Guide from './pages/Guide'
 import Landing from './pages/Landing'
 import ResumeStudio from './pages/ResumeStudio'
+import MyResumes from './pages/MyResumes'
+import ResumeLibrary from './pages/ResumeLibrary'
 import CoverLetters from './pages/CoverLetters'
 import Assistant from './pages/Assistant'
 
@@ -86,7 +88,9 @@ export default function App() {
             <Route path="/jobs" element={<Jobs />} />
             <Route path="/applications" element={<Applications />} />
             <Route path="/auto-apply" element={<AutoApply />} />
-            <Route path="/resume" element={<ResumeStudio />} />
+            <Route path="/resume" element={<MyResumes />} />
+            <Route path="/resume/tools" element={<ResumeStudio />} />
+            <Route path="/resume-library" element={<ResumeLibrary />} />
             <Route path="/cover-letters" element={<CoverLetters />} />
             <Route path="/assistant" element={<Assistant />} />
             <Route path="/admin" element={<AdminRoute />} />

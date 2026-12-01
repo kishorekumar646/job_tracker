@@ -1,0 +1,2156 @@
+[
+ {
+  "role": "Primary School Teacher",
+  "name": "Aisha Rahman",
+  "location": "Leicester, UK",
+  "email": "aisha.rahman@example.com",
+  "phone": "07700 900141",
+  "links": [
+   "linkedin.com/in/aisharahman-teacher"
+  ],
+  "headline": "Primary School Teacher - Key Stage 2 Literacy",
+  "summary": "Primary teacher with six years in diverse Leicester classrooms, specialising in phonics-to-comprehension pathways for Years 3 to 6. Raised the share of pupils meeting expected reading standard from 64% to 83% in two years.",
+  "skills": [
+   "Teaching: Key Stage 2 curriculum, guided reading, Read Write Inc phonics, small-group intervention",
+   "Assessment: Target Tracker, SATs preparation, formative marking, pupil progress meetings",
+   "Pastoral: Restorative practice, EAL support, safeguarding reporting on CPOMS"
+  ],
+  "experience": [
+   {
+    "title": "Year 5 Class Teacher",
+    "company": "Oakmead Primary Academy",
+    "location": "Leicester",
+    "period": "Sep 2020 - Present",
+    "bullets": [
+     "Raised Year 5 reading attainment from 64% to 83% at expected standard by introducing daily guided reading groups and weekly fluency checks.",
+     "Led a half-termly parent reading workshop attended by around 45 families, improving home reading record completion from 52% to 78%.",
+     "Mentored two early career teachers through their induction year, observing lessons fortnightly and agreeing targeted development steps.",
+     "Coordinated the school poetry week, involving 210 pupils and producing an anthology shared with the local library."
+    ]
+   },
+   {
+    "title": "Year 3 Class Teacher",
+    "company": "St Wilfrid's Primary School",
+    "location": "Leicester",
+    "period": "Sep 2017 - Aug 2020",
+    "bullets": [
+     "Planned and delivered a mixed-ability Year 3 curriculum for 30 pupils, with 90% working at or above age-related expectations by July.",
+     "Introduced a peer-marking routine that cut teacher marking time by roughly four hours a week without lowering feedback quality.",
+     "Supported eight pupils with English as an additional language using visual vocabulary mats, achieving fluency milestones within one term."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "PGCE Primary Education",
+    "school": "University of Leicester",
+    "year": "2017"
+   },
+   {
+    "degree": "BA English Literature",
+    "school": "University of Nottingham",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Qualified Teacher Status, Department for Education, 2017",
+   "Designated Safeguarding Lead training, 2022"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Secondary Mathematics Teacher",
+  "name": "Brendan O'Connor",
+  "location": "Cork, Ireland",
+  "email": "brendan.oconnor@example.com",
+  "phone": "+353 85 555 0142",
+  "links": [
+   "linkedin.com/in/brendanoconnor-maths"
+  ],
+  "headline": "Secondary Mathematics Teacher - Junior and Leaving Certificate",
+  "summary": "Maths teacher with eight years preparing students for Junior and Leaving Certificate, known for rebuilding confidence in anxious learners. Lifted higher-level Leaving Cert uptake from 18% to 31% of the cohort.",
+  "skills": [
+   "Mathematics: Algebra, calculus, probability and statistics, higher-level Leaving Cert syllabus",
+   "Tools: GeoGebra, Desmos, Microsoft Teams for Education, Excel for data handling",
+   "Pedagogy: Retrieval practice, worked-example fading, mastery quizzes, Project Maths approaches"
+  ],
+  "experience": [
+   {
+    "title": "Mathematics Teacher",
+    "company": "Carrigmore Community College",
+    "location": "Cork",
+    "period": "Sep 2019 - Present",
+    "bullets": [
+     "Increased higher-level Leaving Certificate uptake from 18% to 31% through lunchtime clinics and confidence-building bridging units in Transition Year.",
+     "Designed a retrieval-practice starter routine used by all six maths teachers, lifting average mock exam results by eight percentage points.",
+     "Ran a free evening revision programme for 60 sixth-year students, with 94% attendance across eleven weeks.",
+     "Introduced GeoGebra modelling tasks into second-year lessons, improving coursework quality scores across four classes."
+    ]
+   },
+   {
+    "title": "Mathematics and Physics Teacher",
+    "company": "Lough View Secondary School",
+    "location": "Mallow",
+    "period": "Sep 2016 - Jun 2019",
+    "bullets": [
+     "Taught Junior Cycle maths to 120 students across four class groups, achieving above-national-average results in two consecutive years.",
+     "Coached the school team in the Irish Maths Olympiad, taking two students to the national final.",
+     "Organised a Maths Week programme with local primary schools, reaching about 300 children over five days."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Professional Master of Education (Mathematics)",
+    "school": "University College Cork",
+    "year": "2016"
+   },
+   {
+    "degree": "BSc Mathematical Sciences",
+    "school": "University College Cork",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Teaching Council of Ireland Registration, 2016"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Early Childhood Educator",
+  "name": "Chloe Whitfield",
+  "location": "Brisbane, Australia",
+  "email": "chloe.whitfield@example.com",
+  "phone": "+61 400 555 014",
+  "links": [],
+  "headline": "Early Childhood Educator - Kindergarten Room Leader",
+  "summary": "Diploma-qualified educator who leads a kindergarten room of 22 children using play-based learning aligned to the Early Years Learning Framework. Achieved a rating of Exceeding on Quality Area 1 at the last assessment.",
+  "skills": [
+   "Learning frameworks: EYLF, NQS Quality Areas, observation and documentation cycles, programming",
+   "Child development: Emergent curriculum, transition to school programs, positive guidance, sensory play",
+   "Systems: Storypark, QikKids, daily sign-in procedures, incident and medication records"
+  ],
+  "experience": [
+   {
+    "title": "Kindergarten Room Leader",
+    "company": "Little Wattle Early Learning Centre",
+    "location": "Brisbane",
+    "period": "Feb 2021 - Present",
+    "bullets": [
+     "Led a team of three educators delivering a play-based program for 22 three to five year olds, rated Exceeding in Quality Area 1.",
+     "Created a school-readiness program with weekly excursions to local primary schools, easing transition for 14 children heading to Prep.",
+     "Documented learning stories for every child each fortnight on Storypark, raising family engagement with posts from 40% to 85%.",
+     "Maintained ratios, supervision and safe sleep practices at all times, passing two unannounced regulatory visits without recommendations."
+    ]
+   },
+   {
+    "title": "Early Childhood Educator",
+    "company": "Sunbeam Family Day Care",
+    "location": "Ipswich",
+    "period": "Jan 2018 - Jan 2021",
+    "bullets": [
+     "Cared for groups of up to ten toddlers, planning daily sensory and language experiences linked to individual developmental goals.",
+     "Built relationships with 18 families through daily handovers and termly learning conversations, retaining 100% of enrolments over two years.",
+     "Implemented a nut-aware kitchen routine and allergy action plans following first aid training for the whole service."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma of Early Childhood Education and Care",
+    "school": "TAFE Queensland",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Working with Children Check (Blue Card), Queensland, current",
+   "Senior First Aid with CPR and Anaphylaxis, 2024"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "skills",
+   "experience",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Special Education Teacher",
+  "name": "Dinesh Pillai",
+  "location": "Chennai, India",
+  "email": "dinesh.pillai@example.com",
+  "phone": "+91 90000 31457",
+  "links": [
+   "linkedin.com/in/dineshpillai-sped"
+  ],
+  "headline": "Special Education Teacher - Learning Disabilities and Autism",
+  "summary": "Special educator with seven years supporting students with dyslexia, autism spectrum conditions and intellectual disability in inclusive settings. Moved 17 of 24 students from resource room to full inclusion over three years.",
+  "skills": [
+   "IEP practice: Individualised education plans, functional assessment, goal bank design, annual reviews",
+   "Interventions: Structured literacy, TEACCH, visual schedules, PECS, positive behaviour support",
+   "Compliance: RPwD Act 2016, RCI registration, accommodations for board exams"
+  ],
+  "experience": [
+   {
+    "title": "Resource Room Special Educator",
+    "company": "Navjyoti Inclusive School",
+    "location": "Chennai",
+    "period": "Jun 2020 - Present",
+    "bullets": [
+     "Wrote and reviewed individualised education plans for 24 students, with 17 moving from resource room support to full classroom inclusion.",
+     "Trained 35 mainstream teachers in universal design strategies, cutting referrals for behaviour concerns by roughly a third in one year.",
+     "Applied TEACCH structured work systems with six autistic learners, increasing independent task completion from 3 to 9 steps on average.",
+     "Secured scribe and extra-time accommodations for 12 students in board examinations, with all candidates completing papers successfully."
+    ]
+   },
+   {
+    "title": "Special Educator",
+    "company": "Asha Deepam Centre for Learning",
+    "location": "Chennai",
+    "period": "Jul 2017 - May 2020",
+    "bullets": [
+     "Delivered one-to-one structured literacy sessions to 15 children with dyslexia, lifting reading age by an average of 14 months.",
+     "Partnered with parents through monthly home-programme meetings, improving homework completion rates from 45% to 80%.",
+     "Maintained assessment portfolios and progress graphs for each learner to support transparent annual reviews."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Ed. Special Education (Learning Disabilities)",
+    "school": "University of Madras",
+    "year": "2017"
+   },
+   {
+    "degree": "BA Psychology",
+    "school": "Loyola College, Chennai",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "RCI Registered Special Educator (CRR), Rehabilitation Council of India, 2017",
+   "Orton-Gillingham Foundation Course, 2021"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "certifications",
+   "experience",
+   "skills"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Teacher's Aide",
+  "name": "Eleni Papadakis",
+  "location": "Melbourne, Australia",
+  "email": "eleni.papadakis@example.com",
+  "phone": "+61 400 555 027",
+  "links": [],
+  "headline": "Teacher's Aide - Primary Inclusion Support",
+  "summary": "Reliable teacher's aide completing a Certificate IV while supporting students with additional needs in a busy primary school. Helped a Grade 2 student progress from Level 4 to Level 12 in reading over one year.",
+  "skills": [
+   "Classroom support: Small-group reading, numeracy games, one-to-one scaffolding, behaviour cueing",
+   "Inclusion: Individual learning plans, visual timetables, sensory breaks, Auslan basics",
+   "Admin: Photocopying and resource prep, attendance support, excursion supervision"
+  ],
+  "experience": [
+   {
+    "title": "Education Support Officer",
+    "company": "Banksia Gardens Primary School",
+    "location": "Melbourne",
+    "period": "Feb 2022 - Present",
+    "bullets": [
+     "Supported a Grade 2 student with learning needs through daily reading intervention, moving from Level 4 to Level 12 in twelve months.",
+     "Prepared differentiated worksheets and visual cards for three classrooms each week, saving teachers an estimated two hours per fortnight.",
+     "Supervised yard duty and ten excursions, keeping groups of up to 25 children safe and accounted for at all times.",
+     "Recorded daily observations for individual learning plans and shared them with the classroom teacher at weekly handovers."
+    ]
+   },
+   {
+    "title": "Out of School Hours Care Assistant",
+    "company": "Cedar Street OSHC",
+    "location": "Melbourne",
+    "period": "Jan 2020 - Jan 2022",
+    "bullets": [
+     "Ran craft and games sessions for groups of 15 children aged five to twelve, adapting activities for mixed abilities.",
+     "Managed sign-in and sign-out procedures accurately for more than 60 children each afternoon."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Certificate IV in Education Support (in progress)",
+    "school": "Melbourne Polytechnic",
+    "year": "2025"
+   },
+   {
+    "degree": "Victorian Certificate of Education",
+    "school": "Brunswick Secondary College",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "Working with Children Check, Victoria, current",
+   "Provide First Aid (HLTAID011), 2024"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "skills",
+   "experience",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Curriculum Developer",
+  "name": "Farah Siddiqui",
+  "location": "Dubai, UAE",
+  "email": "farah.siddiqui@example.com",
+  "phone": "+971 50 555 0143",
+  "links": [
+   "linkedin.com/in/farahsiddiqui-curriculum"
+  ],
+  "headline": "Curriculum Developer - K-12 Science and STEM",
+  "summary": "Curriculum developer who designs standards-aligned science sequences for international schools, from scope and sequence to assessments. Delivered a Grade 6-9 science revamp adopted across 12 campuses and lifting unit test averages by 11%.",
+  "skills": [
+   "Design: Backward design, scope and sequence, unit planning, rubric and assessment blueprint creation",
+   "Standards: NGSS, IB MYP, Cambridge Lower Secondary, standards mapping and gap analysis",
+   "Tools: Atlas Curriculum Mapper, Google Workspace, Canvas, Airtable for content tracking"
+  ],
+  "experience": [
+   {
+    "title": "Senior Curriculum Developer, Science",
+    "company": "Meridian International Schools Group",
+    "location": "Dubai",
+    "period": "Aug 2021 - Present",
+    "bullets": [
+     "Rebuilt the Grade 6 to 9 science scope and sequence across 12 campuses, raising unit test averages by 11% in the first year.",
+     "Created 48 inquiry-based units with lab guides, rubrics and differentiation notes, reviewed by a panel of 20 practising teachers.",
+     "Led monthly teacher design workshops for about 90 staff, collecting feedback that reduced unit revision cycles from six weeks to three.",
+     "Mapped every unit to NGSS and Cambridge outcomes in Atlas, closing 23 coverage gaps identified in an external audit."
+    ]
+   },
+   {
+    "title": "Science Teacher and Curriculum Lead",
+    "company": "Al Noor British School",
+    "location": "Sharjah",
+    "period": "Sep 2016 - Jul 2021",
+    "bullets": [
+     "Led a five-person department rewrite of Key Stage 3 science, introducing practical assessments for each topic.",
+     "Piloted a formative quiz bank that raised end-of-year attainment for 240 students by nine percentage points.",
+     "Trained new teachers on curriculum resources, shortening onboarding to full independent planning by about a month."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MEd Curriculum and Instruction",
+    "school": "American University of Sharjah",
+    "year": "2020"
+   },
+   {
+    "degree": "BSc Biochemistry",
+    "school": "University of Karachi",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Understanding by Design Certificate, ASCD, 2019",
+   "IB MYP Category 1 Workshop, 2018"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications",
+   "achievements"
+  ],
+  "template": "modern",
+  "achievements": [
+   "Presented the science revamp at a regional teaching and learning conference, 2023"
+  ]
+ },
+ {
+  "role": "Instructional Designer",
+  "name": "Aaron Mitchell",
+  "location": "Austin, USA",
+  "email": "aaron.mitchell@example.com",
+  "phone": "512-555-0166",
+  "links": [
+   "linkedin.com/in/aaronmitchell-id",
+   "aaronmitchell-portfolio.example.com"
+  ],
+  "headline": "Instructional Designer - Corporate eLearning",
+  "summary": "Instructional designer building scenario-based eLearning and blended programs for regulated industries. Cut onboarding time from 12 days to 8 while holding assessment pass rates above 92%.",
+  "skills": [
+   "Authoring: Articulate Storyline 360, Rise, Adobe Captivate, Camtasia, H5P",
+   "Methods: ADDIE, SAM, Bloom's taxonomy, Kirkpatrick evaluation, scenario-based design",
+   "Platforms: Docebo, Cornerstone LMS, SCORM and xAPI, accessibility to WCAG 2.1"
+  ],
+  "experience": [
+   {
+    "title": "Senior Instructional Designer",
+    "company": "Lonestar Benefits Group",
+    "location": "Austin",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Redesigned new-hire onboarding as a blended pathway, cutting time to proficiency from 12 days to 8 with a 92% assessment pass rate.",
+     "Built 35 Storyline modules with branching scenarios and WCAG 2.1 captions, averaging 4.6 out of 5 learner satisfaction.",
+     "Evaluated programs at Kirkpatrick levels 1 to 3, showing a 17% drop in claims handling errors after compliance training.",
+     "Coached six subject matter experts on writing measurable objectives, reducing review rounds per course from five to two."
+    ]
+   },
+   {
+    "title": "eLearning Developer",
+    "company": "Brightpath Training Solutions",
+    "location": "Dallas",
+    "period": "Jun 2017 - Feb 2021",
+    "bullets": [
+     "Produced 60 SCORM courses for retail and healthcare clients, delivering on schedule for 90% of projects.",
+     "Converted instructor-led safety classes into microlearning, shrinking seat time by 40% and saving clients travel costs.",
+     "Migrated 300 legacy courses to a new LMS, tagging metadata and testing completion tracking on three browsers."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MS Learning Design and Technology",
+    "school": "Texas State University",
+    "year": "2017"
+   },
+   {
+    "degree": "BA Communication Studies",
+    "school": "University of Texas at Austin",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Certified Professional in Learning and Performance (CPLP), ATD, 2020"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "School Counsellor",
+  "name": "Chidi Eze",
+  "location": "Lagos, Nigeria",
+  "email": "chidi.eze@example.com",
+  "phone": "+234 803 555 0120",
+  "links": [
+   "linkedin.com/in/chidieze-counsellor"
+  ],
+  "headline": "School Counsellor - Adolescent Wellbeing and Career Guidance",
+  "summary": "Registered counsellor providing mental health support and university guidance to secondary students aged 11 to 18. Reduced exam-related absenteeism by 28% through a structured peer-support and study-skills programme.",
+  "skills": [
+   "Counselling: Person-centred therapy, CBT techniques, crisis intervention, grief support, brief solution-focused work",
+   "Guidance: Career interest inventories, university applications, scholarship coaching, subject choice advice",
+   "Programmes: Peer mentoring, anti-bullying initiatives, parent workshops, case records and referrals"
+  ],
+  "experience": [
+   {
+    "title": "Lead School Counsellor",
+    "company": "Crestview College",
+    "location": "Lagos",
+    "period": "Sep 2019 - Present",
+    "bullets": [
+     "Supported a caseload of around 70 students each term through individual and group sessions, with 85% reporting improved coping on follow-up surveys.",
+     "Designed a peer mentor scheme training 30 senior students, cutting exam-related absenteeism by 28% across two terms.",
+     "Guided 140 final-year students through university and scholarship applications, with 62 receiving offers abroad.",
+     "Coordinated referrals to external clinical psychologists, keeping confidential records and communicating consent boundaries clearly with parents."
+    ]
+   },
+   {
+    "title": "Guidance Counsellor",
+    "company": "Harbour Heights Secondary School",
+    "location": "Lagos",
+    "period": "Jan 2016 - Aug 2019",
+    "bullets": [
+     "Delivered career guidance workshops to 400 students annually using interest inventories and alumni panels.",
+     "Introduced a weekly drop-in wellbeing hour that logged over 250 student visits in its first year.",
+     "Led staff training on recognising signs of anxiety and self-harm, raising early referrals by 35%."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSc Guidance and Counselling",
+    "school": "University of Lagos",
+    "year": "2015"
+   },
+   {
+    "degree": "BEd Educational Psychology",
+    "school": "University of Ibadan",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Counsellors Registration Council of Nigeria Licence, 2016",
+   "Youth Mental Health First Aid, 2022"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "education",
+   "skills"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "University Lecturer",
+  "name": "Edmund Hartley",
+  "location": "Edinburgh, UK",
+  "email": "edmund.hartley@example.com",
+  "phone": "07700 900188",
+  "links": [
+   "linkedin.com/in/edmundhartley-lecturer"
+  ],
+  "headline": "University Lecturer in Environmental Economics",
+  "summary": "Lecturer in environmental economics with a PhD and eleven peer-reviewed publications, teaching undergraduate and postgraduate cohorts of up to 180. Raised module satisfaction in the National Student Survey from 74% to 91%.",
+  "skills": [
+   "Teaching: Lecture and seminar design, flipped classroom, dissertation supervision, assessment moderation",
+   "Research: Econometrics, cost-benefit analysis, Stata, R, panel data methods, grant writing",
+   "Academic service: External examining, curriculum review, REF impact case support"
+  ],
+  "experience": [
+   {
+    "title": "Lecturer in Environmental Economics",
+    "company": "Northern Highlands University",
+    "location": "Edinburgh",
+    "period": "Sep 2018 - Present",
+    "bullets": [
+     "Taught a 180-student second-year module, lifting National Student Survey satisfaction from 74% to 91% by adding weekly data workshops.",
+     "Supervised 14 master's dissertations to completion, with three leading to journal submissions co-authored with students.",
+     "Secured a 62,000 pound research grant on carbon pricing in rural transport and led a three-person project team.",
+     "Redesigned assessment to include a policy brief task, reducing resit rates from 12% to 5% in two cohorts."
+    ]
+   },
+   {
+    "title": "Teaching Fellow",
+    "company": "University of Strathmoor",
+    "location": "Glasgow",
+    "period": "Sep 2015 - Aug 2018",
+    "bullets": [
+     "Delivered tutorials in microeconomics and econometrics to 350 students per year across three programmes.",
+     "Developed Stata practicals that became the standard teaching resource for the department's quantitative methods stream.",
+     "Marked and moderated over 600 scripts annually, maintaining consistent grading through second-marker calibration."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "PhD Economics",
+    "school": "University of St Andrews",
+    "year": "2015"
+   },
+   {
+    "degree": "MSc Environmental Economics",
+    "school": "University of York",
+    "year": "2011"
+   }
+  ],
+  "certifications": [
+   "Fellow of the Higher Education Academy (FHEA), Advance HE, 2019"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications",
+   "achievements"
+  ],
+  "template": "executive",
+  "achievements": [
+   "Eleven peer-reviewed publications, with two papers cited more than 100 times"
+  ]
+ },
+ {
+  "role": "Education Program Coordinator",
+  "name": "Fiona Gallagher",
+  "location": "Toronto, Canada",
+  "email": "fiona.gallagher@example.com",
+  "phone": "416-555-0137",
+  "links": [
+   "linkedin.com/in/fionagallagher-edu"
+  ],
+  "headline": "Education Program Coordinator - Youth and Community Learning",
+  "summary": "Program coordinator running after-school and summer learning programs for newcomer youth across five community sites. Grew annual enrolment from 220 to 410 while keeping cost per participant under budget.",
+  "skills": [
+   "Program operations: Scheduling, site coordination, volunteer management, enrolment systems, risk assessments",
+   "Funding: Grant reporting, outcome measurement, logic models, budget tracking in QuickBooks",
+   "Engagement: Family outreach, partnership building with school boards, multilingual communications"
+  ],
+  "experience": [
+   {
+    "title": "Education Program Coordinator",
+    "company": "Maple Bridge Community Services",
+    "location": "Toronto",
+    "period": "Apr 2020 - Present",
+    "bullets": [
+     "Expanded after-school tutoring from three to five sites, growing enrolment from 220 to 410 learners within two years.",
+     "Recruited and trained 85 volunteer tutors each year, with a 78% returning rate through structured recognition and feedback.",
+     "Managed a 340,000 dollar annual program budget, coming in 3% under plan while meeting all funder reporting deadlines.",
+     "Introduced a pre and post literacy assessment, showing an average gain of 1.2 reading levels for participating students."
+    ]
+   },
+   {
+    "title": "Youth Program Assistant",
+    "company": "Lakeshore Neighbourhood Centre",
+    "location": "Toronto",
+    "period": "Sep 2017 - Mar 2020",
+    "bullets": [
+     "Supported summer day camps for 120 children by managing registrations, staff schedules and parent communications.",
+     "Built a partnership with two local school boards for homework clubs, adding 60 weekly spaces at no extra cost.",
+     "Compiled monthly attendance data for funders, reducing report preparation time from two days to half a day."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Education (Adult and Community)",
+    "school": "York University",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Standard First Aid and CPR-C, 2024",
+   "Vulnerable Sector Check, Toronto Police, current"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "High School English Teacher",
+  "name": "Alistair Munro",
+  "location": "Dunedin, New Zealand",
+  "email": "alistair.munro@example.com",
+  "phone": "+64 21 555 0151",
+  "links": [
+   "linkedin.com/in/alistairmunro-english"
+  ],
+  "headline": "High School English Teacher - NCEA Levels 1 to 3",
+  "summary": "English teacher of nine years focused on analytical writing and film study for NCEA candidates. Improved Level 2 Merit and Excellence endorsements from 29% to 46% of the cohort.",
+  "skills": [
+   "Subject: NCEA English, literary analysis, creative writing, film and media studies, oral presentation",
+   "Assessment: Internal and external standards moderation, exemplar libraries, feedback conferencing",
+   "Digital: Google Classroom, Kamar, Turnitin, Padlet"
+  ],
+  "experience": [
+   {
+    "title": "Teacher of English and Head of Year 11",
+    "company": "Otago Valley College",
+    "location": "Dunedin",
+    "period": "Jan 2019 - Present",
+    "bullets": [
+     "Lifted NCEA Level 2 Merit and Excellence endorsements from 29% to 46% by teaching an explicit paragraph-structure model with exemplars.",
+     "Led pastoral care for 210 Year 11 students, reducing unexplained absences by 22% through early whanau contact.",
+     "Directed the annual school production of a Shakespeare adaptation, involving 40 students in acting and stagecraft roles.",
+     "Moderated internal assessments for six English teachers, with 100% of samples confirmed by NZQA external moderators."
+    ]
+   },
+   {
+    "title": "English Teacher",
+    "company": "Taieri Coast High School",
+    "location": "Mosgiel",
+    "period": "Jan 2016 - Dec 2018",
+    "bullets": [
+     "Created a film study unit on documentary techniques that became the most popular Year 12 option, with two full classes.",
+     "Ran a lunchtime writers club of 18 students and published an annual anthology distributed to local libraries.",
+     "Introduced weekly timed writing practice, raising Year 13 scholarship entries from two students to seven."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Graduate Diploma of Teaching (Secondary)",
+    "school": "University of Otago",
+    "year": "2015"
+   },
+   {
+    "degree": "BA Honours English",
+    "school": "Victoria University of Wellington",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "Teaching Council of Aotearoa New Zealand Full Registration, 2018"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Science Teacher",
+  "name": "Bianca Moretti",
+  "location": "Perth, Australia",
+  "email": "bianca.moretti@example.com",
+  "phone": "+61 400 555 061",
+  "links": [],
+  "headline": "Science Teacher - Chemistry and Integrated Science",
+  "summary": "Science teacher who builds inquiry-led practicals for Years 7 to 12 and keeps laboratories safe and well resourced. Increased ATAR Chemistry median scores by six marks across two cohorts.",
+  "skills": [
+   "Teaching: Western Australian Curriculum, ATAR Chemistry, inquiry-based practicals, scientific report writing",
+   "Laboratory: Risk assessments, chemical inventory, titration, spectroscopy demonstrations, waste handling",
+   "Tools: Vernier sensors, Schoolbox, PhET simulations, Connect"
+  ],
+  "experience": [
+   {
+    "title": "Chemistry and Science Teacher",
+    "company": "Swan River Senior College",
+    "location": "Perth",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Raised ATAR Chemistry median school marks by six points over two years by introducing weekly practical skills tests and error analysis.",
+     "Managed laboratory safety for four prep rooms, updating risk assessments and the chemical register with zero reportable incidents.",
+     "Secured a 9,000 dollar grant for Vernier data loggers, enabling 28 students to run real-time kinetics experiments.",
+     "Mentored three pre-service teachers on placement, observing lessons and providing written feedback each week."
+    ]
+   },
+   {
+    "title": "Science Teacher",
+    "company": "Kalamunda Hills Secondary School",
+    "location": "Perth",
+    "period": "Jan 2017 - Dec 2019",
+    "bullets": [
+     "Taught integrated science to Years 7 to 10 with an average class size of 27, maintaining a 95% task completion rate.",
+     "Started a science club that entered the Science and Engineering Challenge, with its team placing second in the state.",
+     "Redesigned the Year 9 chemical reactions unit with hands-on stations, improving end-of-unit test averages from 62% to 74%."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Master of Teaching (Secondary)",
+    "school": "Curtin University",
+    "year": "2016"
+   },
+   {
+    "degree": "BSc Chemistry",
+    "school": "University of Western Australia",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Teacher Registration, Teacher Registration Board of Western Australia, current",
+   "Working with Children Check, WA, current"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "education",
+   "skills",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Music Teacher",
+  "name": "Camille Fontaine",
+  "location": "Montreal, Canada",
+  "email": "camille.fontaine@example.com",
+  "phone": "514-555-0172",
+  "links": [
+   "camillefontaine-music.example.com"
+  ],
+  "headline": "Music Teacher - Choir, Strings and Music Technology",
+  "summary": "Music educator conducting choirs and string ensembles from Grade 4 to Secondary 5 while integrating production software into the classroom. Grew the school music programme from 90 to 240 participants.",
+  "skills": [
+   "Performance: Choral conducting, violin and viola, ensemble rehearsal, sight-singing, vocal health",
+   "Music technology: Soundtrap, GarageBand, Sibelius, MuseScore, basic recording and mixing",
+   "Teaching: Kodaly method, Orff Schulwerk, concert production, instrument inventory and repairs"
+  ],
+  "experience": [
+   {
+    "title": "Music Specialist",
+    "company": "Parc Lafontaine Elementary and High School",
+    "location": "Montreal",
+    "period": "Aug 2019 - Present",
+    "bullets": [
+     "Grew school music participation from 90 to 240 students by launching a beginner strings stream and an open-door lunchtime choir.",
+     "Conducted a 70-voice senior choir to a gold rating at the provincial music festival in two consecutive years.",
+     "Introduced Soundtrap composition projects for Secondary 2 classes, with 85% of students completing an original three-minute piece.",
+     "Managed an instrument inventory of 120 items, organising repairs that saved about 3,500 dollars compared with replacement."
+    ]
+   },
+   {
+    "title": "Music Teacher and Accompanist",
+    "company": "Conservatoire Jeunesse Saint-Laurent",
+    "location": "Laval",
+    "period": "Sep 2016 - Jun 2019",
+    "bullets": [
+     "Taught weekly private violin lessons to 22 students aged seven to sixteen, preparing 15 for graded examinations with all passing.",
+     "Accompanied choirs on piano for four concerts per season, rehearsing parts with sections of 12 to 30 singers.",
+     "Organised an annual community concert that raised 6,200 dollars for instrument bursaries and drew an audience of about 300 local families."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Music Education",
+    "school": "McGill University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Quebec Teaching Licence, Ministere de l'Education, 2017",
+   "Kodaly Level 2 Certificate, 2020"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Physical Education Teacher",
+  "name": "Dev Malhotra",
+  "location": "Bengaluru, India",
+  "email": "dev.malhotra@example.com",
+  "phone": "+91 90000 47812",
+  "links": [
+   "linkedin.com/in/devmalhotra-pe"
+  ],
+  "headline": "Physical Education Teacher - Athletics and Fitness",
+  "summary": "PE teacher and athletics coach building inclusive fitness programmes for grades 6 to 12. Developed a fitness testing system that raised the number of students meeting benchmark standards from 41% to 67%.",
+  "skills": [
+   "Coaching: Track and field, basketball, football, strength and conditioning basics, injury prevention",
+   "Programmes: Fitness testing, house competitions, sports day organisation, adaptive PE",
+   "Safety: First aid, equipment audits, heat and hydration protocols, risk assessments"
+  ],
+  "experience": [
+   {
+    "title": "PE Teacher and Head of Athletics",
+    "company": "Silicon Valley International School",
+    "location": "Bengaluru",
+    "period": "Jun 2020 - Present",
+    "bullets": [
+     "Introduced termly fitness testing for 600 students, raising those meeting benchmark standards from 41% to 67% across two academic years.",
+     "Coached the under-17 athletics squad to three medals at the state schools meet, including one national qualifier in 400 metres.",
+     "Organised annual sports day for 1,100 participants, coordinating 40 staff and volunteers with zero serious injuries.",
+     "Adapted lessons for eight students with mobility needs, using modified games so every learner participated in each session."
+    ]
+   },
+   {
+    "title": "Physical Education Teacher",
+    "company": "Greenwood Public School",
+    "location": "Mysuru",
+    "period": "Jun 2017 - May 2020",
+    "bullets": [
+     "Taught games and gymnastics to 12 sections each week, maintaining 96% attendance in PE through varied activity blocks.",
+     "Started an inter-house football league involving 220 students over a ten-week season.",
+     "Audited sports equipment each term and replaced worn items, cutting reported equipment faults by half."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Physical Education",
+    "school": "Karnataka State Open University",
+    "year": "2017"
+   },
+   {
+    "degree": "Diploma in Sports Coaching",
+    "school": "Sports Authority of India",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "Red Cross First Aid and CPR, 2024",
+   "Athletics Federation of India Level 1 Coach, 2019"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "education",
+   "skills"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "ESL Teacher",
+  "name": "Esther Mwangi",
+  "location": "Nairobi, Kenya",
+  "email": "esther.mwangi@example.com",
+  "phone": "+254 712 555 018",
+  "links": [
+   "linkedin.com/in/esthermwangi-esl"
+  ],
+  "headline": "ESL Teacher - Business and Academic English",
+  "summary": "Certified English language teacher with experience in adult business English and secondary pathway programmes. Helped 88% of learners reach their target IELTS band within a single course.",
+  "skills": [
+   "Language teaching: Communicative approach, task-based learning, pronunciation coaching, error correction",
+   "Exams: IELTS Academic and General preparation, Cambridge B2 First, placement testing with CEFR",
+   "Tools: Zoom, Quizlet, Kahoot, Google Classroom, English File and Cutting Edge coursebooks"
+  ],
+  "experience": [
+   {
+    "title": "Senior English Language Teacher",
+    "company": "Savannah Language Institute",
+    "location": "Nairobi",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Prepared IELTS classes of 15 adults, with 88% achieving their target band of 6.5 or higher within a ten-week course.",
+     "Delivered business English to staff at two corporate clients, improving email writing assessment scores by 24% on average.",
+     "Designed a pronunciation clinic focusing on Kiswahili-influenced sounds, attended by 60 learners across three terms.",
+     "Moved eight face-to-face courses online during a campus closure, retaining 94% of enrolled students."
+    ]
+   },
+   {
+    "title": "English Teacher",
+    "company": "Rift Valley Girls Secondary School",
+    "location": "Nakuru",
+    "period": "Jan 2017 - Jan 2020",
+    "bullets": [
+     "Taught KCSE English and literature to 180 students, improving the mean grade from C plus to B minus in two years.",
+     "Established a debating club that reached the county semi-finals and built public speaking confidence for 25 students.",
+     "Developed remedial reading groups for 30 Form 1 students, closing the gap to grade level for 21 of them."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Education (Arts), English and Literature",
+    "school": "Kenyatta University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "CELTA, Cambridge Assessment English, 2019",
+   "TSC Registered Teacher, Kenya, 2017"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Relief Teacher",
+  "name": "Felix Baumann",
+  "location": "Sydney, Australia",
+  "email": "felix.baumann@example.com",
+  "phone": "+61 400 555 072",
+  "links": [],
+  "headline": "Relief Teacher - Primary and Secondary Casual",
+  "summary": "Adaptable casual teacher registered across three school systems, stepping into unfamiliar classrooms and keeping learning on track. Requested back by name at 14 schools and rated reliable on 98% of agency feedback forms.",
+  "skills": [
+   "Classroom: Rapid rapport building, seating plans, calm behaviour management, lesson continuity",
+   "Subjects: Primary all-rounder, secondary maths, English and PE cover",
+   "Systems: Sentral, Compass, SEQTA, agency booking apps"
+  ],
+  "experience": [
+   {
+    "title": "Casual Relief Teacher",
+    "company": "Harbourside Teacher Agency",
+    "location": "Sydney",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Covered more than 400 days across 14 primary and secondary schools, adapting to varied timetables and school expectations on arrival.",
+     "Received repeat bookings from 11 schools after delivering clear lesson notes for the permanent teacher at every handover.",
+     "Managed Year 9 and 10 classes during exam periods, maintaining a quiet and productive environment for supervised assessments.",
+     "Supervised playground and bus duty, following school welfare protocols and filing incident reports the same day."
+    ]
+   },
+   {
+    "title": "Learning Support Assistant",
+    "company": "Rosebay Public School",
+    "location": "Sydney",
+    "period": "Jan 2018 - Dec 2020",
+    "bullets": [
+     "Assisted 40 students weekly in literacy and numeracy groups, reporting progress to class teachers every Friday.",
+     "Supported two students with behaviour plans using consistent routines, reducing classroom removals by more than half.",
+     "Organised the library borrowing system, raising monthly loans from 300 to 520 books."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Master of Teaching (Primary)",
+    "school": "Macquarie University",
+    "year": "2020"
+   },
+   {
+    "degree": "BA Linguistics",
+    "school": "University of Sydney",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "NSW Teacher Accreditation, NESA, 2021",
+   "Working with Children Check, NSW, current",
+   "Anaphylaxis and Asthma Management, 2024"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Head of Department",
+  "name": "Amara Diallo",
+  "location": "Birmingham, UK",
+  "email": "amara.diallo@example.com",
+  "phone": "07700 900213",
+  "links": [
+   "linkedin.com/in/amaradiallo-hod"
+  ],
+  "headline": "Head of Department - Humanities",
+  "summary": "Head of Humanities leading a team of eight teachers across history, geography and RE. Brought the department's Progress 8 score from -0.3 to +0.4 in three years while reducing staff turnover to zero.",
+  "skills": [
+   "Leadership: Departmental self-evaluation, performance management, budget oversight, curriculum intent and implementation",
+   "Data: Progress 8, SISRA Analytics, target setting, intervention tracking, moderation",
+   "Pedagogy: Knowledge organisers, retrieval practice, disciplinary literacy, coaching observation cycles"
+  ],
+  "experience": [
+   {
+    "title": "Head of Humanities",
+    "company": "Edgbaston Park Academy",
+    "location": "Birmingham",
+    "period": "Sep 2020 - Present",
+    "bullets": [
+     "Raised the department Progress 8 score from -0.3 to +0.4 by restructuring the GCSE curriculum and introducing half-termly assessment cycles.",
+     "Led eight teachers through a coaching observation model, improving lesson observation grades with 90% rated good or better.",
+     "Managed a 24,000 pound annual department budget, redirecting savings into fieldwork that reached 160 Year 10 geographers.",
+     "Wrote a decolonised Key Stage 3 history curriculum, adopted by two partner schools in the multi-academy trust."
+    ]
+   },
+   {
+    "title": "Second in Department, History",
+    "company": "Moseley Grove School",
+    "location": "Birmingham",
+    "period": "Sep 2016 - Aug 2020",
+    "bullets": [
+     "Deputised for the head of department on data analysis and exam board liaison for 280 GCSE and A level candidates.",
+     "Introduced a revision programme of Saturday sessions, lifting A level History grades A to B from 48% to 63%.",
+     "Mentored three trainee teachers each year, with all three securing permanent posts."
+    ]
+   },
+   {
+    "title": "History Teacher",
+    "company": "Handsworth Community School",
+    "location": "Birmingham",
+    "period": "Sep 2013 - Aug 2016",
+    "bullets": [
+     "Taught History from Year 7 to Year 13, with GCSE results consistently above the school average.",
+     "Led a Holocaust Memorial visit for 45 students and a follow-up school assembly."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "NPQSL National Professional Qualification for Senior Leadership",
+    "school": "Ambition Institute",
+    "year": "2021"
+   },
+   {
+    "degree": "PGCE Secondary History",
+    "school": "University of Birmingham",
+    "year": "2013"
+   },
+   {
+    "degree": "BA History",
+    "school": "University of Warwick",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Qualified Teacher Status, 2013"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "achievements",
+   "education",
+   "certifications"
+  ],
+  "template": "executive",
+  "achievements": [
+   "Named Trust Middle Leader of the Year, 2023"
+  ]
+ },
+ {
+  "role": "Assistant Principal",
+  "name": "Benedict Aldous",
+  "location": "Manchester, UK",
+  "email": "benedict.aldous@example.com",
+  "phone": "07700 900229",
+  "links": [
+   "linkedin.com/in/benedictaldous-ap"
+  ],
+  "headline": "Assistant Principal - Teaching and Learning",
+  "summary": "Assistant principal driving teaching quality and professional development in an 1,100-pupil secondary school. Moved Ofsted judgement for quality of education from Requires Improvement to Good.",
+  "skills": [
+   "Leadership: School improvement planning, staff development, Ofsted preparation, line management of middle leaders",
+   "Teaching quality: Instructional coaching, lesson study, curriculum review, Rosenshine principles",
+   "Data and systems: Arbor MIS, SISRA, Progress 8, appraisal cycles, CPD budgeting"
+  ],
+  "experience": [
+   {
+    "title": "Assistant Principal, Teaching and Learning",
+    "company": "Ashworth Valley Academy",
+    "location": "Manchester",
+    "period": "Sep 2019 - Present",
+    "bullets": [
+     "Led the improvement plan that moved Ofsted quality of education from Requires Improvement to Good in the 2022 inspection.",
+     "Launched a weekly instructional coaching programme for 85 teachers, increasing lessons graded strong or better from 61% to 84%.",
+     "Line managed six heads of department and a CPD budget of 45,000 pounds, aligning spend to measurable teaching priorities.",
+     "Reduced teacher workload by simplifying marking and reporting policies, with staff survey scores rising from 3.1 to 4.0."
+    ]
+   },
+   {
+    "title": "Head of Maths and Teaching Lead",
+    "company": "Cheetham Fields High School",
+    "location": "Manchester",
+    "period": "Sep 2014 - Aug 2019",
+    "bullets": [
+     "Raised GCSE maths grade 5 or above from 47% to 62% through targeted intervention and a mastery curriculum.",
+     "Trained 12 colleagues in retrieval practice and live modelling, with observations showing stronger pupil engagement.",
+     "Wrote the school's mathematics transition project for Year 6, reaching 190 incoming pupils each summer."
+    ]
+   },
+   {
+    "title": "Mathematics Teacher",
+    "company": "Longsight Community School",
+    "location": "Manchester",
+    "period": "Sep 2010 - Aug 2014",
+    "bullets": [
+     "Taught Key Stage 3 to A level maths, with A level cohort value-added scores in the top quartile."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "NPQH National Professional Qualification for Headship",
+    "school": "Teaching School Hub",
+    "year": "2022"
+   },
+   {
+    "degree": "PGCE Secondary Mathematics",
+    "school": "University of Manchester",
+    "year": "2010"
+   },
+   {
+    "degree": "BSc Mathematics",
+    "school": "University of Leeds",
+    "year": "2009"
+   }
+  ],
+  "certifications": [
+   "Qualified Teacher Status, 2010",
+   "Designated Safeguarding Lead, Level 3, 2023"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "achievements",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "executive",
+  "achievements": [
+   "Presented the coaching model to 60 school leaders at a regional teaching conference"
+  ]
+ },
+ {
+  "role": "School Principal",
+  "name": "Chinwe Adeyemi",
+  "location": "Abuja, Nigeria",
+  "email": "chinwe.adeyemi@example.com",
+  "phone": "+234 803 555 0188",
+  "links": [
+   "linkedin.com/in/chinweadeyemi-principal"
+  ],
+  "headline": "School Principal - K-12 Leadership and Turnaround",
+  "summary": "Principal with eighteen years in education, including nine leading an 1,400-student school through a turnaround. Increased external examination pass rates from 58% to 87% and grew enrolment by 35%.",
+  "skills": [
+   "Strategy: School improvement planning, enrolment growth, governance and board reporting, accreditation",
+   "Operations: Budgets above 2 million dollars, staffing and recruitment, facilities projects, safeguarding policy",
+   "Leadership: Instructional leadership, staff appraisal, parent partnerships, crisis management"
+  ],
+  "experience": [
+   {
+    "title": "Principal",
+    "company": "Unity Heights International School",
+    "location": "Abuja",
+    "period": "Aug 2018 - Present",
+    "bullets": [
+     "Led a turnaround that raised external examination pass rates from 58% to 87% in four years while enrolment grew by 35% to 1,400.",
+     "Managed a 2.4 million dollar operating budget and a 160-person staff, delivering a surplus in each of the last three years.",
+     "Oversaw construction of a science and technology block through a 600,000 dollar capital project, completed on time and on budget.",
+     "Introduced a safeguarding framework and annual staff training, achieving full compliance in an external accreditation audit."
+    ]
+   },
+   {
+    "title": "Vice Principal, Academics",
+    "company": "Eko Crown Secondary School",
+    "location": "Lagos",
+    "period": "Sep 2012 - Jul 2018",
+    "bullets": [
+     "Directed curriculum and timetabling for 900 students, cutting teacher vacancies in core subjects from seven to one.",
+     "Established a teacher mentoring system that improved retention of new teachers from 60% to 88%.",
+     "Chaired the examinations committee and eliminated malpractice incidents through new invigilation procedures."
+    ]
+   },
+   {
+    "title": "Head of Mathematics",
+    "company": "Eko Crown Secondary School",
+    "location": "Lagos",
+    "period": "Sep 2007 - Aug 2012",
+    "bullets": [
+     "Raised WAEC mathematics credit pass rates from 49% to 71% through lesson study and extra classes."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MEd Educational Management",
+    "school": "University of Lagos",
+    "year": "2011"
+   },
+   {
+    "degree": "BSc Education (Mathematics)",
+    "school": "Obafemi Awolowo University",
+    "year": "2006"
+   }
+  ],
+  "certifications": [
+   "Nigerian Institute of Educational Planning Leadership Programme, 2016",
+   "Certified School Leader, Cambridge International, 2020"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "executive",
+  "achievements": [
+   "Named Regional School Leader of the Year, 2022",
+   "Opened a free tutoring centre serving 120 local students"
+  ]
+ },
+ {
+  "role": "Learning Support Officer",
+  "name": "Daniela Reyes",
+  "location": "Auckland, New Zealand",
+  "email": "daniela.reyes@example.com",
+  "phone": "+64 21 555 0194",
+  "links": [],
+  "headline": "Learning Support Officer - Neurodiverse Learners",
+  "summary": "Learning support officer helping students with dyslexia, ADHD and autism access the curriculum in a large university. Supported 160 students to complete their courses with a 91% retention rate.",
+  "skills": [
+   "Support: Needs assessments, study skills coaching, assistive technology training, exam accommodations",
+   "Assistive tech: Read&Write, Dragon, MindView, Livescribe, text-to-speech software",
+   "Systems: Student management database, case notes, accessibility service reporting"
+  ],
+  "experience": [
+   {
+    "title": "Learning Support Officer",
+    "company": "Pacific Coast University Disability Services",
+    "location": "Auckland",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Supported a caseload of 160 students with learning differences, with 91% retained through to the next academic year.",
+     "Trained 90 students on assistive technology such as Read&Write and Dragon, raising assignment submission rates on time by 19%.",
+     "Arranged exam accommodations for 210 sittings per year, working closely with invigilators to guarantee a distraction-free environment.",
+     "Ran a faculty awareness workshop on inclusive teaching attended by 55 staff, leading to captioned lecture recordings across three departments."
+    ]
+   },
+   {
+    "title": "Teacher Aide",
+    "company": "Mt Eden Intermediate",
+    "location": "Auckland",
+    "period": "Feb 2017 - Feb 2020",
+    "bullets": [
+     "Delivered literacy support for 12 students aged 11 to 13, with 8 lifting more than one reading level.",
+     "Built individual visual timetables and sensory routines for students with autism, reducing classroom exits by about a third.",
+     "Compiled monthly progress notes for the SENCO to support regular parent meetings."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Postgraduate Certificate in Specialist Teaching",
+    "school": "Massey University",
+    "year": "2019"
+   },
+   {
+    "degree": "BA Psychology",
+    "school": "University of Auckland",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Dyslexia Support Practitioner Certificate, 2021",
+   "First Aid Certificate, 2024"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "skills",
+   "experience",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Education Consultant",
+  "name": "Dmitri Volkov",
+  "location": "London, UK",
+  "email": "dmitri.volkov@example.com",
+  "phone": "07700 900246",
+  "links": [
+   "linkedin.com/in/dmitrivolkov-edconsult"
+  ],
+  "headline": "Education Consultant - School Improvement and EdTech Strategy",
+  "summary": "Independent consultant advising schools and trusts on improvement planning and technology adoption. Helped 17 schools raise average attainment by 9 percent and avoid 300,000 pounds in unnecessary software spend.",
+  "skills": [
+   "Consulting: School reviews, improvement plans, stakeholder workshops, coaching headteachers, tender evaluation",
+   "Analysis: Attainment data analysis, benchmarking, cost-benefit analysis, survey design, Power BI",
+   "EdTech: Learning platform selection, device rollout planning, data protection impact assessments"
+  ],
+  "experience": [
+   {
+    "title": "Independent Education Consultant",
+    "company": "Volkov Learning Advisory",
+    "location": "London",
+    "period": "Jan 2019 - Present",
+    "bullets": [
+     "Delivered improvement reviews for 17 schools, with average attainment rising by 9 percent within two years of implementation.",
+     "Audited software licences across a 14-school trust and removed duplicate tools, saving 300,000 pounds over three years.",
+     "Led procurement for a one-to-one device programme covering 3,200 pupils, evaluating six suppliers against a weighted scorecard.",
+     "Coached 12 new headteachers through their first year, with all remaining in post and reporting greater confidence."
+    ]
+   },
+   {
+    "title": "Senior Advisor, School Improvement",
+    "company": "Thames Valley Local Authority",
+    "location": "Reading",
+    "period": "Sep 2013 - Dec 2018",
+    "bullets": [
+     "Supported 25 primary schools in statutory inspection preparation, with 21 achieving Good or Outstanding judgements.",
+     "Designed a data dashboard for governors to track pupil progress, replacing 40-page termly reports.",
+     "Facilitated termly networks of 30 subject leaders, sharing best practice that reached about 4,000 pupils."
+    ]
+   },
+   {
+    "title": "Deputy Headteacher",
+    "company": "Elmbridge Primary School",
+    "location": "Reading",
+    "period": "Sep 2008 - Aug 2013",
+    "bullets": [
+     "Led teaching and learning, raising Key Stage 2 combined results from 61% to 79% in four years."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MA Educational Leadership",
+    "school": "UCL Institute of Education",
+    "year": "2012"
+   },
+   {
+    "degree": "BEd Primary Education",
+    "school": "University of Reading",
+    "year": "2007"
+   }
+  ],
+  "certifications": [
+   "NPQH, National College for Teaching and Leadership, 2014",
+   "Prince2 Foundation, 2019"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "achievements",
+   "education",
+   "certifications"
+  ],
+  "template": "executive",
+  "achievements": [
+   "Author of a practitioner guide on EdTech procurement for trusts"
+  ]
+ },
+ {
+  "role": "Academic Advisor",
+  "name": "Ananya Iyer",
+  "location": "Boston, USA",
+  "email": "ananya.iyer@example.com",
+  "phone": "617-555-0121",
+  "links": [
+   "linkedin.com/in/ananyaiyer-advising"
+  ],
+  "headline": "Academic Advisor - Undergraduate Success and Retention",
+  "summary": "Academic advisor guiding 300 first and second-year students through degree planning, probation recovery and major selection. Raised first-year retention in her college from 84% to 90% in two years.",
+  "skills": [
+   "Advising: Degree audits, course planning, academic probation plans, motivational interviewing, transfer credit evaluation",
+   "Systems: Banner, DegreeWorks, EAB Navigate, Slate, FERPA-compliant record keeping",
+   "Programmes: Early alert campaigns, peer mentor training, orientation advising"
+  ],
+  "experience": [
+   {
+    "title": "Academic Advisor, College of Arts and Sciences",
+    "company": "Charles River University",
+    "location": "Boston",
+    "period": "Aug 2020 - Present",
+    "bullets": [
+     "Advised a caseload of 300 undergraduates, helping raise first-year retention in the college from 84% to 90% over two years.",
+     "Built an early alert outreach routine in EAB Navigate, contacting 120 at-risk students within 48 hours of each flag.",
+     "Guided 45 students on academic probation through recovery plans, with 71% returning to good standing within one semester.",
+     "Trained 18 peer mentors for summer orientation, supporting 900 incoming students with course registration."
+    ]
+   },
+   {
+    "title": "Admissions and Advising Assistant",
+    "company": "Beacon Hill Community College",
+    "location": "Boston",
+    "period": "Aug 2018 - Jul 2020",
+    "bullets": [
+     "Evaluated transfer credits for 150 students per year, reducing average evaluation time from 14 days to 5.",
+     "Hosted weekly drop-in advising sessions that served about 40 students and improved major declaration rates.",
+     "Maintained DegreeWorks audits for the caseload and corrected 90 plan errors before final graduation checks, avoiding delayed degree conferrals."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MEd Higher Education Administration",
+    "school": "Boston College",
+    "year": "2018"
+   },
+   {
+    "degree": "BA Sociology",
+    "school": "Tufts University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "NACADA Academic Advising Core Competencies Certificate, 2021"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "skills",
+   "experience",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Tutor",
+  "name": "Barnaby Cole",
+  "location": "Bristol, UK",
+  "email": "barnaby.cole@example.com",
+  "phone": "07700 900267",
+  "links": [
+   "barnabycole-tutor.example.com"
+  ],
+  "headline": "Private Tutor - GCSE and A Level Physics and Maths",
+  "summary": "Private tutor with five years helping 11 to 18 year olds raise grades in physics and maths, in person and online. 33 of 38 recent students improved by at least two grades.",
+  "skills": [
+   "Subjects: GCSE and A level Physics, Maths, Further Maths, 11 plus reasoning",
+   "Methods: Diagnostic assessment, past paper analysis, exam technique coaching, spaced repetition",
+   "Online delivery: Zoom, Miro whiteboard, GoodNotes, shared worked-solution libraries"
+  ],
+  "experience": [
+   {
+    "title": "Independent Physics and Maths Tutor",
+    "company": "Cole Academic Tuition",
+    "location": "Bristol",
+    "period": "Sep 2020 - Present",
+    "bullets": [
+     "Raised 33 of 38 students by two or more grades at GCSE and A level, using diagnostic tests to target gaps.",
+     "Developed a bank of 400 worked examples with video walkthroughs that students reuse between weekly sessions.",
+     "Coordinated with parents through fortnightly progress notes and kept an 85% retention rate across repeat terms.",
+     "Moved 70% of lessons online using a digital whiteboard, adding evening and weekend slots for students outside Bristol."
+    ]
+   },
+   {
+    "title": "Teaching Assistant (Science)",
+    "company": "Clifton Down College",
+    "location": "Bristol",
+    "period": "Sep 2018 - Jul 2020",
+    "bullets": [
+     "Supported GCSE physics practicals for 120 students, helping set up equipment and talking through method write-ups.",
+     "Led after-school revision for 20 Year 11 students, with 17 achieving their target grade in the summer exams.",
+     "Marked and gave feedback on 60 homework scripts weekly, flagging common misconceptions for the class teacher."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSci Physics",
+    "school": "University of Bristol",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Enhanced DBS Certificate, current",
+   "Tutors' Association Professional Member, 2022"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Librarian",
+  "name": "Carlos Mendoza",
+  "location": "Mexico City, Mexico",
+  "email": "carlos.mendoza@example.com",
+  "phone": "+52 55 5550 0134",
+  "links": [
+   "linkedin.com/in/carlosmendoza-librarian"
+  ],
+  "headline": "School Librarian - Digital Literacy and Reading Promotion",
+  "summary": "School librarian managing a 22,000-item collection and teaching information literacy to students aged 11 to 18. Increased annual loans from 9,500 to 21,000 through reading challenges and a refreshed fiction stock.",
+  "skills": [
+   "Collections: Cataloguing in MARC and RDA, Dewey classification, collection weeding, acquisitions budgeting",
+   "Systems: Koha, Follett Destiny, OverDrive, EBSCO databases, library statistics reporting",
+   "Teaching: Information literacy, source evaluation, research skills, reading promotion events"
+  ],
+  "experience": [
+   {
+    "title": "Head Librarian",
+    "company": "Colegio Anahuac del Valle",
+    "location": "Mexico City",
+    "period": "Aug 2019 - Present",
+    "bullets": [
+     "Grew annual loans from 9,500 to 21,000 by refreshing 1,800 fiction titles and launching a year-long student reading challenge.",
+     "Taught research and citation workshops to 12 classes per term, reducing plagiarism cases flagged in coursework by 40%.",
+     "Managed a 650,000 peso acquisitions budget and negotiated database subscriptions that saved 18% compared with prior years.",
+     "Migrated the catalogue to Koha, cleaning 4,000 duplicate records and training six staff on circulation workflows."
+    ]
+   },
+   {
+    "title": "Library Assistant",
+    "company": "Biblioteca Municipal Coyoacan",
+    "location": "Mexico City",
+    "period": "Feb 2016 - Jul 2019",
+    "bullets": [
+     "Processed and shelved about 300 new items weekly while keeping catalogue records accurate to RDA standards.",
+     "Organised a monthly children's story hour that grew from 15 to 55 regular attendees.",
+     "Helped patrons with digital borrowing apps, supporting around 25 people each week."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Maestria en Bibliotecologia",
+    "school": "Universidad Nacional Autonoma de Mexico",
+    "year": "2018"
+   },
+   {
+    "degree": "Licenciatura en Letras",
+    "school": "Universidad Iberoamericana",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Digital Literacy Educator Certificate, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Childcare Centre Director",
+  "name": "Divya Nair",
+  "location": "Singapore",
+  "email": "divya.nair@example.com",
+  "phone": "+65 8555 0147",
+  "links": [
+   "linkedin.com/in/divyanair-childcare"
+  ],
+  "headline": "Childcare Centre Director - Quality and Compliance",
+  "summary": "Centre director leading 28 educators and 160 children across infant care to kindergarten. Earned a SPARK quality certification and kept enrolment above 95% for three years running.",
+  "skills": [
+   "Operations: Rostering, enrolment management, budgets, fee collection, ECDA licensing compliance",
+   "Quality: SPARK framework, Nurturing Early Learners curriculum, observation reviews, staff appraisals",
+   "Safety: Food hygiene, incident reporting, emergency drills, health screening protocols"
+  ],
+  "experience": [
+   {
+    "title": "Centre Director",
+    "company": "Sunrise Gardens Child Development Centre",
+    "location": "Singapore",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Led a team of 28 educators and 160 children, securing SPARK certification and maintaining 95% enrolment through three academic years.",
+     "Managed an annual operating budget of 2.1 million dollars and trimmed supply costs by 8% through consolidated purchasing.",
+     "Designed a mentoring plan for 10 new educators that cut first-year staff turnover from 35% to 12%.",
+     "Passed all ECDA licensing inspections with zero major findings by running monthly internal audits of ratios and safety logs."
+    ]
+   },
+   {
+    "title": "Deputy Centre Leader",
+    "company": "Little Banyan Preschool",
+    "location": "Singapore",
+    "period": "Mar 2015 - Dec 2019",
+    "bullets": [
+     "Supervised daily programmes for 90 children and coordinated parent conferences twice a year with 95% attendance.",
+     "Introduced a digital parent communication app, raising weekly parent engagement from 45% to 82%.",
+     "Coached six teachers on documenting learning observations, improving portfolio quality during quality reviews."
+    ]
+   },
+   {
+    "title": "Preschool Teacher",
+    "company": "Little Banyan Preschool",
+    "location": "Singapore",
+    "period": "Jan 2011 - Feb 2015",
+    "bullets": [
+     "Taught K2 classes of 25 children and prepared them for primary school with 100% transitioning confidently."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Early Childhood Care and Education (Leadership)",
+    "school": "National Institute of Early Childhood Development",
+    "year": "2014"
+   },
+   {
+    "degree": "BA Education Studies",
+    "school": "SIM University",
+    "year": "2010"
+   }
+  ],
+  "certifications": [
+   "Licensed Centre Leader, ECDA Singapore, 2016",
+   "Standard First Aid with CPR and AED, 2024"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education",
+   "achievements"
+  ],
+  "template": "executive",
+  "achievements": [
+   "Awarded centre of the year in a national early years awards programme, 2023"
+  ]
+ },
+ {
+  "role": "Vocational Trainer",
+  "name": "Emeka Obi",
+  "location": "Johannesburg, South Africa",
+  "email": "emeka.obi@example.com",
+  "phone": "+27 82 555 0158",
+  "links": [
+   "linkedin.com/in/emekaobi-trainer"
+  ],
+  "headline": "Vocational Trainer - Electrical Installation",
+  "summary": "Qualified electrician and assessor delivering NQF-aligned trade training to apprentices. Achieved a 93% first-attempt pass rate on trade tests, up from 71% before he joined.",
+  "skills": [
+   "Trade training: Electrical installation theory, SANS 10142 wiring code, fault finding, test and measurement",
+   "Assessment: Portfolio of evidence assessment, moderation, practical workshop assessments, trade test preparation",
+   "Delivery: Workshop safety, lesson planning, toolbox talks, LMS content for blended learning"
+  ],
+  "experience": [
+   {
+    "title": "Lead Electrical Trainer and Assessor",
+    "company": "Gauteng Technical Skills Academy",
+    "location": "Johannesburg",
+    "period": "Feb 2019 - Present",
+    "bullets": [
+     "Raised first-attempt trade test pass rates from 71% to 93% by adding weekly practical simulations modelled on the exam rig.",
+     "Taught SANS 10142 wiring and inspection to 4 cohorts of 24 apprentices annually, with 96% course completion.",
+     "Redesigned the workshop layout, adding six training boards that cut practical queueing time by nearly half.",
+     "Moderated portfolios of evidence for three assessors, keeping the academy in good standing with the SETA audit."
+    ]
+   },
+   {
+    "title": "Electrician and Apprentice Supervisor",
+    "company": "Highveld Electrical Contractors",
+    "location": "Johannesburg",
+    "period": "Jan 2012 - Jan 2019",
+    "bullets": [
+     "Installed and certified commercial wiring on projects up to 1.2 million rand, issuing Certificates of Compliance.",
+     "Supervised six apprentices on site, coaching safe isolation and test procedures that led to a zero lost-time record.",
+     "Diagnosed distribution board faults for mining and retail clients, reducing repeat callouts by 25%."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "National Certificate in Electrical Engineering N6",
+    "school": "Ekurhuleni West TVET College",
+    "year": "2011"
+   },
+   {
+    "degree": "Trade Test, Red Seal Electrician",
+    "school": "Department of Employment and Labour",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "Registered Wireman, Electrical Contracting Board of South Africa, 2014",
+   "Assessor and Moderator Training, MICT SETA, 2018",
+   "Occupational First Aid Level 1, 2023"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Online Course Facilitator",
+  "name": "Ethan Brooks",
+  "location": "Denver, USA",
+  "email": "ethan.brooks@example.com",
+  "phone": "303-555-0173",
+  "links": [
+   "linkedin.com/in/ethanbrooks-facilitator"
+  ],
+  "headline": "Online Course Facilitator - Business Analytics Programs",
+  "summary": "Facilitator supporting 400 adult learners per year in online certificate programs through live sessions, forums and timely feedback. Improved course completion from 61% to 82% through proactive engagement.",
+  "skills": [
+   "Facilitation: Virtual classroom management, discussion forum moderation, live webinars, breakout activities",
+   "Platforms: Canvas, Moodle, Zoom, Slack, Kaltura video, Microsoft Teams",
+   "Learner support: Grading with rubrics, progress analytics, nudge emails, accessibility accommodations"
+  ],
+  "experience": [
+   {
+    "title": "Online Course Facilitator",
+    "company": "Rockies Continuing Studies Online",
+    "location": "Denver",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Raised course completion from 61% to 82% by sending data-driven nudge emails to learners who were inactive for five days.",
+     "Facilitated weekly live sessions for cohorts of 35 learners, averaging 4.7 out of 5 on end-of-course evaluations.",
+     "Graded 1,200 assignments per term with rubrics, returning written feedback within 72 hours in 97% of cases.",
+     "Moderated discussion forums and escalated technical issues to the platform team, resolving 90% of tickets inside one working day."
+    ]
+   },
+   {
+    "title": "Learning Support Specialist",
+    "company": "Aspen Peak Training Co.",
+    "location": "Boulder",
+    "period": "Jun 2018 - Dec 2020",
+    "bullets": [
+     "Onboarded 150 new learners each quarter to the LMS using short orientation videos and live Q and A sessions.",
+     "Compiled weekly engagement dashboards for instructors, flagging learners at risk and prompting outreach within a day.",
+     "Updated 40 course pages for accessibility, adding captions and alternative text to meet institutional standards."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MA Adult Education",
+    "school": "Colorado State University",
+    "year": "2018"
+   },
+   {
+    "degree": "BA Communication",
+    "school": "University of Colorado Boulder",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Online Teaching Certificate, Quality Matters, 2020",
+   "Canvas Certified Educator, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Student Services Officer",
+  "name": "Freya Lindqvist",
+  "location": "Stockholm, Sweden",
+  "email": "freya.lindqvist@example.com",
+  "phone": "+46 70 555 01 82",
+  "links": [
+   "linkedin.com/in/freyalindqvist-studentservices"
+  ],
+  "headline": "Student Services Officer - International Student Support",
+  "summary": "Student services officer helping 1,800 international students settle in with visas, housing and wellbeing support. Cut average enquiry response time from three days to under four hours.",
+  "skills": [
+   "Student support: Case management, visa and residence permit guidance, orientation planning, wellbeing referrals",
+   "Systems: Ladok, Salesforce Education Cloud, Zendesk, Microsoft 365, event registration tools",
+   "Communication: Multilingual written support (English, Swedish, German), group workshops, crisis communication"
+  ],
+  "experience": [
+   {
+    "title": "Student Services Officer",
+    "company": "Nordlys University",
+    "location": "Stockholm",
+    "period": "Aug 2020 - Present",
+    "bullets": [
+     "Reduced average enquiry response times from three days to under four hours by introducing a shared Zendesk queue and templated answers.",
+     "Supported 1,800 international students each year with residence permit questions, housing leads and arrival checklists.",
+     "Organised a week-long orientation for 650 newcomers with 40 student volunteers, rated 4.8 out of 5 in post-event surveys.",
+     "Referred students in distress to counselling services within one working day and kept case notes compliant with GDPR."
+    ]
+   },
+   {
+    "title": "Student Support Coordinator",
+    "company": "Malarstrand Folk High School",
+    "location": "Vasteras",
+    "period": "Jan 2017 - Jul 2020",
+    "bullets": [
+     "Coordinated attendance monitoring and follow-up for 300 students, improving continued enrolment by 12%.",
+     "Created a buddy scheme pairing 60 newly arrived students with local peers, with 85% staying through the year.",
+     "Prepared monthly statistical reports for management on enquiries, referrals and event attendance."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSc Education and International Development",
+    "school": "Uppsala University",
+    "year": "2016"
+   },
+   {
+    "degree": "BA Social Sciences",
+    "school": "Stockholm University",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Mental Health First Aid, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "education",
+   "skills",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Research Assistant",
+  "name": "Arvind Kulkarni",
+  "location": "Pune, India",
+  "email": "arvind.kulkarni@example.com",
+  "phone": "+91 90000 58231",
+  "links": [
+   "linkedin.com/in/arvindkulkarni-research"
+  ],
+  "headline": "Research Assistant - Education Policy and Learning Outcomes",
+  "summary": "Research assistant supporting a large-scale study of foundational literacy in government primary schools. Cleaned and analysed survey data from 12,000 students and co-authored two working papers.",
+  "skills": [
+   "Research methods: Survey design, sampling, literature reviews, interview coding, data collection protocols",
+   "Analysis: Stata, R, NVivo, Excel pivot tables, regression modelling, data visualisation",
+   "Project support: Ethics applications, field team training, SurveyCTO, reference management in Zotero"
+  ],
+  "experience": [
+   {
+    "title": "Research Assistant",
+    "company": "Deccan Institute for Education Research",
+    "location": "Pune",
+    "period": "Jul 2022 - Present",
+    "bullets": [
+     "Cleaned and merged survey data from 12,000 primary students across 240 schools, cutting data errors by 30% before analysis.",
+     "Ran regression models in Stata that were included in two working papers on foundational literacy outcomes.",
+     "Trained a team of 15 field surveyors on assessment protocols and SurveyCTO, completing data collection two weeks early.",
+     "Coded 60 teacher interviews in NVivo and compiled thematic summaries for the principal investigator."
+    ]
+   },
+   {
+    "title": "Research Intern",
+    "company": "Sahyadri Policy Centre",
+    "location": "Pune",
+    "period": "Jan 2021 - Jun 2022",
+    "bullets": [
+     "Conducted a literature review of 80 studies on mid-day meals and attendance, summarised in a ten-page brief.",
+     "Entered and validated household data for a 600-family pilot, achieving less than 1% discrepancy in audits.",
+     "Prepared charts and tables for conference slides presented to state education officials."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MA Economics (Development Studies)",
+    "school": "Savitribai Phule Pune University",
+    "year": "2022"
+   },
+   {
+    "degree": "BA Economics",
+    "school": "Fergusson College, Pune",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "Research Ethics and Human Subjects Training, CITI Program, 2022",
+   "Applied Econometrics with Stata, 2023"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "skills",
+   "experience",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Literacy Coach",
+  "name": "Bronwyn Hughes",
+  "location": "Cardiff, UK",
+  "email": "bronwyn.hughes@example.com",
+  "phone": "07700 900291",
+  "links": [
+   "linkedin.com/in/bronwynhughes-literacy"
+  ],
+  "headline": "Literacy Coach - Primary Reading and Writing",
+  "summary": "Literacy coach working with teachers across eight primary schools to strengthen early reading instruction. Schools in her cluster raised Year 2 phonics screening pass rates from 71% to 88%.",
+  "skills": [
+   "Coaching: Instructional coaching cycles, modelling and co-teaching, lesson study, observation feedback",
+   "Literacy: Systematic synthetic phonics, guided reading, writing moderation, vocabulary instruction, dyslexia-friendly strategies",
+   "Data: Reading age tests, phonics screening data, intervention tracking, cluster improvement plans"
+  ],
+  "experience": [
+   {
+    "title": "Primary Literacy Coach",
+    "company": "Severn Valley Schools Partnership",
+    "location": "Cardiff",
+    "period": "Sep 2019 - Present",
+    "bullets": [
+     "Coached 34 teachers across eight schools, lifting Year 2 phonics screening pass rates from 71% to 88% in two years.",
+     "Modelled lessons and co-taught with colleagues in 120 classroom visits, followed by agreed next steps within 48 hours.",
+     "Established a reading intervention for 90 pupils, with 76% closing the gap to expected reading age by the end of Year 3.",
+     "Hosted termly training sessions on writing moderation, improving agreement between school and local authority judgements to 94%."
+    ]
+   },
+   {
+    "title": "Year 2 Teacher and English Lead",
+    "company": "Pontcanna Primary School",
+    "location": "Cardiff",
+    "period": "Sep 2012 - Aug 2019",
+    "bullets": [
+     "Led English across the school, rewriting the phonics scheme and raising Key Stage 1 reading results by 12 points.",
+     "Ran a family storytelling project involving 70 parents, improving home reading logs completion to 82%.",
+     "Mentored five newly qualified teachers over seven years, observing them half-termly and sharing planning resources that were adopted school-wide."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MA Education (Literacy)",
+    "school": "Cardiff Metropolitan University",
+    "year": "2018"
+   },
+   {
+    "degree": "PGCE Primary",
+    "school": "University of South Wales",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Qualified Teacher Status, 2012",
+   "Reading Recovery Teacher Leader Training, 2017"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Admissions Officer",
+  "name": "Elena Rossi",
+  "location": "Milan, Italy",
+  "email": "elena.rossi@example.com",
+  "phone": "+39 347 555 0166",
+  "links": [
+   "linkedin.com/in/elenarossi-admissions"
+  ],
+  "headline": "Admissions Officer - Graduate Programs",
+  "summary": "Admissions officer processing applications for competitive postgraduate programs and building yield through personalised outreach. Increased accepted-offer conversion from 38% to 52% and processed 2,600 applications per cycle.",
+  "skills": [
+   "Admissions: Application review, eligibility and credential evaluation, scholarship coordination, offer management",
+   "Systems: Slate, Salesforce, Banner, DocuSign, Power BI admissions dashboards",
+   "Recruitment: Virtual fairs, webinars, email campaigns, agent partnerships, conversion funnel analysis"
+  ],
+  "experience": [
+   {
+    "title": "Graduate Admissions Officer",
+    "company": "Lombardia School of Management",
+    "location": "Milan",
+    "period": "Sep 2020 - Present",
+    "bullets": [
+     "Processed around 2,600 applications per cycle, meeting a ten-working-day decision target for 96% of complete files.",
+     "Lifted offer-to-acceptance conversion from 38% to 52% by introducing personal calls and alumni mentor matching for admitted candidates.",
+     "Evaluated international credentials from 40 countries and trained two new colleagues on equivalency guidelines.",
+     "Built a Power BI funnel dashboard that exposed drop-off at the document stage and cut incomplete applications by 21%."
+    ]
+   },
+   {
+    "title": "Admissions Assistant",
+    "company": "Navigli Business University",
+    "location": "Milan",
+    "period": "Oct 2017 - Aug 2020",
+    "bullets": [
+     "Handled 80 daily enquiries by phone and email, with an 88% satisfaction score in follow-up surveys.",
+     "Supported four open days attended by 900 prospective students, managing registration and campus tours.",
+     "Updated the applicant database each week and corrected 500 records ahead of annual reporting."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MA International Relations",
+    "school": "Universita degli Studi di Milano",
+    "year": "2017"
+   },
+   {
+    "degree": "BA Languages and Cultural Mediation",
+    "school": "Universita Cattolica del Sacro Cuore",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Salesforce Administrator, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Education Policy Analyst",
+  "name": "Faisal Qureshi",
+  "location": "Ottawa, Canada",
+  "email": "faisal.qureshi@example.com",
+  "phone": "613-555-0149",
+  "links": [
+   "linkedin.com/in/faisalqureshi-policy"
+  ],
+  "headline": "Education Policy Analyst - Funding and Equity",
+  "summary": "Policy analyst advising provincial officials on school funding formulas and equity programs. His modelling of a new weighted funding approach redirected 48 million dollars to the highest-need schools.",
+  "skills": [
+   "Policy: Cost-benefit analysis, regulatory impact assessment, briefing notes, cabinet submissions, stakeholder consultation",
+   "Quantitative: R, SQL, Stata, funding formula modelling, regression, Tableau dashboards",
+   "Education knowledge: School finance, equity indicators, enrolment forecasting, special education funding"
+  ],
+  "experience": [
+   {
+    "title": "Senior Policy Analyst",
+    "company": "Provincial Ministry of Education",
+    "location": "Ottawa",
+    "period": "Jun 2019 - Present",
+    "bullets": [
+     "Modelled a weighted student funding formula that redirected 48 million dollars annually to schools with the highest socioeconomic need.",
+     "Authored 30 briefing notes and two cabinet submissions that informed ministers on teacher supply and class size options.",
+     "Led consultations with 12 school boards and teacher federations, summarising findings in a public engagement report.",
+     "Built a Tableau dashboard of enrolment forecasts used by regional offices, replacing manual spreadsheets and saving about 60 hours per quarter."
+    ]
+   },
+   {
+    "title": "Research and Policy Analyst",
+    "company": "Canadian Education Futures Institute",
+    "location": "Ottawa",
+    "period": "Sep 2016 - May 2019",
+    "bullets": [
+     "Published three policy reports on early learning access, cited in two parliamentary committee hearings.",
+     "Analysed census and administrative data in R to estimate childcare gaps across 60 communities.",
+     "Presented findings to 150 practitioners at an annual conference and answered questions on methodology."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Master of Public Policy",
+    "school": "University of Toronto",
+    "year": "2016"
+   },
+   {
+    "degree": "BA Economics",
+    "school": "Carleton University",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Project Management Professional preparatory course, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "education",
+   "skills",
+   "certifications"
+  ],
+  "template": "executive"
+ }
+]

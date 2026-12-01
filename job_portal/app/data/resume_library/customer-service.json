@@ -1,0 +1,613 @@
+[
+ {
+  "role": "Customer Service Representative",
+  "name": "Zawadi Mwangi",
+  "location": "Mombasa, Kenya",
+  "email": "zawadi.mwangi@example.com",
+  "phone": "+254 733 555 062",
+  "links": [],
+  "headline": "Customer Service Representative - Retail Banking",
+  "summary": "Customer service representative handling 70 branch and phone enquiries a day for a retail bank. Resolved 91 percent of requests at first contact and earned a 4.7 out of 5 customer satisfaction score.",
+  "skills": [
+   "Customer Support: Account enquiries, card and mobile banking issues, complaint logging, KYC document checks, cross-selling",
+   "Communication: Active listening, de-escalation, Kiswahili and English service, plain-language explanations",
+   "Systems: Temenos T24, Genesys softphone, CRM case notes, Microsoft Office"
+  ],
+  "experience": [
+   {
+    "title": "Customer Service Representative",
+    "company": "Pwani Community Bank",
+    "location": "Mombasa",
+    "period": "Feb 2021 - Present",
+    "bullets": [
+     "Handle about 70 branch and phone enquiries a day with a first-contact resolution rate of 91 percent.",
+     "Earned a 4.7 out of 5 customer satisfaction score by explaining fees and mobile banking steps in plain language.",
+     "Referred 15 customers a month to the lending team, contributing to 20 percent of branch loan leads.",
+     "Logged and tracked 40 complaints a month through to closure within the 3-day service standard."
+    ]
+   },
+   {
+    "title": "Customer Care Intern",
+    "company": "Msambweni Telecom Agents",
+    "location": "Mombasa",
+    "period": "Jul 2020 - Jan 2021",
+    "bullets": [
+     "Assisted walk-in customers with SIM replacement and mobile money setup, handling around 50 cases a day.",
+     "Recorded customer feedback in a spreadsheet that helped the manager adjust opening hours."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Business Administration",
+    "school": "Technical University of Mombasa",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "Customer Service Excellence Certificate, Kenya Institute of Management, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Call Centre Agent",
+  "name": "Yolotli Hernandez",
+  "location": "Guadalajara, Mexico",
+  "email": "yolotli.hernandez@example.com",
+  "phone": "+52 33 5550 0114",
+  "links": [],
+  "headline": "Call Centre Agent - Bilingual Inbound Support",
+  "summary": "Bilingual inbound call centre agent supporting US telecom customers from Guadalajara. Averages 62 calls a shift with a 96 percent quality score and an average handle time 11 percent below target.",
+  "skills": [
+   "Contact Centre: Inbound calls, billing disputes, plan changes, retention offers, call wrap-up, compliance scripts",
+   "Metrics: AHT, FCR, quality score, adherence, schedule shifts",
+   "Systems: Avaya, Salesforce Service Cloud, Verint WFM, bilingual English and Spanish (C1)"
+  ],
+  "experience": [
+   {
+    "title": "Bilingual Call Centre Agent",
+    "company": "Tapatio Contact Solutions",
+    "location": "Guadalajara",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Take about 62 inbound calls per shift for a US telecom client with a 96 percent monthly quality score.",
+     "Keep average handle time 11 percent below target while holding first call resolution at 82 percent.",
+     "Retained 28 percent of customers who called to cancel by presenting suitable plan and discount options.",
+     "Maintained 97 percent schedule adherence for 18 consecutive months and received a perfect attendance award."
+    ]
+   },
+   {
+    "title": "Customer Support Agent",
+    "company": "Mexicali Online Retail",
+    "location": "Guadalajara",
+    "period": "Aug 2019 - Dec 2020",
+    "bullets": [
+     "Answered phone and email queries on delivery and returns for an online store with 20,000 monthly orders.",
+     "Handled refund requests within company policy, reducing repeat contacts by 15 percent.",
+     "Updated the internal FAQ document with 25 new answers based on recurring questions."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor's in International Business (incomplete, 6 of 8 semesters)",
+    "school": "Universidad de Guadalajara",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "TOEIC Listening and Reading Score 930, 2020"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Support Specialist",
+  "name": "Vanessa Kowalski",
+  "location": "Melbourne, Australia",
+  "email": "vanessa.kowalski@example.com",
+  "phone": "0491 570 328",
+  "links": [
+   "linkedin.com/in/vanessakowalski"
+  ],
+  "headline": "Support Specialist - SaaS Product Support",
+  "summary": "Product support specialist for a project management SaaS with 40,000 users, handling tier 1 and tier 2 tickets. Cut average first response time from 4 hours to 52 minutes and keeps CSAT at 96 percent.",
+  "skills": [
+   "Technical Support: Troubleshooting, bug reproduction, API log review, account permissions, SSO setup help",
+   "Self-Service: Knowledge base articles, macros, in-app guides, video walkthroughs",
+   "Tools: Zendesk, Intercom, Jira, Postman, Loom, Chrome DevTools"
+  ],
+  "experience": [
+   {
+    "title": "Support Specialist",
+    "company": "Taskwell Software Pty Ltd",
+    "location": "Melbourne",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Resolve 35 to 45 tier 1 and tier 2 tickets a day with a 96 percent CSAT score.",
+     "Reduced average first response time from 4 hours to 52 minutes by creating macros and queue rules in Zendesk.",
+     "Wrote 60 help centre articles that deflected about 22 percent of new tickets within six months.",
+     "Reproduced and escalated 120 bugs to engineering with clear steps, logs and screenshots in Jira."
+    ]
+   },
+   {
+    "title": "Customer Support Agent",
+    "company": "Yarra Digital Services",
+    "location": "Melbourne",
+    "period": "Jan 2019 - Feb 2021",
+    "bullets": [
+     "Supported small business customers using accounting add-ons by chat and email, closing 30 cases daily.",
+     "Joined the product feedback group and logged 40 feature requests used in the quarterly roadmap.",
+     "Recorded short Loom videos for common set-up issues, cutting repeat questions by a fifth."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Information Systems",
+    "school": "RMIT University",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Zendesk Support Administrator Certification, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Customer Care Team Leader",
+  "name": "Uzoma Nwosu",
+  "location": "Abuja, Nigeria",
+  "email": "uzoma.nwosu@example.com",
+  "phone": "+234 809 555 0127",
+  "links": [
+   "linkedin.com/in/uzomanwosu"
+  ],
+  "headline": "Customer Care Team Leader - Mobile Money and Telecom",
+  "summary": "Customer care team leader managing 18 agents across voice and WhatsApp for a mobile money provider. Improved team CSAT from 81 to 92 percent and cut abandoned calls from 12 to 4 percent through better scheduling.",
+  "skills": [
+   "Team Leadership: Agent coaching, call monitoring, shift scheduling, performance reviews, absence management",
+   "Operations: Service levels, abandonment rate, escalation handling, quality assurance scorecards, queue management",
+   "Systems: Genesys Cloud, Freshdesk, Excel, Power BI, Avaya Workforce Management"
+  ],
+  "experience": [
+   {
+    "title": "Customer Care Team Leader",
+    "company": "Eagle Pay Mobile Money",
+    "location": "Abuja",
+    "period": "Jul 2020 - Present",
+    "bullets": [
+     "Lead 18 agents handling about 2,400 contacts a day across voice and WhatsApp channels.",
+     "Improved team CSAT from 81 to 92 percent by coaching agents with weekly call reviews and scorecards.",
+     "Cut abandoned calls from 12 to 4 percent by moving shift start times to match half-hourly call volumes.",
+     "Handled executive escalations on failed transfers, resolving 95 percent within the two-day regulatory limit."
+    ]
+   },
+   {
+    "title": "Senior Customer Care Agent",
+    "company": "Capital Connect Telecom",
+    "location": "Abuja",
+    "period": "Mar 2016 - Jun 2020",
+    "bullets": [
+     "Resolved complex billing and SIM issues, maintaining a quality score above 94 percent for 4 years.",
+     "Mentored 10 new agents during their first 90 days, with 8 passing probation early.",
+     "Produced weekly top-five complaint reports that prompted fixes to the airtime top-up flow."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Mass Communication",
+    "school": "University of Abuja",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "ICMI Contact Centre Fundamentals, 2021",
+   "ITIL 4 Foundation, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education",
+   "achievements"
+  ],
+  "achievements": [
+   "Team of the Year award for highest customer satisfaction, 2023"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Help Desk Analyst",
+  "name": "Wasim Chaudhry",
+  "location": "Lahore, Pakistan",
+  "email": "wasim.chaudhry@example.com",
+  "phone": "+92 321 555 0146",
+  "links": [
+   "linkedin.com/in/wasimchaudhry"
+  ],
+  "headline": "IT Help Desk Analyst - Enterprise Workplace Support",
+  "summary": "Help desk analyst supporting 2,500 employees across Windows, Microsoft 365 and VPN issues. Resolved 78 percent of tickets at level 1 and cut average ticket age from 3.1 to 1.4 days.",
+  "skills": [
+   "Support: Windows 11, Microsoft 365, Active Directory, password resets, VPN, printer and mobile device issues",
+   "ITSM: Incident and request handling, SLA tracking, problem tickets, asset records",
+   "Tools: ServiceNow, Intune, Remote Desktop, TeamViewer, PowerShell basics"
+  ],
+  "experience": [
+   {
+    "title": "IT Help Desk Analyst",
+    "company": "Ravi Banking Services Ltd",
+    "location": "Lahore",
+    "period": "Sep 2020 - Present",
+    "bullets": [
+     "Support 2,500 employees by phone, chat and portal, resolving 78 percent of tickets at level 1.",
+     "Cut average ticket age from 3.1 to 1.4 days by tagging recurring issues and bundling fixes for the desktop team.",
+     "Wrote PowerShell scripts to reset Outlook profiles and clear cache folders, saving about 15 hours monthly.",
+     "Onboarded 220 new laptops with Intune, applying standard images and security policies."
+    ]
+   },
+   {
+    "title": "Technical Support Executive",
+    "company": "Punjab Software House",
+    "location": "Lahore",
+    "period": "Jun 2018 - Aug 2020",
+    "bullets": [
+     "Answered support tickets for 90 internal staff and resolved hardware and network faults in branch offices.",
+     "Maintained the asset inventory of 400 devices in Excel, reconciling it with purchase records twice a year.",
+     "Documented 35 troubleshooting guides that new analysts used in their first month."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BS Information Technology",
+    "school": "University of the Punjab",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "CompTIA A+, 2019",
+   "ITIL 4 Foundation, 2021",
+   "Microsoft 365 Certified Modern Desktop Administrator Associate, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "certifications",
+   "experience",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Client Services Coordinator",
+  "name": "Xenia Papadakis",
+  "location": "Athens, Greece",
+  "email": "xenia.papadakis@example.com",
+  "phone": "+30 694 555 0132",
+  "links": [
+   "linkedin.com/in/xeniapapadakis"
+  ],
+  "headline": "Client Services Coordinator - Professional Services Firm",
+  "summary": "Client services coordinator who keeps 60 corporate accounts running smoothly for a consulting and audit firm. Brought engagement onboarding down from 14 days to 6 and received a client service award from partners in 2024.",
+  "skills": [
+   "Client Coordination: Engagement onboarding, scheduling, document collection, invoicing support, partner liaison",
+   "Communication: Client emails, status updates, meeting minutes, French and Greek and English fluent",
+   "Systems: Salesforce, Microsoft Teams, SharePoint, DocuSign, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Client Services Coordinator",
+    "company": "Aegean Advisory Group",
+    "location": "Athens",
+    "period": "Apr 2021 - Present",
+    "bullets": [
+     "Coordinate services for 60 corporate accounts, preparing engagement letters and managing document requests.",
+     "Brought engagement onboarding time from 14 to 6 days with a shared SharePoint checklist and DocuSign templates.",
+     "Schedule 80 client meetings a month and distribute minutes within 24 hours, with positive feedback from partners.",
+     "Chased overdue client documents and invoices, reducing average debtor days from 58 to 44."
+    ]
+   },
+   {
+    "title": "Executive Assistant",
+    "company": "Piraeus Maritime Consultants",
+    "location": "Piraeus",
+    "period": "Sep 2017 - Mar 2021",
+    "bullets": [
+     "Managed diaries and travel for three directors, handling 25 international trips a year.",
+     "Prepared client proposals and monthly shipping report packs in English and Greek for 30 shipping clients.",
+     "Maintained a contact database of 900 clients that improved the response rate to newsletters by 20 percent."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Business Administration",
+    "school": "Athens University of Economics and Business",
+    "year": "2017"
+   }
+  ],
+  "certifications": [],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Chat Support Agent",
+  "name": "Ziyad Khalil",
+  "location": "Amman, Jordan",
+  "email": "ziyad.khalil@example.com",
+  "phone": "+962 79 555 0119",
+  "links": [],
+  "headline": "Chat Support Agent - Ecommerce and Delivery",
+  "summary": "Live chat agent who handles four chats at once for a food delivery platform. Maintains a 4.8 out of 5 chat rating and resolves order problems in a median of 6 minutes.",
+  "skills": [
+   "Live Chat: Concurrent chat handling, saved replies, tone adaptation, order lookup, refund processing, escalation",
+   "Languages: Arabic native, English fluent, typing speed 68 wpm",
+   "Tools: Zendesk Chat, Freshchat, order management dashboard, Slack, Google Sheets"
+  ],
+  "experience": [
+   {
+    "title": "Chat Support Agent",
+    "company": "Souq Bites Delivery",
+    "location": "Amman",
+    "period": "Jan 2022 - Present",
+    "bullets": [
+     "Handle up to four concurrent chats on delivery delays and missing items, with a median resolution time of 6 minutes.",
+     "Maintain a 4.8 out of 5 chat rating over 1,100 monthly conversations through concise and friendly replies.",
+     "Processed refunds and vouchers within policy limits, saving the company an estimated 5 percent in unnecessary credits.",
+     "Suggested 12 new saved replies adopted by the whole 30-person chat team."
+    ]
+   },
+   {
+    "title": "Customer Support Trainee",
+    "company": "Levant Electronics Online",
+    "location": "Amman",
+    "period": "Jun 2021 - Dec 2021",
+    "bullets": [
+     "Answered chat and email enquiries about product warranty and returns for 120 customers each week.",
+     "Flagged recurring battery complaints from 60 customers, which triggered a supplier quality investigation and a replacement offer.",
+     "Learned CRM case notes and tagging standards used across three support queues."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA English Language and Literature",
+    "school": "University of Jordan",
+    "year": "2021"
+   }
+  ],
+  "certifications": [
+   "Customer Service Skills Certificate, LinkedIn Learning, 2022"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Complaints Officer",
+  "name": "Yvonne Achieng",
+  "location": "Kampala, Uganda",
+  "email": "yvonne.achieng@example.com",
+  "phone": "+256 772 555 018",
+  "links": [
+   "linkedin.com/in/yvonneachieng"
+  ],
+  "headline": "Complaints Officer - Utilities and Public Services",
+  "summary": "Complaints officer investigating and resolving escalated customer disputes for a water utility serving 500,000 connections. Closed 93 percent of complaints within the 10-day regulatory limit and recovered UGX 85 million in billing corrections for customers.",
+  "skills": [
+   "Complaint Handling: Case investigation, root cause analysis, regulatory timelines, redress, written responses, mediation",
+   "Compliance: Utility regulator standards, data protection, record keeping, audit trails",
+   "Tools: Case management database, Excel, Power BI dashboards, Microsoft Word"
+  ],
+  "experience": [
+   {
+    "title": "Complaints Officer",
+    "company": "Nile Basin Water Authority",
+    "location": "Kampala",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Investigate about 90 escalated complaints a month on billing, leaks and service interruptions.",
+     "Closed 93 percent of cases within the 10-day regulatory limit by chasing field teams and tracking daily deadlines.",
+     "Identified meter reading errors across two zones, resulting in UGX 85 million of corrected customer bills.",
+     "Compiled monthly root cause reports for the operations director, leading to changes in meter reader training."
+    ]
+   },
+   {
+    "title": "Customer Service Officer",
+    "company": "Entebbe Municipal Council",
+    "location": "Entebbe",
+    "period": "Jul 2016 - Dec 2019",
+    "bullets": [
+     "Registered and tracked citizen complaints at the service desk, around 40 a day.",
+     "Mediated landlord and tenant disputes over shared utility payments with a 70 percent agreement rate.",
+     "Created a clear complaints leaflet in English and Luganda distributed to 5,000 households."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Public Administration",
+    "school": "Makerere University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Alternative Dispute Resolution Certificate, Uganda Law Society, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Technical Support Representative",
+  "name": "Vincent Oduya",
+  "location": "Kisumu, Kenya",
+  "email": "vincent.oduya@example.com",
+  "phone": "+254 710 555 087",
+  "links": [
+   "linkedin.com/in/vincentoduya"
+  ],
+  "headline": "Technical Support Representative - Broadband and Networking",
+  "summary": "Technical support representative troubleshooting fibre and router faults for home and business internet customers. Solved 84 percent of faults remotely, avoiding technician visits and saving about KES 3 million a year.",
+  "skills": [
+   "Troubleshooting: Router and ONT diagnostics, DNS, DHCP, Wi-Fi interference, signal levels, speed tests, port forwarding",
+   "Networking Basics: TCP/IP, VLANs, VPN, subnetting, IPv4 and IPv6",
+   "Tools: Zabbix, TR-069 ACS, Wireshark, Ping and traceroute, ServiceNow"
+  ],
+  "experience": [
+   {
+    "title": "Technical Support Representative, Tier 2",
+    "company": "Lake Region Broadband Ltd",
+    "location": "Kisumu",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Diagnose router and fibre faults remotely, resolving 84 percent without a field visit and saving KES 3 million a year.",
+     "Use TR-069 and Zabbix to detect weak optical signals and book repairs before customers report outages.",
+     "Walked 120 business customers through VPN and firewall setups with a 97 percent same-day success rate.",
+     "Wrote troubleshooting flowcharts that cut the average tier 1 escalation rate by 17 percent."
+    ]
+   },
+   {
+    "title": "Helpdesk Technician",
+    "company": "Victoria Net Cafe and Computer Services",
+    "location": "Kisumu",
+    "period": "Jan 2019 - Feb 2021",
+    "bullets": [
+     "Repaired PCs and configured small office routers for 60 local customers, with most jobs completed same day.",
+     "Set up three office LANs with managed switches and documented IP schemes.",
+     "Trained shop staff on malware removal and backup routines, reducing repeat repairs."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Information Communication Technology",
+    "school": "Kisumu National Polytechnic",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Cisco CCNA, 2022",
+   "CompTIA Network+, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "certifications",
+   "experience",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Customer Experience Manager",
+  "name": "Ximena Duarte",
+  "location": "Santiago, Chile",
+  "email": "ximena.duarte@example.com",
+  "phone": "+56 9 5550 0164",
+  "links": [
+   "linkedin.com/in/ximenaduartecx"
+  ],
+  "headline": "Customer Experience Manager - Retail and Ecommerce",
+  "summary": "Customer experience manager responsible for service quality, voice-of-customer and journey redesign for a retailer with 90 stores. Raised NPS from 32 to 51 in two years and reduced repeat contacts by 24 percent.",
+  "skills": [
+   "CX Strategy: Journey mapping, voice-of-customer programmes, service blueprinting, NPS and CES measurement, service recovery design",
+   "Operations: Contact centre oversight, SLA design, process redesign, vendor management, budget ownership",
+   "Tools: Qualtrics, Medallia, Zendesk, Power BI, Miro"
+  ],
+  "experience": [
+   {
+    "title": "Customer Experience Manager",
+    "company": "Cordillera Retail Group",
+    "location": "Santiago",
+    "period": "Feb 2021 - Present",
+    "bullets": [
+     "Lead a 12-person team and a CLP 900 million budget covering service quality, feedback and complaint resolution.",
+     "Raised NPS from 32 to 51 in two years by redesigning returns and delivery notification journeys.",
+     "Cut repeat contacts by 24 percent by fixing the three most common root causes found in ticket text analysis.",
+     "Launched a Qualtrics feedback programme that collects 18,000 survey responses a month with a 22 percent response rate."
+    ]
+   },
+   {
+    "title": "Customer Service Manager",
+    "company": "Maipo Home and Garden",
+    "location": "Santiago",
+    "period": "Mar 2017 - Jan 2021",
+    "bullets": [
+     "Managed a 40-agent contact centre, raising service level from 68 to 82 percent within 20 seconds.",
+     "Introduced a quality scorecard and weekly coaching that lifted CSAT by 9 points.",
+     "Renegotiated outsourcing contract rates with two vendors, saving CLP 120 million a year without service drops."
+    ]
+   },
+   {
+    "title": "Customer Service Team Leader",
+    "company": "Andes Telecom Chile",
+    "location": "Santiago",
+    "period": "Jan 2013 - Feb 2017",
+    "bullets": [
+     "Led 15 agents and consistently met churn-save targets of 35 percent through weekly call coaching sessions."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Ingenieria Comercial",
+    "school": "Pontificia Universidad Catolica de Chile",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Certified Customer Experience Professional (CCXP), CXPA, 2021"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "achievements": [
+   "Led the retailer to first place in the national customer service index for department stores, 2024"
+  ],
+  "template": "executive"
+ }
+]

@@ -1,0 +1,589 @@
+[
+ {
+  "role": "Real Estate Agent",
+  "name": "Sophie Lambert",
+  "location": "Sydney, Australia",
+  "email": "sophie.lambert@example.com",
+  "phone": "0422 555 071",
+  "links": [
+   "linkedin.com/in/sophielambert-realty"
+  ],
+  "headline": "Real Estate Agent - Eastern Suburbs Residential Sales",
+  "summary": "Top-quartile residential sales agent with a track record of selling premium homes above reserve. Sold 46 properties last year totalling 78 million dollars at an average of 4% over the initial price guide.",
+  "skills": [
+   "Sales: appraisals, auction campaigns, private treaty, buyer qualification, vendor reporting",
+   "Marketing: listing copy, photography direction, REA and Domain campaigns, open home management",
+   "Systems: VaultRE, Agentbox, DocuSign, Canva, market data from CoreLogic"
+  ],
+  "experience": [
+   {
+    "title": "Senior Sales Agent",
+    "company": "Bondi Ridge Property",
+    "location": "Sydney",
+    "period": "Jan 2019 - Present",
+    "bullets": [
+     "Sold 46 properties worth 78 million dollars in 2025, averaging 4% above the initial price guide through targeted buyer databases.",
+     "Ran 30 auction campaigns with a 74% clearance rate, coaching vendors on reserve strategy using recent comparable sales.",
+     "Built a database of 1,800 qualified buyers in VaultRE and converted 120 into inspections through weekly follow-up calls.",
+     "Directed photography, floor plans and styling that cut average days on market from 38 to 26."
+    ]
+   },
+   {
+    "title": "Sales Associate",
+    "company": "Harbour Lane Real Estate",
+    "location": "Sydney",
+    "period": "Feb 2016 - Dec 2018",
+    "bullets": [
+     "Assisted on 60 sales a year by running open homes, qualifying buyers and preparing contracts for exchange.",
+     "Won 12 independent listings from door knocking and referral campaigns in the first year."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Certificate of Registration in Real Estate Practice",
+    "school": "Real Estate Institute of NSW",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "NSW Real Estate Licence, Fair Trading, 2018",
+   "Auctioneer Licence, 2019"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Property Manager",
+  "name": "Tariq Mahmood",
+  "location": "Birmingham, UK",
+  "email": "tariq.mahmood@example.com",
+  "phone": "07700 900863",
+  "links": [
+   "linkedin.com/in/tariqmahmood-pm"
+  ],
+  "headline": "Property Manager - Residential Lettings Portfolio",
+  "summary": "Property manager responsible for 210 rental properties for private landlords and a housing investor. Held rent arrears below 1.5% and cut void periods from 21 days to 12.",
+  "skills": [
+   "Lettings: tenancy agreements, deposit protection, right to rent checks, rent reviews, arrears recovery",
+   "Maintenance: contractor panels, inspections, Gas Safety and EICR compliance, inventory checks",
+   "Legislation: Renters Rights regime, Section 21 and 8 notices, HMO licensing, Tenant Fees Act"
+  ],
+  "experience": [
+   {
+    "title": "Property Manager",
+    "company": "Edgbaston Lettings and Management",
+    "location": "Birmingham",
+    "period": "Mar 2019 - Present",
+    "bullets": [
+     "Managed 210 rental properties, keeping rent arrears below 1.5% through early contact and payment plans.",
+     "Cut void periods from 21 days to 12 by marketing within 24 hours of notice and arranging pre-tenancy repairs.",
+     "Ensured 100% gas safety and EICR compliance across the portfolio by tracking expiry dates and booking contractors 60 days ahead.",
+     "Supervised 450 routine inspections a year and negotiated contractor rates that saved landlords 9% on repairs."
+    ]
+   },
+   {
+    "title": "Lettings Negotiator",
+    "company": "Moseley High Street Estates",
+    "location": "Birmingham",
+    "period": "Jun 2016 - Feb 2019",
+    "bullets": [
+     "Arranged around 25 tenancies a month, from viewings and referencing through to check-in.",
+     "Handled initial maintenance reports and passed accurate job instructions to contractors within the same working day, which landlords noted in their annual satisfaction survey."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Business Management",
+    "school": "Birmingham City University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "ARLA Propertymark Level 3 Technical Award in Residential Letting and Management, 2018",
+   "Client Money Protection Scheme Member, 2019"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Leasing Consultant",
+  "name": "Shreya Kapoor",
+  "location": "Austin, TX",
+  "email": "shreya.kapoor@example.com",
+  "phone": "512-555-0143",
+  "links": [],
+  "headline": "Leasing Consultant - Multifamily Apartments",
+  "summary": "Friendly, results-driven leasing consultant at a 340-unit community, moving the property from 91% to 96% occupancy. Converts roughly 38% of tours into signed leases.",
+  "skills": [
+   "Leasing: tours, applications, screening, renewals, lease-up concessions, resident retention",
+   "Systems: Yardi Voyager, RealPage, Entrata, Google Business Profile, ILS listings",
+   "Compliance: Fair Housing, resident ID verification, move-in inspections"
+  ],
+  "experience": [
+   {
+    "title": "Leasing Consultant",
+    "company": "Riverbend Apartments",
+    "location": "Austin",
+    "period": "Aug 2022 - Present",
+    "bullets": [
+     "Raised occupancy at a 340-unit community from 91% to 96% through consistent follow-up and targeted specials.",
+     "Converted 38% of tours into signed leases, ahead of the 30% portfolio benchmark.",
+     "Processed 280 applications a year in Yardi with careful income and screening checks, keeping fair housing complaints at zero.",
+     "Ran a renewal outreach programme that lifted resident retention from 52% to 61%."
+    ]
+   },
+   {
+    "title": "Front Desk Associate",
+    "company": "Austin Hills Residential",
+    "location": "Austin",
+    "period": "Jun 2020 - Jul 2022",
+    "bullets": [
+     "Handled resident requests and package logistics for 220 units, logging maintenance tickets within the hour.",
+     "Gave self-guided tours on weekends and collected feedback for the community manager."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BBA Marketing",
+    "school": "Texas State University",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "Certified Apartment Leasing Professional (NALP), National Apartment Association, 2023"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Real Estate Analyst",
+  "name": "Sebastian Rojas",
+  "location": "Toronto, Canada",
+  "email": "sebastian.rojas@example.com",
+  "phone": "416-555-0136",
+  "links": [
+   "linkedin.com/in/sebastianrojas-analyst"
+  ],
+  "headline": "Real Estate Analyst - Commercial Investment",
+  "summary": "Investment analyst building acquisition models and market studies for a 2.4 billion dollar office and industrial portfolio. Model refinements improved forecast accuracy to within 3% of actual NOI over two years.",
+  "skills": [
+   "Modelling: discounted cash flow, IRR and equity multiple, sensitivity analysis, lease rollover schedules",
+   "Research: cap rate trends, submarket vacancy, absorption, rent comps, demographic data",
+   "Tools: Excel and VBA, Argus Enterprise, CoStar, Power BI, PowerPoint investment memos"
+  ],
+  "experience": [
+   {
+    "title": "Real Estate Analyst",
+    "company": "Northshore Capital Partners",
+    "location": "Toronto",
+    "period": "Sep 2021 - Present",
+    "bullets": [
+     "Built acquisition models for 14 office and industrial assets, supporting 620 million dollars of closed deals.",
+     "Improved forecast accuracy to within 3% of actual NOI by reworking rent roll and lease rollover assumptions in Argus.",
+     "Authored quarterly submarket reports on vacancy and absorption that guided the investment committee on two disposals.",
+     "Automated data pulls from CoStar into Excel with VBA, saving the team around 10 hours each month."
+    ]
+   },
+   {
+    "title": "Junior Analyst",
+    "company": "Lakeshore Realty Advisors",
+    "location": "Toronto",
+    "period": "Jul 2019 - Aug 2021",
+    "bullets": [
+     "Prepared valuation reports and rent comparables for 40 appraisal assignments under senior supervision.",
+     "Maintained a database of 900 lease comps used to underwrite new deals."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BCom Real Estate Finance",
+    "school": "University of British Columbia",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "CFA Level II Candidate, CFA Institute, 2025",
+   "ARGUS Enterprise Certification, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Buyer's Agent",
+  "name": "Sandra Oduya",
+  "location": "Nairobi, Kenya",
+  "email": "sandra.oduya@example.com",
+  "phone": "+254 712 555 018",
+  "links": [
+   "linkedin.com/in/sandraoduya"
+  ],
+  "headline": "Buyer's Agent - Residential and Diaspora Investors",
+  "summary": "Buyer's agent helping first-time and diaspora buyers purchase homes safely in Nairobi's growth suburbs. Guided 38 buyers through title verification and closing in the past year without a single failed purchase.",
+  "skills": [
+   "Buyer advocacy: needs analysis, shortlisting, negotiation, offer strategy, site visits",
+   "Due diligence: title and search verification, survey and zoning checks, valuation comparison",
+   "Finance support: mortgage pre-approval liaison, stamp duty estimates, closing coordination"
+  ],
+  "experience": [
+   {
+    "title": "Buyer's Agent",
+    "company": "Karibu Home Advisors",
+    "location": "Nairobi",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Guided 38 buyers through title verification and completion last year, with no transactions lost to disputed ownership.",
+     "Negotiated an average 7% below asking price across 30 purchases by presenting comparable sales evidence.",
+     "Ran virtual tours and document reviews for diaspora clients, shortening the typical decision time from 14 weeks to eight.",
+     "Built a vetted panel of five lawyers and three valuers who delivered consistent turnaround for clients."
+    ]
+   },
+   {
+    "title": "Sales Agent",
+    "company": "Rift Valley Realty",
+    "location": "Nairobi",
+    "period": "Jan 2017 - Jan 2020",
+    "bullets": [
+     "Sold 52 plots and apartments in Kitengela and Syokimau, building a referral network that supplied 40% of new leads.",
+     "Prepared market price guides for four estates and shared them in weekly buyer newsletters."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Land Economics",
+    "school": "University of Nairobi",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Registered Estate Agent, Estate Agents Registration Board of Kenya, 2018"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Conveyancing Clerk",
+  "name": "Tessa Whitlock",
+  "location": "Bristol, UK",
+  "email": "tessa.whitlock@example.com",
+  "phone": "07700 900917",
+  "links": [],
+  "headline": "Conveyancing Clerk - Residential Transactions",
+  "summary": "Organised conveyancing clerk supporting fee earners on 90 live sales and purchases. Reduced average exchange timescales by six days by chasing searches and enquiries on a fixed weekly cycle.",
+  "skills": [
+   "Transaction support: searches, enquiries, contract packs, mortgage offers, completion statements",
+   "Registry work: Land Registry forms AP1, TR1, SDLT returns, official copies",
+   "Systems: Conveyancing Software, InfoTrack, Microsoft Office, AML ID checks"
+  ],
+  "experience": [
+   {
+    "title": "Conveyancing Clerk",
+    "company": "Avon Property Solicitors",
+    "location": "Bristol",
+    "period": "Sep 2023 - Present",
+    "bullets": [
+     "Supported three fee earners on 90 live transactions, tracking every outstanding enquiry on a shared diary.",
+     "Reduced average time to exchange by six days by chasing local searches and replies on a fixed weekly schedule.",
+     "Ordered and reviewed searches through InfoTrack, flagging 25 title and flood risk issues for solicitor advice.",
+     "Prepared completion statements and SDLT returns with no errors reported at file review."
+    ]
+   },
+   {
+    "title": "Legal Administration Trainee",
+    "company": "Clifton Law Practice",
+    "location": "Bristol",
+    "period": "Jun 2021 - Aug 2023",
+    "bullets": [
+     "Opened files, ran client ID checks and prepared Land Registry applications for a team of four.",
+     "Answered 25 client enquiries daily by phone and email with accurate transaction updates."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Level 3 Diploma in Conveyancing Practice",
+    "school": "CLC Training",
+    "year": "2023"
+   }
+  ],
+  "certifications": [
+   "CLC Level 3 Conveyancing Technician, 2023"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "skills",
+   "experience",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Property Valuer",
+  "name": "Sachin Patwardhan",
+  "location": "Pune, India",
+  "email": "sachin.patwardhan@example.com",
+  "phone": "+91 90000 74125",
+  "links": [
+   "linkedin.com/in/sachinpatwardhan-valuer"
+  ],
+  "headline": "Registered Property Valuer - Residential and Commercial",
+  "summary": "Registered valuer producing bank-panel valuations for residential and commercial mortgages. Completed 1,300 reports in three years with fewer than 1% queried by lenders.",
+  "skills": [
+   "Valuation approaches: sales comparison, income capitalisation, residual and cost approach",
+   "Inspection: area measurement, construction quality assessment, title and encumbrance review",
+   "Standards: IVS, RICS Red Book, bank panel formats, RERA carpet area norms"
+  ],
+  "experience": [
+   {
+    "title": "Senior Valuer",
+    "company": "Deccan Valuation Associates",
+    "location": "Pune",
+    "period": "Apr 2020 - Present",
+    "bullets": [
+     "Completed 1,300 mortgage valuations in three years with fewer than 1% queried by panel banks.",
+     "Valued 35 commercial properties using income capitalisation, reconciling rent and yield evidence across three micro-markets.",
+     "Created a comparable sales database of 4,000 transactions that cut report preparation time by 25%.",
+     "Mentored three junior valuers on site measurement and documentation standards for lender reports."
+    ]
+   },
+   {
+    "title": "Valuation Engineer",
+    "company": "Sahyadri Engineering Consultants",
+    "location": "Pune",
+    "period": "Jul 2016 - Mar 2020",
+    "bullets": [
+     "Conducted site inspections and cost estimates for 600 residential unit and plot valuations.",
+     "Prepared fair value reports for insolvency assignments under a registered valuer's supervision."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Tech Civil Engineering",
+    "school": "College of Engineering Pune",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Registered Valuer - Land and Building, IBBI, 2020",
+   "RICS Associate Membership (AssocRICS), 2022"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Strata Manager",
+  "name": "Tyler Brennan",
+  "location": "Brisbane, Australia",
+  "email": "tyler.brennan@example.com",
+  "phone": "0433 555 094",
+  "links": [],
+  "headline": "Strata Manager - Residential Body Corporates",
+  "summary": "Strata manager looking after 24 body corporates and 1,100 lots with a focus on transparent budgets. Reduced levy arrears by 35% and kept all committees compliant with annual meeting requirements.",
+  "skills": [
+   "Governance: committee meetings, AGMs, motions, by-law enforcement, minutes and notices",
+   "Finance: levy budgets, sinking funds, arrears recovery, insurance renewals, contractor tenders",
+   "Compliance: Queensland BCCM Act, building defect claims, fire and pool safety schedules"
+  ],
+  "experience": [
+   {
+    "title": "Strata Manager",
+    "company": "Moreton Body Corporate Services",
+    "location": "Brisbane",
+    "period": "Feb 2019 - Present",
+    "bullets": [
+     "Managed 24 body corporates covering 1,100 lots and ran 24 annual general meetings on schedule with valid notices.",
+     "Reduced levy arrears by 35% with a staged reminder and payment plan process agreed with committees.",
+     "Obtained three quotes for a 410,000 dollar roof restoration and guided the committee to a compliant, on-budget award.",
+     "Reviewed insurance renewals each year and saved owners around 12% in premiums through market comparison."
+    ]
+   },
+   {
+    "title": "Assistant Strata Manager",
+    "company": "Southbank Strata Group",
+    "location": "Brisbane",
+    "period": "Jan 2016 - Jan 2019",
+    "bullets": [
+     "Prepared agendas, minutes and levy notices for 14 schemes, achieving a 99% on-time rate.",
+     "Coordinated maintenance work orders and contractor invoices for common property across 14 schemes, matching each invoice to approved quotes before committee payment."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma of Property Services (Strata)",
+    "school": "TAFE Queensland",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Body Corporate Manager Registration, Queensland Office of Fair Trading, 2018"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Sales Negotiator",
+  "name": "Tanisha Williams",
+  "location": "Atlanta, GA",
+  "email": "tanisha.williams@example.com",
+  "phone": "404-555-0159",
+  "links": [
+   "linkedin.com/in/tanishawilliams-realtor"
+  ],
+  "headline": "Sales Negotiator - New Home Communities",
+  "summary": "New home sales negotiator selling inventory in two master-planned communities. Closed 62 contracts last year, 18% over quota, with a cancellation rate under 6%.",
+  "skills": [
+   "Sales: needs discovery, upgrade packages, price negotiation, contract-to-close management",
+   "Builder processes: option selections, lender coordination, construction milestones, walk-throughs",
+   "Tools: Salesforce CRM, DocuSign, Zillow Premier Agent, Bluebeam plan review basics"
+  ],
+  "experience": [
+   {
+    "title": "Sales Negotiator",
+    "company": "Peachtree Homes Group",
+    "location": "Atlanta",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Closed 62 contracts last year, 18% above quota, while holding the cancellation rate under 6%.",
+     "Sold design upgrade packages averaging 21,000 dollars a home by walking buyers through finished models.",
+     "Coordinated preferred lenders and the construction team to keep buyers informed, moving 90% of closings within the scheduled week.",
+     "Followed up 400 online leads each quarter in Salesforce, booking appointments for a third of them."
+    ]
+   },
+   {
+    "title": "Real Estate Sales Associate",
+    "company": "Buckhead Realty Partners",
+    "location": "Atlanta",
+    "period": "Jun 2017 - Feb 2020",
+    "bullets": [
+     "Represented buyers and sellers in 35 resale transactions, negotiating repairs and closing costs.",
+     "Hosted weekly open houses and generated 15 buyer clients through them over twelve months, then followed up each visitor within 24 hours by phone."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BS Business Administration",
+    "school": "Georgia State University",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Georgia Real Estate Salesperson License, 2017",
+   "Accredited Buyer's Representative (ABR), 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Real Estate Assistant",
+  "name": "Tilda Svensson",
+  "location": "Melbourne, Australia",
+  "email": "tilda.svensson@example.com",
+  "phone": "0455 555 063",
+  "links": [],
+  "headline": "Real Estate Assistant - Residential Sales Support",
+  "summary": "Reliable sales assistant supporting a team of three agents with listings, open homes and vendor communication. Prepared 70 campaigns last year and cut contract preparation errors to nearly zero.",
+  "skills": [
+   "Administration: listing paperwork, contracts of sale, inspection schedules, vendor reports, diaries",
+   "Marketing support: portal uploads, signboard orders, brochures, social posts",
+   "Systems: Rex CRM, REA Agent Hub, Canva, Microsoft Outlook"
+  ],
+  "experience": [
+   {
+    "title": "Sales Assistant",
+    "company": "Yarra Bend Property",
+    "location": "Melbourne",
+    "period": "Jan 2024 - Present",
+    "bullets": [
+     "Prepared 70 sales campaigns, ordering photography, signboards and portal listings on schedule for every launch.",
+     "Cut contract of sale preparation errors to nearly zero by building a checklist covering section 32 documents and special conditions.",
+     "Managed three agents' calendars and booked more than 400 inspections, reminding buyers by text the day before.",
+     "Sent weekly vendor reports with enquiry and inspection numbers, improving repeat listing referrals."
+    ]
+   },
+   {
+    "title": "Receptionist and Intern",
+    "company": "Fitzroy Residential",
+    "location": "Melbourne",
+    "period": "Jul 2022 - Dec 2023",
+    "bullets": [
+     "Answered 50 calls a day and logged enquiries into Rex CRM for agents to follow up.",
+     "Supported open homes by greeting visitors and recording attendee details in the agency database so agents could contact every interested buyer by the next morning."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma of Business",
+    "school": "RMIT University",
+    "year": "2022"
+   }
+  ],
+  "certifications": [
+   "Certificate IV in Property Services, 2023"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "classic"
+ }
+]

@@ -1,0 +1,635 @@
+[
+ {
+  "role": "Hotel Receptionist",
+  "name": "Zinhle Mokoena",
+  "location": "Port Elizabeth, South Africa",
+  "email": "zinhle.mokoena@example.com",
+  "phone": "+27 73 555 0191",
+  "links": [],
+  "headline": "Hotel Receptionist - Four-Star Coastal Hotel",
+  "summary": "Front desk receptionist handling check-in for a 120-room seafront hotel with a guest satisfaction score of 9.3 out of 10. Raised upgrade-at-arrival revenue by 15 percent through friendly, well-timed room offers.",
+  "skills": [
+   "Front Desk: Check-in and check-out, room allocation, cashiering, night audit support, group arrivals",
+   "Guest Care: Complaint recovery, local recommendations, luggage and transfer coordination, multilingual service (English, isiXhosa, Afrikaans)",
+   "Systems: Opera PMS, Booking.com extranet, card terminals, Microsoft Office"
+  ],
+  "experience": [
+   {
+    "title": "Hotel Receptionist",
+    "company": "Algoa Bay Seafront Hotel",
+    "location": "Port Elizabeth",
+    "period": "Nov 2021 - Present",
+    "bullets": [
+     "Check in up to 90 guests a shift in Opera PMS while keeping average queue time under three minutes.",
+     "Raised upgrade-at-arrival revenue by 15 percent by offering sea-view rooms and breakfast packages at the desk.",
+     "Resolved 95 percent of guest complaints on the spot, helping hold a review score of 9.3 on Booking.com.",
+     "Balanced cash and card takings each shift with zero unexplained variances over 14 months."
+    ]
+   },
+   {
+    "title": "Guest Services Assistant",
+    "company": "Sunridge Guest Lodge",
+    "location": "Jeffreys Bay",
+    "period": "Feb 2020 - Oct 2021",
+    "bullets": [
+     "Managed bookings for a 24-room lodge, answering about 40 calls and emails daily.",
+     "Arranged surf lessons and wine tour transfers for guests with local partner operators.",
+     "Prepared daily arrival lists and informed housekeeping of early check-ins so rooms were ready by 1 pm."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "National Diploma in Hospitality Management",
+    "school": "Nelson Mandela University",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "First Aid Level 1, St John, 2023"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Restaurant Manager",
+  "name": "Xolani Ngcobo",
+  "location": "Johannesburg, South Africa",
+  "email": "xolani.ngcobo@example.com",
+  "phone": "+27 82 555 0145",
+  "links": [
+   "linkedin.com/in/xolanimanagerfnb"
+  ],
+  "headline": "Restaurant Manager - Fine Dining and Private Events",
+  "summary": "Restaurant manager running a 140-seat fine dining venue with 38 staff and ZAR 2.2 million monthly revenue. Lifted food margin by 4 points and cut staff turnover from 45 to 22 percent in two years.",
+  "skills": [
+   "Operations: Rostering, cost of goods control, menu engineering, supplier negotiation, health and safety audits",
+   "People: Hiring, training programmes, service standards, shift briefings, conflict handling",
+   "Systems: Lightspeed POS, Resos reservations, 7shifts, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Restaurant Manager",
+    "company": "Jacaranda Table Restaurant",
+    "location": "Johannesburg",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Manage 38 staff and ZAR 2.2 million monthly revenue across lunch, dinner and private dining.",
+     "Lifted food gross margin by 4 points through menu engineering and tighter portion controls with the head chef.",
+     "Cut staff turnover from 45 to 22 percent by introducing structured training and fair rostering in 7shifts.",
+     "Passed municipal health inspections and a HACCP audit with no critical findings in two consecutive years."
+    ]
+   },
+   {
+    "title": "Assistant Restaurant Manager",
+    "company": "Maboneng Social Kitchen",
+    "location": "Johannesburg",
+    "period": "Mar 2017 - Dec 2020",
+    "bullets": [
+     "Supervised front-of-house teams of 20 during 300-cover weekend services, handling table allocation and guest recovery.",
+     "Negotiated wine and produce supply contracts that saved about ZAR 15,000 a month.",
+     "Introduced a pre-shift briefing routine that improved table turn times by 12 percent."
+    ]
+   },
+   {
+    "title": "Senior Waiter",
+    "company": "Sandton Grill House",
+    "location": "Sandton",
+    "period": "Jun 2014 - Feb 2017",
+    "bullets": [
+     "Led a section of six tables, earning the highest upselling record among 25 servers."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Hospitality and Restaurant Management",
+    "school": "Prue Leith Culinary Institute",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Food Safety Management Certificate, HACCP International, 2022",
+   "Responsible Alcohol Service Certificate, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Chef de Partie",
+  "name": "Yaw Boateng",
+  "location": "Accra, Ghana",
+  "email": "yaw.boateng@example.com",
+  "phone": "+233 24 555 0178",
+  "links": [],
+  "headline": "Chef de Partie - Sauce and Grill Section",
+  "summary": "Chef de partie running the sauce and grill sections of a hotel kitchen serving 350 covers a day. Reduced section food waste by 21 percent through batch-cooking schedules and tighter prep lists.",
+  "skills": [
+   "Cooking: Classical sauces, grilling, roasting, West African and continental cuisine, mise en place",
+   "Kitchen Management: Section ordering, FIFO stock rotation, portion control, allergen tracking, junior chef supervision",
+   "Safety: HACCP, temperature logs, knife safety, deep clean schedules"
+  ],
+  "experience": [
+   {
+    "title": "Chef de Partie, Sauce and Grill",
+    "company": "Gold Coast Grand Hotel",
+    "location": "Accra",
+    "period": "Feb 2021 - Present",
+    "bullets": [
+     "Run the sauce and grill sections for up to 350 covers a day with a team of three commis chefs.",
+     "Cut section food waste by 21 percent using batch-cooking schedules and daily par-level prep lists.",
+     "Developed a tamarind-glazed lamb dish that became the best-selling main course for six months.",
+     "Logged temperatures and allergen sheets every shift, passing two third-party hygiene audits without actions."
+    ]
+   },
+   {
+    "title": "Commis Chef",
+    "company": "Osu Terrace Restaurant",
+    "location": "Accra",
+    "period": "Jan 2018 - Jan 2021",
+    "bullets": [
+     "Prepared mise en place for the hot kitchen, handling 120 covers on busy evenings.",
+     "Learned fish butchery and sauce work under the head chef, progressing to cover the sauce station solo.",
+     "Maintained FIFO labelling in four walk-in fridges to cut expired stock to near zero."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Culinary Arts",
+    "school": "Accra Technical University",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Food Handler Certificate, Ghana Food and Drugs Authority, 2022",
+   "HACCP Level 2, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Barista",
+  "name": "Wambui Njeri",
+  "location": "Nairobi, Kenya",
+  "email": "wambui.njeri@example.com",
+  "phone": "+254 722 555 041",
+  "links": [
+   "instagram.com/wambui.brews"
+  ],
+  "headline": "Barista - Specialty Coffee",
+  "summary": "Specialty barista who dials in espresso and pour-over for a busy roastery cafe serving 400 cups a day. Raised average ticket by 12 percent by recommending single-origin filter coffees and pastry pairings.",
+  "skills": [
+   "Coffee: Espresso dialling, milk texturing, latte art, V60 and Chemex brewing, cupping",
+   "Equipment: La Marzocco machines, Mahlkonig grinders, water filtration, daily cleaning and calibration",
+   "Service: Order accuracy, upselling, till handling, customer education on origins"
+  ],
+  "experience": [
+   {
+    "title": "Senior Barista",
+    "company": "Kilimani Roast House",
+    "location": "Nairobi",
+    "period": "Mar 2022 - Present",
+    "bullets": [
+     "Serve up to 400 drinks a day, dialling in espresso grind each morning to a consistent 27-second extraction.",
+     "Raised average ticket 12 percent by recommending single-origin filters and pastry pairings.",
+     "Trained six new baristas on milk texturing and cleaning routines, cutting drink remake rates from 8 to 3 percent.",
+     "Hosted monthly cupping sessions with Kenyan smallholder lots that sold out at 20 seats each time."
+    ]
+   },
+   {
+    "title": "Barista",
+    "company": "Karura Forest Cafe",
+    "location": "Nairobi",
+    "period": "Jun 2020 - Feb 2022",
+    "bullets": [
+     "Prepared specialty drinks and handled the till during weekend peaks of 150 customers an hour.",
+     "Balanced the cash drawer daily and flagged two card terminal faults before they affected sales.",
+     "Created a seasonal passion fruit cold brew that accounted for 10 percent of summer drink sales."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Certificate in Hospitality and Catering",
+    "school": "Kenya Utalii College",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "SCA Barista Skills Foundation, 2022",
+   "Food Hygiene Certificate, Nairobi County, 2023"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Event Coordinator",
+  "name": "Ushma Patel",
+  "location": "Leicester, United Kingdom",
+  "email": "ushma.patel@example.com",
+  "phone": "07700 900652",
+  "links": [
+   "linkedin.com/in/ushmapatelevents"
+  ],
+  "headline": "Event Coordinator - Weddings and Corporate Conferences",
+  "summary": "Event coordinator who plans conferences of up to 600 delegates and 80 weddings a year for a venue and catering company. Delivered every event within budget in 2024 and earned a 4.8 out of 5 client rating.",
+  "skills": [
+   "Event Planning: Run sheets, floor plans, vendor sourcing, delegate registration, risk assessment, site visits",
+   "Commercial: Budget tracking, supplier contracts, quote preparation, deposit schedules",
+   "Tools: Cvent, Social Tables, Asana, Canva, Microsoft Excel"
+  ],
+  "experience": [
+   {
+    "title": "Event Coordinator",
+    "company": "Soar Valley Events and Catering",
+    "location": "Leicester",
+    "period": "Apr 2021 - Present",
+    "bullets": [
+     "Coordinate up to 80 weddings and 25 corporate events a year with event budgets from GBP 8,000 to GBP 90,000.",
+     "Delivered every event within budget in 2024 and earned a 4.8 out of 5 average client rating.",
+     "Planned a 600-delegate regional conference including registration, AV, catering and accessible transport.",
+     "Negotiated supplier packages with florists and AV firms that saved clients an average of 9 percent."
+    ]
+   },
+   {
+    "title": "Events Assistant",
+    "company": "Grand Union Conference Centre",
+    "location": "Leicester",
+    "period": "Sep 2018 - Mar 2021",
+    "bullets": [
+     "Prepared room layouts and run sheets for 200 meetings and conferences across six function spaces.",
+     "Managed delegate registration desks, handling up to 350 arrivals in under 40 minutes.",
+     "Created post-event surveys and follow-up calls that raised repeat bookings by 14 percent across corporate clients."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Events Management",
+    "school": "De Montfort University",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Level 3 Award in Health and Safety at Work, 2020",
+   "Certified Meeting Professional Prep Course, 2023"
+  ],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Front Office Manager",
+  "name": "Zacharias Tembo",
+  "location": "Lusaka, Zambia",
+  "email": "zacharias.tembo@example.com",
+  "phone": "+260 97 555 0116",
+  "links": [
+   "linkedin.com/in/zachariastembo"
+  ],
+  "headline": "Front Office Manager - 200-Room Business Hotel",
+  "summary": "Front office manager leading 24 receptionists, concierges and bellmen for a 200-room business hotel with 78 percent average occupancy. Increased direct booking share from 22 to 35 percent and raised guest scores to 4.6 out of 5.",
+  "skills": [
+   "Front Office Operations: Revenue-aware room allocation, overbooking policy, night audit review, VIP arrivals, shift planning",
+   "Revenue: Upgrade programmes, direct booking conversion, rate parity checks, channel manager coordination",
+   "Systems: Opera Cloud PMS, SiteMinder, Revinate, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Front Office Manager",
+    "company": "Kafue Crest Business Hotel",
+    "location": "Lusaka",
+    "period": "Feb 2020 - Present",
+    "bullets": [
+     "Lead 24 front office colleagues for a 200-room hotel running at 78 percent average occupancy.",
+     "Increased direct booking share from 22 to 35 percent through a desk and email rate-match programme.",
+     "Introduced pre-arrival emails and VIP lists that lifted guest scores from 4.2 to 4.6 out of 5.",
+     "Reduced walk-in overbooking incidents from 14 to 3 a year by working closely with revenue management."
+    ]
+   },
+   {
+    "title": "Assistant Front Office Manager",
+    "company": "Victoria Falls Riverside Lodge",
+    "location": "Livingstone",
+    "period": "Jan 2016 - Jan 2020",
+    "bullets": [
+     "Supervised daily check-in and tour desk operations for 90 lodge rooms in a seasonal tourist market.",
+     "Trained 12 new staff on PMS use and complaint handling, improving mystery guest scores by 11 points.",
+     "Reviewed night audit reports and fixed rate posting errors worth about USD 8,000 a year."
+    ]
+   },
+   {
+    "title": "Receptionist",
+    "company": "Copperbelt Grand Hotel",
+    "location": "Kitwe",
+    "period": "Mar 2012 - Dec 2015",
+    "bullets": [
+     "Handled reservations and reception for a 110-room hotel serving mining executives, including airport pick-ups and billing."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Hotel and Tourism Management",
+    "school": "Zambia Institute of Hospitality",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Certified Rooms Division Executive, AHLEI, 2019"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Housekeeping Supervisor",
+  "name": "Veronica Quispe",
+  "location": "Cusco, Peru",
+  "email": "veronica.quispe@example.com",
+  "phone": "+51 984 555 013",
+  "links": [],
+  "headline": "Housekeeping Supervisor - Heritage Boutique Hotel",
+  "summary": "Housekeeping supervisor leading 16 room attendants in a 70-room heritage hotel at 3,400 metres altitude. Shortened average room turnaround from 38 to 27 minutes while maintaining inspection scores above 97 percent.",
+  "skills": [
+   "Housekeeping Operations: Room inspections, deep cleaning cycles, linen par levels, lost and found, minibar checks",
+   "Supervision: Daily allocation, attendance planning, attendant coaching, chemical safety training",
+   "Systems: Hotel task app, Excel inventory sheets, WhatsApp coordination, Opera housekeeping module"
+  ],
+  "experience": [
+   {
+    "title": "Housekeeping Supervisor",
+    "company": "Casa Inti Heritage Hotel",
+    "location": "Cusco",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Lead 16 room attendants, allocating about 55 daily room cleans according to arrival and early check-in priorities.",
+     "Shortened average room turnaround from 38 to 27 minutes using a standard checklist and better trolley loading.",
+     "Inspect 20 rooms per shift and maintain a 97 percent pass rate on the hotel quality checklist.",
+     "Cut linen replacement costs by 18 percent by tracking par levels and reporting stained stock weekly."
+    ]
+   },
+   {
+    "title": "Room Attendant",
+    "company": "Plaza Andina Hotel",
+    "location": "Cusco",
+    "period": "Jan 2016 - Feb 2020",
+    "bullets": [
+     "Cleaned 14 rooms per day to company standards, consistently ranking among the top three on inspection scores.",
+     "Reported maintenance defects within the shift, which sped up repairs for 120 reported issues.",
+     "Returned guest items worth over 4,000 soles through the lost and found process."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Technical Certificate in Hotel Operations",
+    "school": "SENATI Cusco",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Safe Chemical Handling Certificate, 2021",
+   "Basic First Aid, Peruvian Red Cross, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Bartender",
+  "name": "Ulrich Baptiste",
+  "location": "Port Louis, Mauritius",
+  "email": "ulrich.baptiste@example.com",
+  "phone": "+230 5250 0143",
+  "links": [
+   "instagram.com/ulrich.mixes"
+  ],
+  "headline": "Bartender - Craft Cocktails and Rum Programmes",
+  "summary": "Bartender who designs cocktail menus and runs a 12-seat rum bar in a beachfront resort. His menu rewrite raised beverage gross margin by 6 points and lifted cocktail sales by 24 percent.",
+  "skills": [
+   "Mixology: Classic and signature cocktails, infusions, syrups and shrubs, rum and rhum agricole knowledge, flair basics",
+   "Bar Management: Stock counts, pour-cost control, ordering, cellar rotation, glassware standards",
+   "Service: Responsible service of alcohol, POS entry, guest engagement, table-side service"
+  ],
+  "experience": [
+   {
+    "title": "Lead Bartender",
+    "company": "Grand Baie Beach Resort",
+    "location": "Grand Baie",
+    "period": "Oct 2021 - Present",
+    "bullets": [
+     "Designed a 14-drink menu featuring local sugar cane rhum, lifting cocktail sales by 24 percent.",
+     "Raised beverage gross margin by 6 points with pour spouts, weekly stock counts and cost sheets.",
+     "Trained five junior bartenders in speed service and cocktail specs, cutting average drink time to under three minutes.",
+     "Ran rum tasting evenings for up to 24 guests that sold out 30 of 36 dates in the high season."
+    ]
+   },
+   {
+    "title": "Bartender",
+    "company": "Port Louis Waterfront Bar",
+    "location": "Port Louis",
+    "period": "Jan 2018 - Sep 2021",
+    "bullets": [
+     "Served 200 to 300 guests on weekend nights, handling the POS and closing tabs accurately.",
+     "Introduced house-made ginger and vanilla syrups that replaced bought mixers and saved 15 percent on costs.",
+     "Refused service and defused conflicts calmly, supporting zero reportable incidents across three years."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Food and Beverage Service",
+    "school": "Institut de Formation en Hotellerie, Mauritius",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Responsible Service of Alcohol Certificate, 2021",
+   "WSET Level 1 Award in Spirits, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Concierge",
+  "name": "Zahra Ibrahim",
+  "location": "Marrakech, Morocco",
+  "email": "zahra.ibrahim@example.com",
+  "phone": "+212 6 5550 0187",
+  "links": [
+   "linkedin.com/in/zahraibrahimconcierge"
+  ],
+  "headline": "Concierge - Luxury Riad and Boutique Hotels",
+  "summary": "Multilingual concierge fluent in Arabic, French, English and Spanish serving luxury travellers in a historic riad hotel. Secured last-minute access to sold-out experiences for guests and raised concierge-booked excursion revenue by 33 percent.",
+  "skills": [
+   "Guest Experience: Itinerary design, restaurant and spa reservations, private transfers, special occasions, VIP handling",
+   "Local Network: Guides, desert tour operators, artisans, medical contacts, airport transfers",
+   "Systems: Hotelkey concierge log, WhatsApp Business, Google Maps lists, Opera PMS"
+  ],
+  "experience": [
+   {
+    "title": "Head Concierge",
+    "company": "Riad Al Yasmine",
+    "location": "Marrakech",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Design personalised itineraries for 12 suites, using relationships with 40 local guides, drivers and artisans.",
+     "Raised concierge-booked excursion revenue 33 percent by packaging hot air balloon, Atlas and hammam experiences.",
+     "Arranged a surprise anniversary dinner on the rooftop for a guest, resulting in a five-star review quoted in two travel guides.",
+     "Maintained a digital log of 500 guest preferences to personalise return stays and welcome notes."
+    ]
+   },
+   {
+    "title": "Guest Relations Agent",
+    "company": "Medina Palace Hotel",
+    "location": "Marrakech",
+    "period": "Jun 2016 - Feb 2020",
+    "bullets": [
+     "Greeted VIP arrivals and managed requests for a 90-room hotel in peak season.",
+     "Resolved over 30 guest issues a month by coordinating directly with housekeeping and maintenance.",
+     "Translated menus and tour details into four languages for use at the front desk."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Licence in Tourism and Hospitality",
+    "school": "Cadi Ayyad University",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Les Clefs d'Or Aspirant Member, 2023",
+   "Wilderness First Aid Awareness, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Banquet Manager",
+  "name": "Vinod Menezes",
+  "location": "Goa, India",
+  "email": "vinod.menezes@example.com",
+  "phone": "+91 98230 44718",
+  "links": [
+   "linkedin.com/in/vinodmenezesbanquets"
+  ],
+  "headline": "Banquet Manager - Convention and Wedding Venues",
+  "summary": "Banquet manager overseeing a 1,200-guest ballroom and four meeting rooms at a five-star resort. Handled 310 events a year with a team of 60 and kept guest complaints below 1 percent of covers.",
+  "skills": [
+   "Banquet Operations: Event orders, setup styles, buffet and plated service, live stations, bar logistics, staffing plans",
+   "Commercial: Banquet pricing, upselling packages, minimum guarantees, cost control, post-event billing",
+   "Compliance: FSSAI food safety, fire safety capacity limits, liquor licence rules"
+  ],
+  "experience": [
+   {
+    "title": "Banquet Manager",
+    "company": "Mandovi Sands Resort and Convention Centre",
+    "location": "Goa",
+    "period": "Apr 2019 - Present",
+    "bullets": [
+     "Manage 310 events a year in a 1,200-guest ballroom and four meeting rooms with a banquet team of 60.",
+     "Increased banquet revenue per event by 11 percent by redesigning wedding packages with live stations and premium bar options.",
+     "Held guest complaints to under 1 percent of covers through better pre-event briefings and set-up checks.",
+     "Created a flexible staffing pool of 40 part-time servers that lowered casual labour cost by 14 percent."
+    ]
+   },
+   {
+    "title": "Assistant Banquet Manager",
+    "company": "Fort Aguada Grand Hotel",
+    "location": "Goa",
+    "period": "Jan 2014 - Mar 2019",
+    "bullets": [
+     "Supervised large weddings of up to 800 guests, coordinating kitchen timing and beverage service.",
+     "Wrote banquet event orders and distributed them to six departments 72 hours before each function.",
+     "Trained captains on silver service standards, lifting banquet audit scores from 82 to 93 percent."
+    ]
+   },
+   {
+    "title": "Banquet Captain",
+    "company": "Calangute Beach Hotel",
+    "location": "Goa",
+    "period": "Jun 2010 - Dec 2013",
+    "bullets": [
+     "Led teams of 12 servers for weddings, conferences and festive buffets, managing station plans and service timing."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Hotel Management",
+    "school": "Goa College of Hotel Management",
+    "year": "2010"
+   }
+  ],
+  "certifications": [
+   "FSSAI Food Safety Supervisor Certificate, 2022",
+   "Certified Banquet Professional, 2019"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "achievements": [
+   "Resort banquet team won regional wedding venue of the year, 2022"
+  ],
+  "template": "executive"
+ }
+]

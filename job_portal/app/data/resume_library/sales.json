@@ -1,0 +1,615 @@
+[
+ {
+  "role": "Sales Representative",
+  "name": "Tafara Moyo",
+  "location": "Harare, Zimbabwe",
+  "email": "tafara.moyo@example.com",
+  "phone": "+263 77 555 0194",
+  "links": [],
+  "headline": "Field Sales Representative - FMCG and Retail Trade",
+  "summary": "Field sales representative covering 140 retail outlets for a beverage distributor. Grew territory volume by 27 percent in 2024 through route restructuring and shelf-space agreements with 18 supermarkets.",
+  "skills": [
+   "Selling: Van sales, outlet visits, shelf negotiation, order-taking, promotional execution",
+   "Territory: Route planning, outlet segmentation, credit control, merchandising audits",
+   "Tools: Handheld order app, Excel, WhatsApp Business, basic Power BI reports"
+  ],
+  "experience": [
+   {
+    "title": "Sales Representative",
+    "company": "Zambezi Beverages Distribution",
+    "location": "Harare",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Manage a territory of 140 outlets, growing volume 27 percent in 2024 by restructuring weekly visit routes.",
+     "Negotiated shelf-space agreements with 18 supermarkets that raised brand facings from two to five per store.",
+     "Collected 96 percent of credit sales within terms by agreeing payment schedules with slow-paying shops.",
+     "Ran 12 in-store tasting promotions that added 85 new outlets to the active customer base."
+    ]
+   },
+   {
+    "title": "Merchandiser",
+    "company": "Mukuvisi Foods Ltd",
+    "location": "Harare",
+    "period": "Jan 2019 - Feb 2021",
+    "bullets": [
+     "Stocked and priced displays across 60 stores, maintaining on-shelf availability above 93 percent.",
+     "Reported competitor pricing weekly, helping the sales manager adjust trade discounts in two regions.",
+     "Trained five store staff on rotation and display standards to reduce expired stock."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "National Diploma in Marketing",
+    "school": "Harare Polytechnic",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Sales Fundamentals Certificate, Institute of Sales Zimbabwe, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Account Executive",
+  "name": "Ximena Salazar",
+  "location": "Austin, TX, USA",
+  "email": "ximena.salazar@example.com",
+  "phone": "512-555-0147",
+  "links": [
+   "linkedin.com/in/ximenasalazar"
+  ],
+  "headline": "Account Executive - Mid-Market SaaS",
+  "summary": "SaaS account executive who closes six-figure mid-market deals across HR tech and logistics. Delivered 128 percent of a USD 1.1 million annual quota in 2024 with an average sales cycle of 52 days.",
+  "skills": [
+   "Sales Process: MEDDPICC qualification, discovery, multi-threading, demo-to-close, contract negotiation",
+   "Forecasting: Pipeline coverage, deal inspection, commit calls, Salesforce reporting",
+   "Tools: Salesforce, Gong, Outreach, LinkedIn Sales Navigator, DocuSign"
+  ],
+  "experience": [
+   {
+    "title": "Mid-Market Account Executive",
+    "company": "Brightlane Software",
+    "location": "Austin",
+    "period": "Feb 2022 - Present",
+    "bullets": [
+     "Closed 128 percent of a USD 1.1 million annual quota in 2024, including three deals above USD 150,000.",
+     "Shortened the average sales cycle from 71 to 52 days by involving finance buyers in early demos.",
+     "Maintained 3.4x pipeline coverage throughout the year using Sales Navigator outreach, event follow-ups and partner referrals.",
+     "Coached two new account executives on discovery call structure, lifting their first-quarter win rate to 24 percent."
+    ]
+   },
+   {
+    "title": "Sales Development Representative",
+    "company": "Cobalt Cloud Systems",
+    "location": "Dallas",
+    "period": "Jun 2019 - Jan 2022",
+    "bullets": [
+     "Booked 18 qualified meetings a month, exceeding the 12-meeting target for 10 consecutive quarters.",
+     "Tested new email sequences that raised reply rates from 3 to 9 percent.",
+     "Promoted to account executive track after sourcing USD 2.3 million of pipeline in a single year."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BBA Marketing",
+    "school": "University of Texas at San Antonio",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "MEDDPICC Practitioner, 2023",
+   "Salesforce Certified Administrator, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "achievements",
+   "education"
+  ],
+  "achievements": [
+   "President's Club winner, 2023 and 2024"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Business Development Manager",
+  "name": "Uday Kulkarni",
+  "location": "Pune, India",
+  "email": "uday.kulkarni@example.com",
+  "phone": "+91 90110 28456",
+  "links": [
+   "linkedin.com/in/udaykulkarnibd"
+  ],
+  "headline": "Business Development Manager - Industrial Automation Solutions",
+  "summary": "Business development manager who opens new accounts in automotive and packaging for an industrial automation vendor. Added 14 new OEM customers and Rs 22 crore in booked orders over 30 months.",
+  "skills": [
+   "Business Development: Market mapping, tender response, key decision-maker engagement, channel partner setup",
+   "Commercial: Techno-commercial proposals, margin and pricing strategy, order booking, payment terms",
+   "Tools: Zoho CRM, MS Project, PowerPoint, GeM and tender portals"
+  ],
+  "experience": [
+   {
+    "title": "Business Development Manager",
+    "company": "Sahyadri Automation Systems Pvt Ltd",
+    "location": "Pune",
+    "period": "Jan 2022 - Present",
+    "bullets": [
+     "Won 14 new OEM accounts in automotive and packaging, booking Rs 22 crore of orders in 30 months.",
+     "Built a channel of 6 system integrators in western India that contributed 31 percent of new leads.",
+     "Prepared techno-commercial proposals for PLC and robotic cell projects, winning 38 percent of those submitted.",
+     "Negotiated milestone-based payment terms that improved cash collection by 18 days on average."
+    ]
+   },
+   {
+    "title": "Sales Engineer",
+    "company": "Deccan Controls and Drives",
+    "location": "Nashik",
+    "period": "Jul 2018 - Dec 2021",
+    "bullets": [
+     "Handled 45 active enquiries for drives and sensors, converting 29 percent into purchase orders.",
+     "Presented live demonstrations at 4 industry expos, generating 210 qualified leads for the regional sales team.",
+     "Coordinated with the service team to resolve installation issues within 48 hours for key clients."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.E. Mechanical Engineering",
+    "school": "College of Engineering Pune",
+    "year": "2018"
+   },
+   {
+    "degree": "PGDM Marketing",
+    "school": "Symbiosis Institute of Business Management",
+    "year": "2021"
+   }
+  ],
+  "certifications": [
+   "Siemens Certified Automation Sales Associate, 2020"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Inside Sales Specialist",
+  "name": "Yolanda Mabaso",
+  "location": "Cape Town, South Africa",
+  "email": "yolanda.mabaso@example.com",
+  "phone": "+27 71 555 0183",
+  "links": [
+   "linkedin.com/in/yolandamabaso"
+  ],
+  "headline": "Inside Sales Specialist - Telecom and Connectivity",
+  "summary": "Inside sales specialist who makes 80 outbound calls a day to small businesses for a fibre provider. Converted 14 percent of qualified calls into contracts, double the team average.",
+  "skills": [
+   "Outbound Sales: Cold calling, objection handling, needs-based pitching, upsell, contract closing",
+   "Metrics: Call-to-close ratio, average handle time, ARPU, churn saves",
+   "Tools: HubSpot Sales Hub, Aircall dialer, Teams, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Inside Sales Specialist",
+    "company": "Peninsula Fibre Networks",
+    "location": "Cape Town",
+    "period": "Apr 2021 - Present",
+    "bullets": [
+     "Convert 14 percent of qualified calls into signed fibre contracts, against a team average of 7 percent.",
+     "Lifted average revenue per user by 11 percent by pairing business plans with managed Wi-Fi add-ons.",
+     "Logged every call outcome in HubSpot, which supported a lead scoring model adopted by 22 colleagues.",
+     "Saved 35 cancellation requests in 2024 by offering tailored retention bundles and temporary speed upgrades."
+    ]
+   },
+   {
+    "title": "Telesales Agent",
+    "company": "Table Bay Mobile Solutions",
+    "location": "Cape Town",
+    "period": "Feb 2019 - Mar 2021",
+    "bullets": [
+     "Sold mobile contracts and handset upgrades, reaching 112 percent of a monthly target of 45 activations.",
+     "Resolved billing questions on first call 90 percent of the time, which strengthened renewals.",
+     "Mentored four new agents on call scripts and compliance with consumer protection rules."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Business Management",
+    "school": "Cape Peninsula University of Technology",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Certified Inside Sales Professional (CISP), AA-ISP, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Sales Manager",
+  "name": "Wesley Okafor",
+  "location": "Birmingham, United Kingdom",
+  "email": "wesley.okafor@example.com",
+  "phone": "07700 900421",
+  "links": [
+   "linkedin.com/in/wesleyokaforsales"
+  ],
+  "headline": "Regional Sales Manager - Commercial Vehicles",
+  "summary": "Sales manager leading a team of 11 across the Midlands for a commercial vehicle dealer group. Took regional revenue from GBP 9.4 million to GBP 13.1 million in three years while cutting rep turnover from 30 to 12 percent.",
+  "skills": [
+   "Sales Leadership: Team coaching, quota setting, pipeline reviews, compensation design, recruitment",
+   "Commercial: Fleet contract negotiation, finance and lease structuring, tender bids, margin management",
+   "Tools: Dynamics 365, Power BI, DealerSocket, Excel forecasting"
+  ],
+  "experience": [
+   {
+    "title": "Regional Sales Manager",
+    "company": "Midland Commercial Vehicles Group",
+    "location": "Birmingham",
+    "period": "Mar 2021 - Present",
+    "bullets": [
+     "Lead 11 salespeople across four branches, growing regional revenue from GBP 9.4 million to GBP 13.1 million.",
+     "Cut sales team turnover from 30 to 12 percent through structured onboarding and monthly one-to-one coaching.",
+     "Negotiated three fleet contracts worth GBP 2.6 million with logistics operators, including servicing packages.",
+     "Introduced weekly pipeline reviews in Dynamics 365 that improved forecast accuracy to within 6 percent."
+    ]
+   },
+   {
+    "title": "Senior Fleet Sales Executive",
+    "company": "Aston Truck and Van Ltd",
+    "location": "Birmingham",
+    "period": "Jun 2016 - Feb 2021",
+    "bullets": [
+     "Sold 160 vans and rigid trucks a year to small fleets, exceeding target in five of five years.",
+     "Structured lease and contract hire deals with finance partners to win customers on tight budgets.",
+     "Trained junior executives on trade-in valuation, finance product presentation and handling price objections from fleet buyers."
+    ]
+   },
+   {
+    "title": "Sales Executive",
+    "company": "Black Country Motors",
+    "location": "Wolverhampton",
+    "period": "Sep 2013 - May 2016",
+    "bullets": [
+     "Handled 90 showroom and phone enquiries a month with a 21 percent conversion rate."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Business Management",
+    "school": "Aston University",
+    "year": "2013"
+   }
+  ],
+  "certifications": [
+   "Institute of Sales Management Diploma, 2018",
+   "Certificate in Coaching for Managers, ILM, 2022"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "achievements": [
+   "Dealer group Sales Manager of the Year, 2023"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Key Account Manager",
+  "name": "Zara Qureshi",
+  "location": "Dubai, United Arab Emirates",
+  "email": "zara.qureshi@example.com",
+  "phone": "+971 50 555 0136",
+  "links": [
+   "linkedin.com/in/zaraqureshikam"
+  ],
+  "headline": "Key Account Manager - Modern Trade and Hypermarkets",
+  "summary": "Key account manager responsible for three hypermarket chains worth USD 18 million annually for a packaged foods supplier. Grew key account revenue 19 percent while negotiating trade terms that protected a 31 percent gross margin.",
+  "skills": [
+   "Account Planning: Joint business plans, trade terms, promotional calendars, category reviews",
+   "Analytics: Retail sell-out data, price elasticity, distribution gaps, margin waterfall",
+   "Tools: SAP SD, Nielsen retail data, Power BI, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Key Account Manager, Modern Trade",
+    "company": "Al Noor Packaged Foods",
+    "location": "Dubai",
+    "period": "Jan 2020 - Present",
+    "bullets": [
+     "Manage three hypermarket accounts worth USD 18 million, growing sales 19 percent over two years.",
+     "Negotiated annual trade terms that protected a 31 percent gross margin despite a 5 percent retailer discount demand.",
+     "Built joint business plans with each buyer covering ranging, promotions and 12 new product listings.",
+     "Analysed sell-out data to fix distribution gaps in 40 stores, adding USD 600,000 of annual sales."
+    ]
+   },
+   {
+    "title": "Sales Executive, Modern Trade",
+    "company": "Gulf Fresh Distribution",
+    "location": "Sharjah",
+    "period": "May 2016 - Dec 2019",
+    "bullets": [
+     "Handled 25 supermarket accounts, achieving 104 percent of annual targets in three years.",
+     "Led monthly promotion planning meetings with buyers, increasing promotional sales share by 8 points.",
+     "Resolved supply shortfalls with logistics, bringing on-time in-full delivery from 88 to 95 percent."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BBA International Business",
+    "school": "American University of Sharjah",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Certified Key Account Manager, Strategic Account Management Association, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Territory Manager",
+  "name": "Vusi Ndlovu",
+  "location": "Durban, South Africa",
+  "email": "vusi.ndlovu@example.com",
+  "phone": "+27 83 555 0152",
+  "links": [],
+  "headline": "Territory Manager - Agricultural Inputs, KwaZulu-Natal",
+  "summary": "Territory manager serving 220 commercial and emerging farmers across KwaZulu-Natal for a seed and crop-protection company. Raised territory sales 24 percent to R38 million by combining field trials with farmer training days.",
+  "skills": [
+   "Territory Sales: Farm visits, demo plots, seasonal planning, dealer management, credit assessment",
+   "Agronomy Basics: Seed varieties, crop protection programmes, soil sampling, yield trials",
+   "Tools: Salesforce Mobile, Google Maps route planning, Excel, WhatsApp groups"
+  ],
+  "experience": [
+   {
+    "title": "Territory Manager, KwaZulu-Natal",
+    "company": "Umgeni Agri Inputs (Pty) Ltd",
+    "location": "Durban",
+    "period": "Oct 2019 - Present",
+    "bullets": [
+     "Cover 220 farms across a 300 km radius, growing territory sales 24 percent to R38 million.",
+     "Ran 15 demonstration plots per season that converted 40 trial growers into repeat seed customers.",
+     "Managed seven rural agro-dealers, tightening stock levels so that stock-outs fell by half during planting season.",
+     "Hosted 20 farmer training days on pest scouting with extension officers, reaching about 900 growers."
+    ]
+   },
+   {
+    "title": "Sales Representative",
+    "company": "Midlands Crop Care",
+    "location": "Pietermaritzburg",
+    "period": "Feb 2016 - Sep 2019",
+    "bullets": [
+     "Sold herbicides and fungicides to 90 farms, achieving 108 percent of target in the final two seasons.",
+     "Collected R4.2 million of overdue accounts by agreeing harvest-linked payment plans with 30 farmers.",
+     "Recorded field visits and trial results in a shared database for the agronomy team."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Agriculture (Crop Science)",
+    "school": "University of KwaZulu-Natal",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "Pesticide Applicator Licence, Department of Agriculture, 2017"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Sales Engineer",
+  "name": "Ulises Barrera",
+  "location": "Monterrey, Mexico",
+  "email": "ulises.barrera@example.com",
+  "phone": "+52 81 5550 0129",
+  "links": [
+   "linkedin.com/in/ulisesbarrera"
+  ],
+  "headline": "Sales Engineer - Industrial Pumps and Fluid Systems",
+  "summary": "Sales engineer who sizes and specifies pumping systems for water treatment and food plants. Won a USD 2.4 million wastewater project by proving a 17 percent lifecycle energy saving to the client's engineers.",
+  "skills": [
+   "Technical Sales: Pump sizing, hydraulic calculations, NPSH checks, system curve analysis, lifecycle cost modelling",
+   "Standards: ISO 9906, API 610 basics, NSF/ANSI 61, ATEX awareness",
+   "Tools: Selectcon pump selection, AutoCAD, SAP CRM, Excel"
+  ],
+  "experience": [
+   {
+    "title": "Sales Engineer",
+    "company": "Hidroflujo Industrial SA de CV",
+    "location": "Monterrey",
+    "period": "Aug 2020 - Present",
+    "bullets": [
+     "Specify centrifugal and dosing pumps for 30 projects a year, with a 35 percent quote-to-order conversion rate.",
+     "Won a USD 2.4 million wastewater plant order by showing a 17 percent lifecycle energy saving with variable-speed drives.",
+     "Ran site surveys and flow tests at 12 plants to size replacements that cut unplanned downtime by 22 percent.",
+     "Trained distributor staff on selection software and installation checks across three northern states."
+    ]
+   },
+   {
+    "title": "Application Engineer",
+    "company": "Norte Fluid Controls",
+    "location": "Saltillo",
+    "period": "Jun 2017 - Jul 2020",
+    "bullets": [
+     "Prepared technical offers and P&ID mark-ups for 150 quotes, with a turnaround of two working days.",
+     "Resolved cavitation problems at two food processing plants by redesigning suction lines.",
+     "Coordinated factory acceptance tests with the production team for 9 engineered skids."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Ingenieria Mecanica Electrica",
+    "school": "Tecnologico de Monterrey",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Certified Pump System Specialist, Hydraulic Institute, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Customer Success Manager",
+  "name": "Yetunde Adeyemi",
+  "location": "London, United Kingdom",
+  "email": "yetunde.adeyemi@example.com",
+  "phone": "07700 900538",
+  "links": [
+   "linkedin.com/in/yetundeadeyemicsm"
+  ],
+  "headline": "Customer Success Manager - B2B Fintech Platform",
+  "summary": "Customer success manager owning a portfolio of 35 enterprise accounts worth GBP 6.8 million in recurring revenue. Held net revenue retention at 118 percent by running adoption plans and quarterly executive reviews.",
+  "skills": [
+   "Retention: Onboarding plans, health scoring, QBRs, renewal forecasting, expansion selling",
+   "Analytics: Product usage analysis, churn risk modelling, NPS and CSAT analysis",
+   "Tools: Gainsight, Salesforce, Zendesk, Looker, Mixpanel"
+  ],
+  "experience": [
+   {
+    "title": "Customer Success Manager",
+    "company": "Ledgerline Payments Ltd",
+    "location": "London",
+    "period": "Sep 2021 - Present",
+    "bullets": [
+     "Own 35 enterprise accounts with GBP 6.8 million recurring revenue, sustaining 118 percent net revenue retention.",
+     "Built Gainsight health scores from usage data, which flagged six at-risk accounts that were later saved from churn.",
+     "Led quarterly business reviews with finance directors, converting 9 accounts into expansion deals worth GBP 740,000.",
+     "Cut onboarding time from 45 to 28 days by creating a standard integration checklist with the support team."
+    ]
+   },
+   {
+    "title": "Customer Support Lead",
+    "company": "Thames Cloud Accounting",
+    "location": "London",
+    "period": "Jan 2018 - Aug 2021",
+    "bullets": [
+     "Managed a six-person support team handling 1,500 tickets a month with a CSAT score of 94 percent.",
+     "Documented 80 knowledge base articles that deflected roughly 18 percent of incoming tickets.",
+     "Escalated product bugs to engineering with clear reproduction steps, shortening fix times by a third."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Business Information Systems",
+    "school": "University of Westminster",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Gainsight Certified Customer Success Professional, 2022"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Sales Coordinator",
+  "name": "Xiomara Vega",
+  "location": "Bogota, Colombia",
+  "email": "xiomara.vega@example.com",
+  "phone": "+57 310 555 0165",
+  "links": [],
+  "headline": "Sales Coordinator - Order Processing and Sales Support",
+  "summary": "Sales coordinator supporting a team of eight sales executives at a building materials distributor. Cut quote turnaround from 48 hours to 6 hours by templating price lists and standardising approval steps.",
+  "skills": [
+   "Sales Support: Quote preparation, order entry, delivery scheduling, price list maintenance, customer follow-up",
+   "Reporting: Weekly sales reports, backorder tracking, commission statements",
+   "Tools: SAP Business One, Excel (VLOOKUP, pivot tables), HubSpot, Outlook"
+  ],
+  "experience": [
+   {
+    "title": "Sales Coordinator",
+    "company": "Cordillera Materiales de Construccion",
+    "location": "Bogota",
+    "period": "Feb 2022 - Present",
+    "bullets": [
+     "Support eight sales executives by preparing about 60 quotes a week from standardised price templates.",
+     "Cut quote turnaround from 48 to 6 hours by streamlining discount approvals with the sales manager.",
+     "Track 150 open orders and coordinate with warehouse staff so 97 percent ship on the promised date.",
+     "Compile weekly sales reports and commission statements, finding a 1.4 million peso calculation error in one quarter."
+    ]
+   },
+   {
+    "title": "Sales Support Intern",
+    "company": "Andes Ceramicas Ltda",
+    "location": "Bogota",
+    "period": "Jul 2021 - Jan 2022",
+    "bullets": [
+     "Entered customer orders into SAP daily and checked pricing against signed contracts before release to the warehouse.",
+     "Updated the CRM with contact changes for 400 client records, improving email deliverability."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Technologist in Business Administration",
+    "school": "Universidad Nacional Abierta",
+    "year": "2021"
+   }
+  ],
+  "certifications": [],
+  "sections": [
+   "summary",
+   "education",
+   "experience",
+   "skills"
+  ],
+  "template": "classic"
+ }
+]

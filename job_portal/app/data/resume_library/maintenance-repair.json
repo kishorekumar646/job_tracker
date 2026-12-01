@@ -1,0 +1,598 @@
+[
+ {
+  "role": "Maintenance Technician",
+  "name": "Sam Rutherford",
+  "location": "Birmingham, UK",
+  "email": "sam.rutherford@example.com",
+  "phone": "07700 900631",
+  "links": [],
+  "headline": "Maintenance Technician - Food Manufacturing",
+  "summary": "Multi-skilled maintenance technician keeping high-speed packaging lines running in a 24-hour food plant. Cut unplanned downtime by 22% through a lubrication and belt-change PM programme.",
+  "skills": [
+   "Mechanical: gearboxes, conveyors, pneumatics, bearings, alignment, lubrication routes",
+   "Electrical: motor starters, sensors, VFD fault finding, 3-phase isolation",
+   "Systems: SAP PM work orders, CMMS PM scheduling, LOTO, BRC site standards"
+  ],
+  "experience": [
+   {
+    "title": "Maintenance Technician",
+    "company": "Midlands Fresh Foods",
+    "location": "Birmingham",
+    "period": "Apr 2020 - Present",
+    "bullets": [
+     "Maintained eight packaging lines on rotating shifts, reducing unplanned downtime by 22% after introducing a lubrication and belt-change PM routine.",
+     "Diagnosed VFD and sensor faults using multimeter and PLC input checks, restoring lines in an average of 25 minutes.",
+     "Closed around 40 SAP work orders a month, recording parts used and root cause so repeat faults fell by 15%.",
+     "Applied lockout tagout and hygiene-safe repair practice to maintain BRC audit compliance with no maintenance non-conformances."
+    ]
+   },
+   {
+    "title": "Maintenance Apprentice",
+    "company": "Severn Plastics Moulding",
+    "location": "Telford",
+    "period": "Sep 2016 - Mar 2020",
+    "bullets": [
+     "Completed a four-year apprenticeship servicing injection moulding machines, chillers and hydraulic systems.",
+     "Fabricated guards and brackets in the workshop, saving the plant outsourcing costs of about 3,000 pounds a year."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Level 3 Diploma in Engineering Maintenance",
+    "school": "Birmingham Metropolitan College",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "City and Guilds 2365 Electrical Installation Level 2, 2019",
+   "IPAF Mobile Elevated Work Platform, 2021"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "skills",
+   "experience",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "HVAC Technician",
+  "name": "Tendai Moyo",
+  "location": "Harare, Zimbabwe",
+  "email": "tendai.moyo@example.com",
+  "phone": "+263 77 555 0118",
+  "links": [],
+  "headline": "HVAC Technician - Commercial Refrigeration and Air Conditioning",
+  "summary": "Refrigeration and air conditioning technician servicing supermarket cold rooms and office chillers. Improved a 12-store chain's cold chain reliability, cutting emergency call-outs by 30% in one year.",
+  "skills": [
+   "Systems: split and VRF air conditioning, chillers, cold rooms, display cabinets",
+   "Refrigerant handling: leak testing, brazing, vacuum and charge, recovery, R410A and R404A",
+   "Diagnostics: manifold gauges, superheat and subcooling, clamp meters, BMS alarm response"
+  ],
+  "experience": [
+   {
+    "title": "Senior HVAC Technician",
+    "company": "Zambezi Cooling Services",
+    "location": "Harare",
+    "period": "Feb 2019 - Present",
+    "bullets": [
+     "Serviced refrigeration plant in 12 supermarkets, cutting emergency call-outs by 30% through scheduled coil cleaning and fan motor replacement.",
+     "Located and repaired refrigerant leaks using electronic detectors and nitrogen pressure tests, reducing top-ups by 40% across contracted sites.",
+     "Commissioned 18 split and VRF installations, verifying airflow, drain falls and electrical protection before handover.",
+     "Trained four junior technicians on safe refrigerant recovery and brazing technique under supervision."
+    ]
+   },
+   {
+    "title": "HVAC Technician",
+    "company": "Highveld Air Systems",
+    "location": "Harare",
+    "period": "Jan 2015 - Jan 2019",
+    "bullets": [
+     "Installed ducted air conditioning for offices and clinics, balancing airflow to within design tolerance.",
+     "Responded to breakdowns on cold rooms, diagnosing compressor and thermostat faults the same day."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "National Certificate in Refrigeration and Air Conditioning",
+    "school": "Harare Polytechnic",
+    "year": "2014"
+   }
+  ],
+  "certifications": [
+   "Refrigerant Handling Certificate, National Ozone Unit, 2018",
+   "Trade Test Grade 1 Refrigeration Mechanic, 2016"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Electrician",
+  "name": "Stuart Mackenzie",
+  "location": "Glasgow, UK",
+  "email": "stuart.mackenzie@example.com",
+  "phone": "07700 900745",
+  "links": [],
+  "headline": "Approved Electrician - Domestic and Commercial",
+  "summary": "Qualified electrician completing rewires, consumer unit upgrades and commercial fit-out circuits to BS 7671. Delivered 140 EICRs last year with a repeat-visit rate under 3%.",
+  "skills": [
+   "Installation: rewires, consumer units, lighting circuits, EV charge points, fire alarm basics",
+   "Testing: insulation resistance, earth fault loop impedance, RCD, EICR, Minor Works certificates",
+   "Standards: BS 7671 18th Edition Amendment 2, Part P, safe isolation"
+  ],
+  "experience": [
+   {
+    "title": "Electrician",
+    "company": "Clyde Electrical Contractors",
+    "location": "Glasgow",
+    "period": "Jun 2018 - Present",
+    "bullets": [
+     "Completed 140 EICRs and 35 full rewires a year, with a repeat-visit rate below 3% from tested and documented work.",
+     "Installed 60 domestic EV charge points, assessing supply capacity and earthing arrangement before each fitting.",
+     "Replaced consumer units with RCBOs and carried out full test sequences, issuing compliant certificates the same day.",
+     "Supervised two apprentices on shop fit-out sites, checking containment and cable routes against drawings."
+    ]
+   },
+   {
+    "title": "Apprentice Electrician",
+    "company": "Strathmore Building Services",
+    "location": "Paisley",
+    "period": "Aug 2014 - May 2018",
+    "bullets": [
+     "Completed an SJIB apprenticeship across housing, commercial and school projects and passed the final AM2 assessment first time at the national centre.",
+     "Terminated and labelled distribution boards for 12 new build properties under supervision."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "SVQ Level 3 Electrotechnical Services",
+    "school": "City of Glasgow College",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "18th Edition Wiring Regulations (BS 7671:2018+A2:2022), City and Guilds, 2022",
+   "Inspection and Testing 2391-52, 2020",
+   "ECS Gold Card, JIB, 2018"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Plumber",
+  "name": "Tyrone Jenkins",
+  "location": "Houston, TX",
+  "email": "tyrone.jenkins@example.com",
+  "phone": "713-555-0164",
+  "links": [],
+  "headline": "Journeyman Plumber - Residential Service and Repair",
+  "summary": "Journeyman plumber handling emergency leaks, water heater replacements and repipes for homeowners. Maintained a 4.9 star customer rating over 1,100 service calls.",
+  "skills": [
+   "Systems: water heaters, repiping in PEX and copper, drain and sewer lines, gas piping, sump pumps",
+   "Diagnostics: camera inspection, pressure testing, leak detection, hydro-jetting",
+   "Compliance: Texas plumbing code, permit and inspection process, backflow prevention"
+  ],
+  "experience": [
+   {
+    "title": "Journeyman Plumber",
+    "company": "Bayou City Plumbing",
+    "location": "Houston",
+    "period": "Mar 2019 - Present",
+    "bullets": [
+     "Completed over 1,100 service calls with a 4.9 star average, resolving about 85% on the first visit through well-stocked van inventory.",
+     "Replaced 220 tank and tankless water heaters, upgrading gas lines and venting to code and passing inspections first time.",
+     "Repiped 30 homes in PEX, planning manifold layouts that cut install time by a day against copper.",
+     "Used drain camera and hydro-jetting to clear root intrusion, avoiding excavation on 60% of sewer jobs."
+    ]
+   },
+   {
+    "title": "Apprentice Plumber",
+    "company": "Gulf Coast Mechanical",
+    "location": "Pasadena, TX",
+    "period": "Aug 2015 - Feb 2019",
+    "bullets": [
+     "Logged 8,000 apprenticeship hours on new construction rough-ins, topouts and final fixture installs.",
+     "Assisted on backflow preventer testing for commercial accounts and recorded test results for 40 devices in the annual compliance reports for property managers."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Plumbing Apprenticeship Programme",
+    "school": "Greater Houston Pipe Trades Training Centre",
+    "year": "2019"
+   }
+  ],
+  "certifications": [
+   "Texas Journeyman Plumber License, TSBPE, 2019",
+   "Backflow Prevention Assembly Tester, 2021"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Automotive Mechanic",
+  "name": "Suresh Naidu",
+  "location": "Durban, South Africa",
+  "email": "suresh.naidu@example.com",
+  "phone": "+27 71 555 0173",
+  "links": [],
+  "headline": "Automotive Mechanic - Light Vehicles and Diagnostics",
+  "summary": "Red Seal-equivalent qualified mechanic diagnosing engine, brake and electronics faults on passenger and light commercial vehicles. Raised workshop first-time fix rate from 78% to 91% in two years.",
+  "skills": [
+   "Diagnostics: OBD-II scan tools, oscilloscope basics, fuel trims, CAN bus faults, compression tests",
+   "Repairs: brakes, suspension, clutch, timing belts, cooling systems, air conditioning regas",
+   "Workshop: service schedules, job cards, warranty documentation"
+  ],
+  "experience": [
+   {
+    "title": "Senior Mechanic",
+    "company": "Umhlanga Motor Works",
+    "location": "Durban",
+    "period": "Jan 2018 - Present",
+    "bullets": [
+     "Raised first-time fix rate from 78% to 91% by following structured diagnostic trees before replacing parts.",
+     "Repaired around 25 vehicles a week, completing timing belt and clutch jobs within quoted hours at 95% of customers.",
+     "Diagnosed intermittent CAN bus and sensor faults with scan data and an oscilloscope, avoiding unnecessary ECU replacements worth R40,000.",
+     "Coached two apprentices on brake inspection and torque specifications for the workshop checklist."
+    ]
+   },
+   {
+    "title": "Motor Mechanic",
+    "company": "Berea Tyre and Auto",
+    "location": "Durban",
+    "period": "Feb 2013 - Dec 2017",
+    "bullets": [
+     "Serviced and repaired light commercial vans for delivery fleets, keeping 40 vehicles roadworthy.",
+     "Performed pre-test inspections and corrected defects before roadworthy certification on around 15 vehicles a month, with a 100% first-time pass rate at the testing station."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "N3 Engineering Studies (Motor Trade)",
+    "school": "Coastal TVET College",
+    "year": "2012"
+   }
+  ],
+  "certifications": [
+   "Trade Test Motor Mechanic (Red Seal), MERSETA, 2016",
+   "Air Conditioning Regas Handling Certificate, 2019"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Facilities Manager",
+  "name": "Todd Kowalczyk",
+  "location": "Chicago, IL",
+  "email": "todd.kowalczyk@example.com",
+  "phone": "312-555-0127",
+  "links": [
+   "linkedin.com/in/toddkowalczyk-fm"
+  ],
+  "headline": "Facilities Manager - Commercial Office Portfolio",
+  "summary": "Facilities manager overseeing 1.2 million square feet of Class A office space and a team of 22. Delivered 11% operating cost savings through energy retrofits and vendor consolidation.",
+  "skills": [
+   "Operations: preventive maintenance programmes, space planning, vendor and SLA management, capital projects",
+   "Building systems: HVAC, BMS controls, fire and life safety, elevators, energy management",
+   "Tools: Maximo, Yardi, Excel budgeting, IFMA FM frameworks, OSHA compliance"
+  ],
+  "experience": [
+   {
+    "title": "Facilities Manager",
+    "company": "Lakeshore Property Group",
+    "location": "Chicago",
+    "period": "Jan 2019 - Present",
+    "bullets": [
+     "Managed operations for 1.2 million square feet across four towers and a team of 22, hitting a 98% tenant request closure within SLA.",
+     "Led LED and BMS retrofit projects that reduced energy use by 18% and delivered 11% operating cost savings.",
+     "Consolidated eleven service contracts into five, negotiating terms that saved 640,000 dollars a year.",
+     "Directed an annual 4.5 million dollar capital plan, delivering chiller replacement on schedule with no tenant disruption."
+    ]
+   },
+   {
+    "title": "Assistant Facilities Manager",
+    "company": "Prairie Commercial Realty",
+    "location": "Chicago",
+    "period": "Mar 2014 - Dec 2018",
+    "bullets": [
+     "Coordinated PM schedules and life safety inspections across three buildings, closing all fire marshal findings in 30 days.",
+     "Managed a 2.1 million dollar operating budget and monthly variance reports for ownership."
+    ]
+   },
+   {
+    "title": "Building Engineer",
+    "company": "Prairie Commercial Realty",
+    "location": "Chicago",
+    "period": "Jun 2010 - Feb 2014",
+    "bullets": [
+     "Operated and maintained boilers, chillers and air handlers on a rotating shift."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BS Facilities Management",
+    "school": "Purdue University",
+    "year": "2010"
+   }
+  ],
+  "certifications": [
+   "Certified Facility Manager (CFM), IFMA, 2018",
+   "OSHA 30-Hour General Industry, 2017"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Maintenance Supervisor",
+  "name": "Samir Haddad",
+  "location": "Dubai, UAE",
+  "email": "samir.haddad@example.com",
+  "phone": "+971 50 555 0139",
+  "links": [
+   "linkedin.com/in/samirhaddad-maint"
+  ],
+  "headline": "Maintenance Supervisor - Hospitality and Residential Towers",
+  "summary": "Maintenance supervisor leading 18 technicians across a five-star hotel and residential complex. Lifted planned maintenance compliance from 71% to 96% and reduced guest-room out-of-order days by 40%.",
+  "skills": [
+   "Team leadership: shift rosters, job allocation, contractor supervision, technician training",
+   "Systems: chillers, pumps, MEP, swimming pool plant, fire pumps, standby generators",
+   "Controls: CMMS planning, permit to work, spare parts min-max levels, KPI reporting"
+  ],
+  "experience": [
+   {
+    "title": "Maintenance Supervisor",
+    "company": "Marina Crescent Hotel and Residences",
+    "location": "Dubai",
+    "period": "May 2018 - Present",
+    "bullets": [
+     "Led 18 technicians across three shifts and raised planned maintenance compliance from 71% to 96% within 14 months.",
+     "Reduced guest-room out-of-order days by 40% by prioritising work orders and keeping critical spares for fan coils and locks.",
+     "Introduced permit to work for hot work and confined spaces, achieving zero lost-time incidents over three years.",
+     "Controlled a 1.1 million dirham annual spares and contractor budget, finishing 6% under plan."
+    ]
+   },
+   {
+    "title": "Senior Maintenance Technician",
+    "company": "Gulf Pearl Hospitality",
+    "location": "Abu Dhabi",
+    "period": "Jan 2012 - Apr 2018",
+    "bullets": [
+     "Maintained chillers, pumps and building electrical systems for a 300-room hotel with 24-hour response.",
+     "Trained eight junior staff on preventive maintenance routines and safe isolation and signed off their competency records ahead of the hotel's annual safety audit."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Diploma in Mechanical Engineering Technology",
+    "school": "Abu Dhabi Polytechnic",
+    "year": "2011"
+   }
+  ],
+  "certifications": [
+   "NEBOSH International General Certificate, 2019",
+   "Certified Maintenance Manager, SMRP, 2021"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "certifications",
+   "skills",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Appliance Repair Technician",
+  "name": "Tobias Lindqvist",
+  "location": "Seattle, WA",
+  "email": "tobias.lindqvist@example.com",
+  "phone": "206-555-0155",
+  "links": [],
+  "headline": "Appliance Repair Technician - Major Home Appliances",
+  "summary": "Appliance technician repairing washers, dryers, refrigerators and ovens in customers' homes. Achieved an 88% same-visit completion rate and 4.8 star reviews across 900 service visits.",
+  "skills": [
+   "Appliances: front and top load washers, gas and electric dryers, refrigerators, dishwashers, ranges",
+   "Diagnostics: error code tracing, sealed system basics, control boards, igniters, multimeter testing",
+   "Service: parts ordering, warranty claims, customer explanation, route planning"
+  ],
+  "experience": [
+   {
+    "title": "Appliance Repair Technician",
+    "company": "Puget Sound Appliance Care",
+    "location": "Seattle",
+    "period": "Aug 2019 - Present",
+    "bullets": [
+     "Completed 900 service visits with 4.8 star reviews and an 88% same-visit completion rate by stocking common parts for popular brands.",
+     "Diagnosed control board and door lock failures on washers using error codes and meter testing, avoiding unneeded board swaps.",
+     "Repaired refrigerator ice makers, defrost systems and evaporator fans, saving customers an average 600 dollars versus replacement.",
+     "Submitted accurate warranty claims for manufacturer partners with a 97% first-pass approval rate."
+    ]
+   },
+   {
+    "title": "Parts Counter and Bench Technician",
+    "company": "Evergreen Appliance Parts",
+    "location": "Tacoma, WA",
+    "period": "Mar 2016 - Jul 2019",
+    "bullets": [
+     "Identified parts from model numbers for 30 callers a day and tested returned boards on the bench.",
+     "Trained in gas appliance safety and carried out igniter and thermocouple replacements on bench units."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Certificate in Appliance Service Technology",
+    "school": "Bates Technical College",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "EPA Section 608 Universal, 2016",
+   "NASTeC Certified Appliance Technician, 2020"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Boilermaker",
+  "name": "Stanley Okafor",
+  "location": "Calgary, Canada",
+  "email": "stanley.okafor@example.com",
+  "phone": "403-555-0182",
+  "links": [],
+  "headline": "Red Seal Boilermaker - Industrial Shutdowns",
+  "summary": "Red Seal boilermaker with nine years on refinery and power plant shutdowns, specialising in pressure vessel repair and tube replacement. Completed 60-day turnarounds with zero lost-time incidents across four campaigns.",
+  "skills": [
+   "Fabrication: layout, fitting, rigging, welding support, tube replacement, tube bundle pulling",
+   "Pressure equipment: heat exchangers, boilers, vessels, expansion joints, refractory",
+   "Safety and QC: confined space entry, hot work permits, NDT coordination, ASME Section VIII and I"
+  ],
+  "experience": [
+   {
+    "title": "Journeyman Boilermaker",
+    "company": "Prairie Industrial Services",
+    "location": "Calgary",
+    "period": "Mar 2018 - Present",
+    "bullets": [
+     "Worked four refinery turnarounds of 60 days, contributing to zero lost-time incidents across 120,000 crew hours.",
+     "Fitted and aligned 18 heat exchanger bundles for pulling and replacement, achieving hydrotest passes on first attempt.",
+     "Replaced 300 boiler tubes during a power plant outage, coordinating with welders and NDT inspectors on weld prep and fit-up.",
+     "Planned heavy lifts of vessel components up to 35 tonnes using rigging plans signed off by the engineer."
+    ]
+   },
+   {
+    "title": "Boilermaker Apprentice",
+    "company": "Athabasca Boiler and Tank",
+    "location": "Edmonton",
+    "period": "Jan 2014 - Feb 2018",
+    "bullets": [
+     "Completed 5,400 hours and four levels of technical training, fabricating tanks and stacks in the shop.",
+     "Assisted with internal inspections and cleaning of fired heaters under confined space procedures."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Boilermaker Apprenticeship Technical Training",
+    "school": "Southern Alberta Institute of Technology",
+    "year": "2018"
+   }
+  ],
+  "certifications": [
+   "Red Seal Boilermaker, Alberta Apprenticeship, 2018",
+   "Confined Space Entry and Rescue, 2022",
+   "CSTS Construction Safety Training System, 2020"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "experience",
+   "skills",
+   "education"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Millwright",
+  "name": "Trevor Pascoe",
+  "location": "Newcastle, Australia",
+  "email": "trevor.pascoe@example.com",
+  "phone": "0412 555 019",
+  "links": [],
+  "headline": "Millwright - Heavy Industrial Plant",
+  "summary": "Qualified millwright maintaining conveyors, crushers and gearboxes on a coal export terminal. Increased mean time between failures on the main stacker by 30% through laser alignment and condition monitoring.",
+  "skills": [
+   "Mechanical: precision alignment, gearboxes, bearings, couplings, hydraulics, pump rebuilds",
+   "Condition monitoring: vibration analysis, thermography, oil sampling, laser shaft alignment",
+   "Safety: isolations, confined space, rigging and lifting, permit systems, AS 4024"
+  ],
+  "experience": [
+   {
+    "title": "Millwright",
+    "company": "Hunter Port Terminal Services",
+    "location": "Newcastle",
+    "period": "Jul 2017 - Present",
+    "bullets": [
+     "Raised mean time between failures on the main stacker by 30% using laser shaft alignment and vibration analysis on drive trains.",
+     "Rebuilt and replaced 25 gearboxes and fluid couplings during planned shutdowns, finishing each within the allotted window.",
+     "Responded to breakdown calls on 14 kilometres of conveyor, restoring flow in an average of 90 minutes.",
+     "Led oil sampling and thermography rounds that identified eight failing bearings before they caused unplanned stops."
+    ]
+   },
+   {
+    "title": "Apprentice Millwright",
+    "company": "Lake Macquarie Mining Supplies",
+    "location": "Wallsend",
+    "period": "Jan 2012 - Jun 2017",
+    "bullets": [
+     "Completed a Certificate III in Mechanical Maintenance, rebuilding pumps and conveyor idlers in the workshop.",
+     "Assisted with crusher liner changes and rigging on scheduled outages while completing the tickets and logbook records needed for the trade qualification."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Certificate III in Engineering - Mechanical Trade (Fitter)",
+    "school": "Hunter TAFE",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Millwright Trade Qualification, NSW, 2017",
+   "Dogging and Rigging Licence, SafeWork NSW, 2015",
+   "Vibration Analysis Category I, 2021"
+  ],
+  "sections": [
+   "summary",
+   "certifications",
+   "skills",
+   "experience",
+   "education"
+  ],
+  "template": "compact"
+ }
+]

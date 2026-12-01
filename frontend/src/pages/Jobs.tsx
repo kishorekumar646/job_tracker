@@ -1,10 +1,11 @@
 // Author: Kishore Kumar
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { Building2, CheckCircle2, ExternalLink, MapPin, Plus, RefreshCw, Search, Trash2, Wallet, Wand2 } from 'lucide-react'
-import { applicationsApi, jobsApi, type JobFilters } from '../api'
+import { ArrowRight, Bookmark, Building2, CheckCircle2, ExternalLink, FileText, MapPin, Plus, RefreshCw, Search, Sparkles, Trash2, Wallet, Wand2 } from 'lucide-react'
+import { applicationsApi, jobsApi, toolsApi, type JobFilters } from '../api'
+import { useSettingsStore } from '../store/settingsStore'
 import { errorMessage } from '../api/client'
-import { EmptyState, Field, FilterBar, FilterChips, FilterField, JOB_TYPE_LABEL, MatchBadge, Modal, PageHeader, PageLoader, PlatformLogo, salary, Spinner, TagInput, timeAgo } from '../components/ui'
+import { EmptyState, Field, FilterBar, FilterChips, FilterField, JOB_TYPE_LABEL, MatchBadge, Modal, PageLoader, PlatformLogo, salary, Spinner, TagInput, timeAgo } from '../components/ui'
 import { toast } from '../store/toastStore'
 import type { Job, JobSource, JobType } from '../types'
 import { useDataRefresh } from '../hooks/useDataRefresh'
@@ -17,6 +18,10 @@ export default function Jobs() {
   const [more, setMore] = useState(false)
   const [loadingMore, setLoadingMore] = useState(false)
   const [refreshing, setRefreshing] = useState(false)
+  const { openSettings } = useSettingsStore()
+  const [query, setQuery] = useState('')
+  const [resumeName, setResumeName] = useState<string | null>(null)
+  const [saving, setSaving] = useState<number | null>(null)
   const [search, setSearch] = useState('')
   const [location, setLocation] = useState('')
   const [source, setSource] = useState('')
@@ -27,6 +32,7 @@ export default function Jobs() {
   const [syncing, setSyncing] = useState(false)
   const [reload, setReload] = useState(0)
   const revision = useDataRefresh()
+  useEffect(() => { toolsApi.resume().then((r) => setResumeName(r.text ? r.filename ?? 'Uploaded resume' : null)).catch(() => undefined) }, [])
   const loadedPages = useRef(1)
   const generation = useRef(0)
 
@@ -97,6 +103,19 @@ export default function Jobs() {
     }
   }
 
+  const save = async (j: Job) => {
+    setSaving(j.id)
+    try {
+      await applicationsApi.create({ job_id: j.id, status: 'to_apply' })
+      setJobs((l) => l?.map((x) => (x.id === j.id ? { ...x, applied: true } : x)) ?? l)
+      toast.success('Saved to My Jobs.')
+    } catch (e) {
+      toast.error(errorMessage(e))
+    } finally {
+      setSaving(null)
+    }
+  }
+
   const remove = async (j: Job) => {
     try {
       await jobsApi.remove(j.id)
@@ -107,11 +126,49 @@ export default function Jobs() {
     }
   }
 
+  const runQuery = (e?: FormEvent) => {
+    e?.preventDefault()
+    // "python developer in Bangalore" -> search "python developer", location "Bangalore"
+    const m = query.trim().match(/^(.*?)\s+(?:in|near|around|at)\s+(.+)$/i)
+    setSearch((m ? m[1] : query).replace(/\b(jobs?|roles?|positions?|openings?)\b/gi, '').replace(/\s+/g, ' ').trim())
+    setLocation(m ? m[2].trim() : '')
+    document.getElementById('job-results')?.scrollIntoView({ behavior: 'smooth' })
+  }
+  const suggestions = ['product manager jobs in Bangalore', 'data analyst roles in Mumbai', 'frontend engineer contract openings', 'software developer jobs in Hyderabad', 'UX designer positions', 'project manager roles in Pune', 'marketing specialist jobs', 'customer success roles']
+
   return (
     <>
-      <PageHeader title="Find jobs" subtitle="Ranked by how well each job matches your resume and preferences." action={<div className="flex flex-wrap gap-2"><button className="btn-secondary" onClick={refreshFeed} disabled={syncing}><RefreshCw className={`h-4 w-4 ${syncing ? 'animate-spin' : ''}`} />Fetch live jobs</button><button className="btn-primary" onClick={() => setAdding(true)}><Plus className="h-4 w-4" />Add job</button></div>} />
+      <section className="mx-auto max-w-4xl pt-2 text-center" data-guide="page-header">
+        <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gray-400">AI Job Search <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 text-[10px] text-amber-300"><Sparkles className="h-3 w-3" />Beta</span></p>
+        <h1 className="page-title mt-3 sm:!text-5xl">Describe your ideal role.<br />We will find it from:</h1>
+        <ul className="mt-6 flex flex-wrap items-center justify-center gap-2.5" aria-label="Job sources">
+          {SOURCES.filter((x) => x !== 'manual').map((x) => <li key={x} className="inline-flex items-center gap-2 rounded-full border border-gray-800 bg-gray-900 px-4 py-2 text-sm font-semibold capitalize text-gray-200 shadow-sm"><PlatformLogo platform={x} size="h-6 w-6 text-[10px]" />{x}</li>)}
+          <li className="rounded-full bg-brand-300 px-4 py-2 text-sm font-semibold text-gray-950">+ your own jobs</li>
+        </ul>
+        <form onSubmit={runQuery} className="mx-auto mt-8 rounded-3xl border border-gray-800 bg-gray-900 p-3 text-left shadow-card">
+          <div className="flex items-center gap-3 rounded-2xl bg-gray-950 px-4 py-3">
+            <Search className="h-5 w-5 shrink-0 text-gray-500" />
+            <input className="min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-gray-500" placeholder="e.g. Python developer in Bangalore" aria-label="Describe your ideal role" value={query} onChange={(e) => setQuery(e.target.value)} />
+          </div>
+          <div className="mt-2 flex flex-wrap items-center gap-3 rounded-2xl bg-gray-950 px-4 py-3 text-sm">
+            <FileText className="h-4 w-4 shrink-0 text-gray-500" />
+            <span className="text-[10px] font-bold uppercase tracking-widest text-gray-500">AI resume</span>
+            <span className="min-w-0 flex-1 truncate font-semibold text-gray-100">{resumeName ?? 'No resume uploaded — matches use your profile skills'}</span>
+            <button type="button" className="rounded-lg border border-gray-700 bg-gray-900 px-3 py-1 text-xs font-semibold hover:bg-gray-800" onClick={() => openSettings('profile')}>{resumeName ? 'Change' : 'Upload'}</button>
+          </div>
+          <button className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-brand-300 py-3.5 font-bold text-gray-950 transition hover:bg-brand-200">Search<ArrowRight className="h-4 w-4" /></button>
+        </form>
+        <ul className="mx-auto mt-5 flex max-w-3xl flex-wrap justify-center gap-2">
+          {suggestions.map((x) => <li key={x}><button type="button" className="rounded-full border border-gray-800 bg-gray-900/70 px-4 py-2 text-sm text-gray-300 hover:border-brand-400 hover:text-brand-300" onClick={() => { setQuery(x); const m = x.match(/^(.*?)\s+(?:in|near)\s+(.+)$/i); setSearch((m ? m[1] : x).replace(/\b(jobs?|roles?|positions?|openings?)\b/gi, '').trim()); setLocation(m ? m[2] : '') }}>{x}</button></li>)}
+        </ul>
+      </section>
 
-      <FilterBar active={!!(search || location || source || sort !== 'match' || hideApplied)} onClear={() => { setSearch(''); setLocation(''); setSource(''); setSort('match'); setHideApplied(false) }} summary={refreshing ? 'Updating jobs...' : jobs ? `${jobs.length}${more ? '+' : ''} job${jobs.length === 1 ? '' : 's'} shown` : undefined}>
+      <div id="job-results" className="mb-4 mt-10 flex flex-wrap items-center justify-between gap-3 scroll-mt-4">
+        <h2 className="text-xl font-extrabold text-gray-100">{search || location ? 'Results' : 'Top matches for you'}<span className="ml-2 text-sm font-medium text-gray-400">{refreshing ? 'Updating…' : jobs ? `${jobs.length}${more ? '+' : ''} job${jobs.length === 1 ? '' : 's'}` : ''}</span></h2>
+        <div className="flex flex-wrap gap-2"><button className="btn-secondary rounded-xl" onClick={refreshFeed} disabled={syncing}><RefreshCw className={`h-4 w-4 ${syncing ? 'animate-spin' : ''}`} />Fetch live jobs</button><button className="btn-primary rounded-xl" onClick={() => setAdding(true)}><Plus className="h-4 w-4" />Add job</button></div>
+      </div>
+
+      <FilterBar active={!!(search || location || source || sort !== 'match' || hideApplied)} onClear={() => { setSearch(''); setLocation(''); setQuery(''); setSource(''); setSort('match'); setHideApplied(false) }} summary={undefined}>
         <FilterField label="Search"><div className="relative"><Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" /><input type="search" className="input pl-9" placeholder="Title, company or skill" value={search} onChange={(e) => setSearch(e.target.value)} /></div></FilterField>
         <FilterField label="Location"><div className="relative"><MapPin className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" /><input className="input pl-9" placeholder="Location" value={location} onChange={(e) => setLocation(e.target.value)} /></div></FilterField>
         <FilterChips label="Sort" value={sort} onChange={setSort} options={[{ value: 'match', label: 'Best match' }, { value: 'recent', label: 'Most recent' }]} />
@@ -147,12 +204,15 @@ export default function Jobs() {
               </div>
               <div className="flex shrink-0 items-center gap-2 sm:flex-col sm:items-stretch">
                 {j.applied ? (
-                  <span className="btn-secondary cursor-default text-emerald-300"><CheckCircle2 className="h-4 w-4" />Applied</span>
+                  <Link to="/applications" className="btn-secondary rounded-xl text-emerald-300"><CheckCircle2 className="h-4 w-4" />In My Jobs</Link>
                 ) : (
-                  <button className="btn-primary" onClick={() => apply(j)} disabled={applying === j.id}>{applying === j.id && <Spinner />}Apply</button>
+                  <>
+                    <button className="btn-primary rounded-xl" onClick={() => apply(j)} disabled={applying === j.id || saving === j.id}>{applying === j.id && <Spinner />}Apply</button>
+                    <button className="btn-secondary rounded-xl" onClick={() => save(j)} disabled={applying === j.id || saving === j.id}>{saving === j.id ? <Spinner /> : <Bookmark className="h-4 w-4" />}Save</button>
+                  </>
                 )}
                 <div className="flex gap-2">
-                  <Link to={`/resume?job=${j.id}&title=${encodeURIComponent(j.title)}&company=${encodeURIComponent(j.company)}`} className="btn-secondary btn-sm flex-1" aria-label="Tailor resume for this job" title="Tailor resume"><Wand2 className="h-3.5 w-3.5" /></Link>
+                  <Link to={`/resume/tools?tab=tailor&job=${j.id}&title=${encodeURIComponent(j.title)}&company=${encodeURIComponent(j.company)}`} className="btn-secondary btn-sm flex-1" aria-label="Tailor resume for this job" title="Tailor resume"><Wand2 className="h-3.5 w-3.5" /></Link>
                   {j.external_link && <a href={j.external_link} target="_blank" rel="noopener noreferrer" className="btn-secondary btn-sm flex-1" aria-label="Open original posting"><ExternalLink className="h-3.5 w-3.5" /></a>}
                   {j.is_own && <button className="btn-danger btn-sm flex-1" onClick={() => remove(j)} aria-label="Delete job"><Trash2 className="h-3.5 w-3.5" /></button>}
                 </div>
@@ -168,7 +228,7 @@ export default function Jobs() {
   )
 }
 
-function AddJobModal({ open, onClose, onAdded }: { open: boolean; onClose: () => void; onAdded: (j: Job) => void }) {
+export function AddJobModal({ open, onClose, onAdded }: { open: boolean; onClose: () => void; onAdded: (j: Job) => void }) {
   const empty = { title: '', company: '', location: '', link: '', description: '', type: '' as JobType | '', remote: false }
   const [f, setF] = useState(empty)
   const [skills, setSkills] = useState<string[]>([])

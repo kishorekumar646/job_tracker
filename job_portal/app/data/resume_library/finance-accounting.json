@@ -1,0 +1,649 @@
+[
+ {
+  "role": "Accountant",
+  "name": "Uma Venkatesh",
+  "location": "Chennai, India",
+  "email": "uma.venkatesh@example.com",
+  "phone": "+91 90000 41827",
+  "links": [
+   "linkedin.com/in/umavenkatesh"
+  ],
+  "headline": "Chartered Accountant - Month-End Close and GST Compliance",
+  "summary": "Chartered accountant with six years in manufacturing finance, skilled at closing books on time and keeping GST filings clean. Cut the monthly close from 9 working days to 5 by redesigning accrual checklists.",
+  "skills": [
+   "Accounting: General ledger, accruals, fixed asset register, Ind AS reporting",
+   "Tax: GST returns, TDS reconciliation, advance tax computation",
+   "Tools: Tally Prime, SAP FICO, Excel pivot tables, Power Query"
+  ],
+  "experience": [
+   {
+    "title": "Senior Accountant",
+    "company": "Kaveri Precision Components Pvt Ltd",
+    "location": "Chennai",
+    "period": "Apr 2021 - Present",
+    "bullets": [
+     "Reduced the monthly close from 9 to 5 working days by standardising accrual templates across 4 plants and 3 cost centres.",
+     "Reconciled GST input credit against GSTR-2B each month, recovering Rs 18 lakh of previously unclaimed credit in one year.",
+     "Prepared Ind AS financial statements and audit schedules for a Rs 240 crore turnover entity with zero qualified audit remarks.",
+     "Trained two junior accountants on SAP posting rules, which lowered journal correction requests by 35 percent."
+    ]
+   },
+   {
+    "title": "Accounts Executive",
+    "company": "Sundaram and Rao Associates",
+    "location": "Chennai",
+    "period": "Jul 2018 - Mar 2021",
+    "bullets": [
+     "Maintained books for 22 small business clients, filing monthly GST and TDS returns before deadlines without a single late fee.",
+     "Prepared bank reconciliations and debtor ageing reports that helped three clients collect Rs 40 lakh of overdue receivables.",
+     "Assisted statutory auditors by compiling ledger extracts and vouching samples for 15 annual audits."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "B.Com (Accounting and Finance)",
+    "school": "Loyola College, Chennai",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Chartered Accountant, ICAI, 2018",
+   "Tally Certified Professional, 2017"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Financial Analyst",
+  "name": "Yusuf Okonkwo",
+  "location": "Lagos, Nigeria",
+  "email": "yusuf.okonkwo@example.com",
+  "phone": "+234 800 555 0143",
+  "links": [
+   "linkedin.com/in/yusufokonkwo"
+  ],
+  "headline": "Financial Analyst - FP&A and Business Partnering",
+  "summary": "FP&A analyst who builds rolling forecasts and driver-based models for a consumer goods distributor. Improved quarterly forecast accuracy from 82 to 94 percent by tying volume drivers to sales pipeline data.",
+  "skills": [
+   "Modelling: Driver-based forecasts, scenario analysis, variance bridges, sensitivity tables",
+   "Reporting: Management packs, KPI dashboards, margin analysis by SKU",
+   "Tools: Excel (XLOOKUP, Power Query), Power BI, Oracle Hyperion, SQL basics"
+  ],
+  "experience": [
+   {
+    "title": "Financial Analyst, FP&A",
+    "company": "Niger Delta Foods and Beverages",
+    "location": "Lagos",
+    "period": "Feb 2022 - Present",
+    "bullets": [
+     "Built a driver-based forecast covering 140 SKUs that lifted quarterly forecast accuracy from 82 to 94 percent.",
+     "Produced monthly variance commentary for the CFO, flagging a 3.1 percent freight cost overrun that led to a carrier renegotiation.",
+     "Automated the management pack in Power BI, saving the finance team roughly 30 hours every month-end.",
+     "Partnered with regional sales heads to model promotional ROI, shifting N120 million of spend toward higher-margin channels."
+    ]
+   },
+   {
+    "title": "Junior Analyst",
+    "company": "Apex Capital Advisory",
+    "location": "Lagos",
+    "period": "Aug 2019 - Jan 2022",
+    "bullets": [
+     "Compiled peer benchmarking for 12 mid-cap clients, covering margins, leverage and working capital days.",
+     "Maintained a DCF template reviewed by senior partners and reused on 9 valuation engagements.",
+     "Reconciled budget versus actuals for a client portfolio worth N6 billion in annual revenue."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Accounting",
+    "school": "University of Lagos",
+    "year": "2018"
+   },
+   {
+    "degree": "ACCA Qualification",
+    "school": "ACCA",
+    "year": "2021"
+   }
+  ],
+  "certifications": [
+   "ACCA Member, 2021",
+   "Financial Modeling and Valuation Analyst (FMVA), CFI, 2020"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Bookkeeper",
+  "name": "Valentina Rojas",
+  "location": "Medellin, Colombia",
+  "email": "valentina.rojas@example.com",
+  "phone": "+57 300 555 0172",
+  "links": [],
+  "headline": "Bookkeeper for Small Businesses and Freelancers",
+  "summary": "Detail-focused bookkeeper handling the full cycle for 30 small clients, from invoices to payroll journals. Brought a backlog of 14 months of unreconciled transactions up to date within eight weeks for a restaurant group.",
+  "skills": [
+   "Bookkeeping: Bank and card reconciliation, sales ledger, purchase ledger, VAT-style tax returns",
+   "Software: QuickBooks Online, Xero, Siigo, Excel",
+   "Process: Receipt capture with Dext, monthly client reporting, year-end handover packs"
+  ],
+  "experience": [
+   {
+    "title": "Freelance Bookkeeper",
+    "company": "Rojas Contable Services",
+    "location": "Medellin",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Maintain monthly books for 30 clients including cafes, design studios and a small import business.",
+     "Cleared a 14-month reconciliation backlog for a restaurant group, correcting 600 mis-coded transactions in eight weeks.",
+     "Cut client turnaround for monthly reports from 12 days to 4 by moving them onto QuickBooks bank feeds.",
+     "Prepared tax-ready ledgers that reduced accountant fees for clients by an average of 20 percent."
+    ]
+   },
+   {
+    "title": "Accounts Clerk",
+    "company": "Distribuidora Andina SAS",
+    "location": "Medellin",
+    "period": "Jan 2017 - Feb 2020",
+    "bullets": [
+     "Entered about 400 supplier invoices a month, matching purchase orders and delivery notes before payment.",
+     "Reconciled three bank accounts weekly and flagged duplicate payments totalling 9 million pesos.",
+     "Supported petty cash controls and monthly stock count adjustments for a 6-person warehouse."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Technical Diploma in Accounting",
+    "school": "SENA, Medellin",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "QuickBooks Online Certified ProAdvisor, Intuit, 2021",
+   "Xero Advisor Certification, 2022"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Accounts Payable Officer",
+  "name": "Wanjiru Kamau",
+  "location": "Nairobi, Kenya",
+  "email": "wanjiru.kamau@example.com",
+  "phone": "+254 700 555 019",
+  "links": [
+   "linkedin.com/in/wanjirukamau"
+  ],
+  "headline": "Accounts Payable Officer - Three-Way Match and Vendor Management",
+  "summary": "Accounts payable specialist processing 1,200 invoices a month for a logistics company with a perfect record of on-time supplier payments. Introduced a duplicate-invoice check that prevented KES 2.8 million of overpayments.",
+  "skills": [
+   "AP Process: Three-way matching, payment runs, vendor statement reconciliation, accrual support",
+   "Controls: Duplicate invoice detection, segregation of duties, withholding tax",
+   "Tools: SAP S/4HANA, Oracle NetSuite, Excel, Coupa invoice capture"
+  ],
+  "experience": [
+   {
+    "title": "Accounts Payable Officer",
+    "company": "Savannah Freight and Logistics Ltd",
+    "location": "Nairobi",
+    "period": "May 2020 - Present",
+    "bullets": [
+     "Process around 1,200 supplier invoices monthly using three-way match, holding exceptions below 4 percent of volume.",
+     "Built a duplicate-invoice check in Excel that stopped KES 2.8 million of overpayments in its first year.",
+     "Reconcile 60 key vendor statements monthly and resolve disputes within five working days.",
+     "Prepare weekly payment proposals and withholding tax schedules for approval by the finance manager."
+    ]
+   },
+   {
+    "title": "Accounts Assistant",
+    "company": "Rift Valley Dairy Cooperative",
+    "location": "Nakuru",
+    "period": "Sep 2017 - Apr 2020",
+    "bullets": [
+     "Captured and coded 500 invoices a month while maintaining the supplier master file for 180 farmers and vendors.",
+     "Supported the move from manual cheque payments to bank transfers, cutting payment run time by half a day.",
+     "Compiled monthly accruals and aged creditor reports for the finance manager to support cash planning."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "Bachelor of Commerce, Finance",
+    "school": "University of Nairobi",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "CPA Part II, KASNEB, 2019",
+   "SAP FI Accounts Payable Essentials, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "compact"
+ },
+ {
+  "role": "Auditor",
+  "name": "Zubair Ahmed",
+  "location": "Karachi, Pakistan",
+  "email": "zubair.ahmed@example.com",
+  "phone": "+92 300 555 0188",
+  "links": [
+   "linkedin.com/in/zubairahmedaudit"
+  ],
+  "headline": "Senior Internal Auditor - Risk-Based Audit and SOX Controls",
+  "summary": "Internal auditor with seven years across banking and manufacturing, experienced in risk-based planning and control testing. Led an audit of procure-to-pay that identified Rs 64 million in control-related leakage and drove fixes in two quarters.",
+  "skills": [
+   "Audit: Risk-based planning, walkthroughs, sampling, control testing, workpaper review",
+   "Frameworks: COSO, ISA, IIA Standards, SOX 404, ISO 31000",
+   "Tools: TeamMate+, ACL Analytics, Excel, Power BI"
+  ],
+  "experience": [
+   {
+    "title": "Senior Internal Auditor",
+    "company": "Indus Trade Bank Ltd",
+    "location": "Karachi",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Led a procure-to-pay audit covering 3,400 transactions and identified Rs 64 million of control-related leakage.",
+     "Designed an annual risk-based audit plan of 18 engagements agreed with the audit committee.",
+     "Used ACL scripts to test 100 percent of vendor payments for duplicates, cutting fieldwork time by 40 percent.",
+     "Supervised two audit associates and reviewed their workpapers against IIA documentation standards."
+    ]
+   },
+   {
+    "title": "Audit Associate",
+    "company": "Hashmi and Co. Chartered Accountants",
+    "location": "Karachi",
+    "period": "Sep 2017 - Dec 2020",
+    "bullets": [
+     "Executed external audit fieldwork on 20 clients in textiles and retail, including inventory observation and debtor confirmations.",
+     "Documented control walkthroughs and raised 140 management letter points over three audit cycles.",
+     "Tested IT general controls for four clients covering access, change management and backups."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BBA Accounting",
+    "school": "Institute of Business Administration, Karachi",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "Certified Internal Auditor (CIA), IIA, 2022",
+   "ACCA Affiliate, 2018",
+   "Certified Fraud Examiner (CFE), ACFE, 2023"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "certifications",
+   "education",
+   "achievements"
+  ],
+  "achievements": [
+   "Awarded audit team of the year in 2023 for the bank's first continuous controls monitoring pilot"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Tax Consultant",
+  "name": "Xavier Mendes",
+  "location": "Lisbon, Portugal",
+  "email": "xavier.mendes@example.com",
+  "phone": "+351 912 555 014",
+  "links": [
+   "linkedin.com/in/xaviermendestax"
+  ],
+  "headline": "Tax Consultant - Cross-Border Corporate and VAT Advisory",
+  "summary": "Tax consultant advising mid-sized exporters on corporate tax and VAT across the EU. Secured a EUR 310,000 VAT refund for a client by rebuilding its intra-community supply documentation.",
+  "skills": [
+   "Corporate Tax: Tax computations, transfer pricing documentation, deferred tax, tax provisioning",
+   "Indirect Tax: EU VAT, OSS returns, intra-community supplies, customs duty basics",
+   "Tools: CCH Axcess Tax, Excel, SAP, Alteryx"
+  ],
+  "experience": [
+   {
+    "title": "Tax Consultant",
+    "company": "Tejo Advisory Partners",
+    "location": "Lisbon",
+    "period": "Sep 2020 - Present",
+    "bullets": [
+     "Prepared corporate income tax returns and provisions for 25 clients with combined revenue above EUR 400 million.",
+     "Recovered a EUR 310,000 VAT refund after rebuilding intra-community supply evidence and responding to tax authority queries.",
+     "Drafted transfer pricing local files for six groups, meeting documentation deadlines with no penalties.",
+     "Advised on One Stop Shop VAT registration for three online retailers expanding into 8 EU markets."
+    ]
+   },
+   {
+    "title": "Tax Associate",
+    "company": "Atlantico Auditores",
+    "location": "Porto",
+    "period": "Oct 2017 - Aug 2020",
+    "bullets": [
+     "Computed quarterly tax instalments and deferred tax balances for a portfolio of 30 small and mid-sized companies.",
+     "Supported two tax inspections by assembling ledgers and reconciling reported income to tax filings.",
+     "Researched tax treaty positions for dividend and royalty payments across five jurisdictions."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MSc Taxation",
+    "school": "Nova School of Business and Economics",
+    "year": "2017"
+   }
+  ],
+  "certifications": [
+   "Portuguese Chartered Accountants Order Member, 2019",
+   "ATT Diploma in International Taxation, 2021"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications"
+  ],
+  "template": "modern"
+ },
+ {
+  "role": "Financial Controller",
+  "name": "Ugochukwu Eze",
+  "location": "Johannesburg, South Africa",
+  "email": "ugochukwu.eze@example.com",
+  "phone": "+27 82 555 0126",
+  "links": [
+   "linkedin.com/in/ugochukwueze"
+  ],
+  "headline": "Financial Controller - Mining Services Group",
+  "summary": "Financial controller leading a 14-person finance function for a mining services group with R1.9 billion annual revenue. Delivered a systems consolidation that cut statutory reporting time by 40 percent and improved cash visibility across five countries.",
+  "skills": [
+   "Leadership: Finance team management, audit committee reporting, internal controls design",
+   "Financial Management: IFRS consolidation, treasury and cash forecasting, capex governance, covenant compliance",
+   "Systems: SAP S/4HANA, BPC consolidation, Power BI, Blackline reconciliation"
+  ],
+  "experience": [
+   {
+    "title": "Financial Controller",
+    "company": "Witwater Mining Services (Pty) Ltd",
+    "location": "Johannesburg",
+    "period": "Mar 2020 - Present",
+    "bullets": [
+     "Lead a 14-person team delivering monthly IFRS reporting for operations in five countries and R1.9 billion revenue.",
+     "Consolidated five ERP instances into one SAP platform, reducing statutory reporting time by 40 percent.",
+     "Introduced a 13-week cash forecast that released R85 million of working capital through tighter payment cycles.",
+     "Presented quarterly results and control findings to the audit committee, closing 92 percent of external audit points before year-end."
+    ]
+   },
+   {
+    "title": "Finance Manager",
+    "company": "Kgalagadi Engineering Holdings",
+    "location": "Rustenburg",
+    "period": "Jan 2016 - Feb 2020",
+    "bullets": [
+     "Managed budgeting and reporting for three business units with R620 million combined revenue.",
+     "Implemented project cost tracking that exposed R14 million of unbilled work and sped up invoicing.",
+     "Coordinated annual audit with external auditors and reduced audit fees by 12 percent through better schedules."
+    ]
+   },
+   {
+    "title": "Senior Accountant",
+    "company": "Mpumalanga Coal Logistics",
+    "location": "Witbank",
+    "period": "Feb 2012 - Dec 2015",
+    "bullets": [
+     "Prepared monthly management accounts and fixed asset reconciliations for a fleet of 200 haulage vehicles.",
+     "Automated intercompany reconciliations between group entities, saving eight days of effort per quarter for the team."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BCom Accounting (Honours)",
+    "school": "University of the Witwatersrand",
+    "year": "2011"
+   }
+  ],
+  "certifications": [
+   "Chartered Accountant (SA), SAICA, 2014",
+   "Certificate in Treasury Management, 2019"
+  ],
+  "achievements": [
+   "Finalist, regional CFO Forum Finance Transformation Award 2023"
+  ],
+  "sections": [
+   "summary",
+   "achievements",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "executive"
+ },
+ {
+  "role": "Payroll Accountant",
+  "name": "Yasmin Haddad",
+  "location": "Manchester, United Kingdom",
+  "email": "yasmin.haddad@example.com",
+  "phone": "07700 900314",
+  "links": [
+   "linkedin.com/in/yasminhaddadpayroll"
+  ],
+  "headline": "Payroll Accountant - UK Multi-Site Payroll and Pensions",
+  "summary": "Payroll accountant running accurate monthly and weekly payrolls for 1,800 employees across 12 sites. Achieved 99.8 percent first-time accuracy by introducing pre-payroll variance checks and HMRC RTI controls.",
+  "skills": [
+   "Payroll: PAYE, NI, RTI submissions, auto-enrolment pensions, statutory pay, year-end P60 and P11D",
+   "Compliance: HMRC regulations, National Minimum Wage checks, GDPR for employee data",
+   "Tools: Sage 50 Payroll, ADP, Excel, Workday HCM"
+  ],
+  "experience": [
+   {
+    "title": "Payroll Accountant",
+    "company": "Pennine Care Homes Group",
+    "location": "Manchester",
+    "period": "Jun 2020 - Present",
+    "bullets": [
+     "Process monthly and weekly payrolls for 1,800 staff across 12 care homes, covering shift allowances and sleep-in pay.",
+     "Raised first-time payroll accuracy to 99.8 percent by adding pre-payroll variance reports and a two-person checking step.",
+     "Submitted RTI Full Payment Submissions to HMRC and reconciled PAYE liabilities to the ledger every month.",
+     "Led the move from Sage 50 to Workday payroll integration, completing parallel runs with no pay errors on go-live."
+    ]
+   },
+   {
+    "title": "Payroll Administrator",
+    "company": "Mersey Building Supplies Ltd",
+    "location": "Liverpool",
+    "period": "Sep 2016 - May 2020",
+    "bullets": [
+     "Ran weekly payroll for 350 staff including CIS subcontractor payments and holiday pay accruals.",
+     "Managed pension auto-enrolment assessments and contributions for 120 new joiners each year.",
+     "Prepared year-end P60s and P11Ds on time for four consecutive tax years."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BA Accounting and Finance",
+    "school": "University of Salford",
+    "year": "2016"
+   }
+  ],
+  "certifications": [
+   "CIPP Certificate in Payroll Technical Knowledge, 2018",
+   "AAT Level 4 Professional Diploma, 2017"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "certifications",
+   "education"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Credit Analyst",
+  "name": "Vikram Nambiar",
+  "location": "Mumbai, India",
+  "email": "vikram.nambiar@example.com",
+  "phone": "+91 98200 55731",
+  "links": [
+   "linkedin.com/in/vikramnambiarcredit"
+  ],
+  "headline": "Credit Analyst - Corporate and SME Lending",
+  "summary": "Credit analyst assessing SME and mid-corporate loan proposals up to Rs 50 crore for a private bank. Reduced non-performing exposure in his portfolio from 4.2 to 2.6 percent through tighter covenant monitoring and early-warning triggers.",
+  "skills": [
+   "Credit Appraisal: Cash flow analysis, DSCR, working capital assessment, covenant structuring, collateral valuation",
+   "Risk: Internal rating models, early warning signals, CIBIL and CRISIL reports, Basel III norms",
+   "Tools: Excel credit models, Finacle, Moody's RiskCalc, Power BI"
+  ],
+  "experience": [
+   {
+    "title": "Credit Analyst",
+    "company": "Konkan Mercantile Bank",
+    "location": "Mumbai",
+    "period": "Aug 2019 - Present",
+    "bullets": [
+     "Appraise 15 to 20 corporate credit proposals a quarter with limits up to Rs 50 crore, presenting to the credit committee.",
+     "Cut portfolio non-performing exposure from 4.2 to 2.6 percent by introducing quarterly covenant checks and early-warning flags.",
+     "Built an Excel cash flow model template with DSCR sensitivities adopted by the whole 9-member credit team.",
+     "Visited borrower sites and verified stock and receivables, finding inflated collateral on 3 accounts before sanction."
+    ]
+   },
+   {
+    "title": "Management Trainee, Credit",
+    "company": "Western India Finance Ltd",
+    "location": "Pune",
+    "period": "Jul 2017 - Jul 2019",
+    "bullets": [
+     "Prepared financial spreads and ratio analysis for 60 SME borrowers across auto components and textiles.",
+     "Monitored post-disbursement compliance and escalated 7 stressed accounts to the recovery committee for restructuring review.",
+     "Assisted in updating the internal rating scorecard using three years of default data."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "MBA Finance",
+    "school": "NMIMS, Mumbai",
+    "year": "2017"
+   },
+   {
+    "degree": "B.Com",
+    "school": "University of Mumbai",
+    "year": "2015"
+   }
+  ],
+  "certifications": [
+   "CFA Level II Candidate, CFA Institute, 2023",
+   "NISM Series VIII Certification, 2018"
+  ],
+  "sections": [
+   "summary",
+   "experience",
+   "skills",
+   "education",
+   "certifications"
+  ],
+  "template": "classic"
+ },
+ {
+  "role": "Investment Analyst",
+  "name": "Zainab Bello",
+  "location": "Abuja, Nigeria",
+  "email": "zainab.bello@example.com",
+  "phone": "+234 803 555 0161",
+  "links": [
+   "linkedin.com/in/zainabbelloinvest",
+   "zainabbello.example.com"
+  ],
+  "headline": "Investment Analyst - Equities and Infrastructure",
+  "summary": "Equity research analyst covering West African banks and consumer stocks for a pension fund manager. Her top three recommendations returned 31 percent versus an 18 percent benchmark over 2024.",
+  "skills": [
+   "Research: Equity valuation (DCF, P/E, P/B), industry analysis, earnings forecasting, initiation reports",
+   "Portfolio: Position sizing, risk-adjusted return, attribution analysis, ESG screening",
+   "Tools: Bloomberg Terminal, FactSet, Excel, Python (pandas)"
+  ],
+  "experience": [
+   {
+    "title": "Investment Analyst",
+    "company": "Sahel Pension Asset Managers",
+    "location": "Abuja",
+    "period": "Jan 2021 - Present",
+    "bullets": [
+     "Cover 14 listed banks and consumer companies, publishing eight initiation reports reviewed by the investment committee.",
+     "Delivered three top stock calls that returned 31 percent in 2024 against an 18 percent market benchmark.",
+     "Built a Python screen on loan growth and cost-to-income ratios that shortlisted undervalued banks in half the usual time.",
+     "Presented quarterly performance attribution analysis to the board of trustees on a N420 billion pension fund."
+    ]
+   },
+   {
+    "title": "Research Associate",
+    "company": "Gidan Securities Ltd",
+    "location": "Lagos",
+    "period": "Aug 2018 - Dec 2020",
+    "bullets": [
+     "Maintained earnings models for 20 companies and updated forecasts within 24 hours of results releases.",
+     "Supported the corporate access team by preparing briefing notes for 40 investor meetings.",
+     "Compiled macro dashboards on inflation, FX and yields used in weekly strategy notes."
+    ]
+   }
+  ],
+  "education": [
+   {
+    "degree": "BSc Economics",
+    "school": "University of Ibadan",
+    "year": "2017"
+   },
+   {
+    "degree": "MSc Finance",
+    "school": "Lagos Business School",
+    "year": "2020"
+   }
+  ],
+  "certifications": [
+   "CFA Charterholder, CFA Institute, 2024",
+   "Bloomberg Market Concepts, 2019"
+  ],
+  "sections": [
+   "summary",
+   "skills",
+   "experience",
+   "education",
+   "certifications",
+   "achievements"
+  ],
+  "achievements": [
+   "Top-ranked analyst on Nigerian banks in an industry survey, 2024"
+  ],
+  "template": "modern"
+ }
+]
