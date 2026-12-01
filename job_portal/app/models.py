@@ -145,6 +145,7 @@ class UserProfile(Base):
     resume_text: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     resume_size: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
     resume_uploaded_at: Mapped[Optional[datetime]] = mapped_column(DateTime, nullable=True)
+    resume_score: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)  # last ATS analysis of the uploaded resume
     updated_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 
     user: Mapped[User] = relationship("User", back_populates="profile")

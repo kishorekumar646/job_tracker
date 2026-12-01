@@ -14,7 +14,7 @@ export function AppGuide({ automatic = true }: { automatic?: boolean }) {
   const settingsOpen = useSettingsStore((s) => s.open)
   const settingsTab = useSettingsStore((s) => s.tab)
   const adminTab = new URLSearchParams(location.search).get('tab') || 'users'
-  const context = settingsOpen ? `settings:${settingsTab}` : location.pathname === '/admin' ? `admin:${adminTab}` : location.pathname
+  const context = settingsOpen ? `settings:${settingsTab}` : location.pathname === '/admin' ? `admin:${adminTab}` : location.pathname.startsWith('/resume/editor/') ? '/resume/editor' : location.pathname
   const guide = PAGE_GUIDES[context] ?? PAGE_GUIDES['admin:users']
   const steps = guide.steps
   const userId = useAuthStore((s) => s.user?.id)

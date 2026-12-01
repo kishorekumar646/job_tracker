@@ -22,7 +22,7 @@ export const PAGE_GUIDES: Record<string, PageGuide> = {
   '/jobs': {
     title: 'AI Job Search', summary: 'Describe a role, then save, tailor and apply.', href: '/jobs',
     steps: [
-      { target: 'page-header', title: 'Describe the role you want', text: 'Type something like "python developer in Bangalore". The role and location are used to search listings, ranked by how well each matches your resume skills and preferences.' },
+      { target: 'page-header', title: 'Describe the role you want', text: 'Type something like "python developer in Bangalore". The role and location are used to search listings. Recommended jobs (at or above your auto-apply minimum match, 60% by default) are highlighted with the skills that matched. With automatic runs on, those are the jobs auto-apply queues at the next server check.' },
       { target: 'workspace', title: 'Save, tailor, apply', text: 'Save adds a job to My Jobs, Tailor resume opens the resume editor for that job, and Apply records an application. Fetch live jobs imports new external listings.' },
     ],
   },
@@ -59,6 +59,13 @@ export const PAGE_GUIDES: Record<string, PageGuide> = {
     steps: [
       { target: 'page-header', title: 'Know where you stand', text: 'Analyze gives an ATS score out of 100 with a breakdown, keyword match against an optional job description and bullet-by-bullet suggestions.' },
       { target: 'workspace', title: 'Tailor for every application', text: 'Paste a job description to get a tailored copy: targeted summary, relevant skills and bullets first, and stronger verbs. Missing keywords are only added when you confirm you have them. Download PDF, DOCX or TXT in an ATS-friendly template.' },
+    ],
+  },
+  '/resume/editor': {
+    title: 'Resume editor', summary: 'Score your resume, apply fixes and edit it side by side.', href: '/resume',
+    steps: [
+      { target: 'page-header', title: 'Score it, then improve it', text: 'Run an analysis to get your ATS score out of 100 and a ranked list of suggestions, each worth some points. The score is saved and shown in My Resumes.' },
+      { target: 'workspace', title: 'Fix, edit, re-analyze', text: 'Apply fix rewrites a weak bullet for you. Use the Edit tab for anything else, then save and re-analyze. Undo and redo cover every change; saving or editing never uses plan credits, only analysing does.' },
     ],
   },
   '/resume-library': {

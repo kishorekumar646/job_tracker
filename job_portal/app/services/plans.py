@@ -35,18 +35,19 @@ PLAN_TAGLINES = {
 }
 
 # Monthly AI-tool quotas. Feature keys are the ones recorded in UsageEvent.feature.
-FEATURES = ("analysis", "rescore", "tailor", "cover_letter", "chat")
+FEATURES = ("analysis", "rescore", "tailor", "cover_letter", "chat", "ai_edit")
 FEATURE_LABELS = {
     "analysis": "Resume analyses",
     "rescore": "Rescores",
     "tailor": "Tailorings",
     "cover_letter": "Cover letters",
     "chat": "AI chat messages",
+    "ai_edit": "AI resume edits",
 }
 QUOTAS: dict[str, dict[str, int | None]] = {
-    "free": {"analysis": 3, "rescore": 5, "tailor": 3, "cover_letter": 3, "chat": 20},
-    "pro": {"analysis": 100, "rescore": None, "tailor": 100, "cover_letter": 100, "chat": 500},
-    "elite": {"analysis": None, "rescore": None, "tailor": None, "cover_letter": None, "chat": None},
+    "free": {"analysis": 3, "rescore": 5, "tailor": 3, "cover_letter": 3, "chat": 20, "ai_edit": 10},
+    "pro": {"analysis": 100, "rescore": None, "tailor": 100, "cover_letter": 100, "chat": 500, "ai_edit": 300},
+    "elite": {"analysis": None, "rescore": None, "tailor": None, "cover_letter": None, "chat": None, "ai_edit": None},
 }
 
 

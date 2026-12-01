@@ -36,6 +36,45 @@ def bullet_issues(b: str) -> list[str]:
     return issues
 
 
+WHY = {
+    "contact": "Recruiters and ATS parsers look for contact details first; missing ones can get a resume skipped or unreachable.",
+    "sections": "Standard headings let applicant tracking systems file your experience, education and skills correctly.",
+    "length": "One to two pages (about 350-900 words) is long enough to show impact and short enough to be read in full.",
+    "action_verbs": "Bullets that open with strong action verbs show ownership and read faster than passive phrases.",
+    "impact": "Numbers, percentages and scale make achievements believable and let a recruiter compare you with other candidates.",
+    "keywords": "ATS and recruiters filter on role keywords; matching the job's wording raises your chance of being shortlisted.",
+    "writing": "Clear, concise, first-person-free sentences are easier to scan and sound more professional.",
+}
+
+
+TITLES = {
+    "contact": "Complete your contact details", "sections": "Add the standard resume sections", "length": "Adjust the resume length",
+    "action_verbs": "Start bullets with strong action verbs", "impact": "Quantify your impact with numbers",
+    "keywords": "Add relevant keywords and skills", "writing": "Tighten your writing",
+}
+
+
+def build_suggestions(breakdown: list[dict], feedback: list[dict]) -> list[dict]:
+    """Turn the score breakdown and bullet feedback into ranked suggestions, each worth some points."""
+    out: list[dict] = []
+    for b in breakdown:
+        lost = b["max"] - b["score"]
+        if lost <= 0 or not b["tips"]:
+            continue
+        out.append({
+            "id": f"area-{b['key']}", "priority": "important" if lost >= 5 else "recommended", "points": lost, "area": b["key"],
+            "title": TITLES.get(b["key"], b["label"]), "what": " ".join(b["tips"][:3]), "why": WHY.get(b["key"], ""), "fix": None,
+        })
+    out.sort(key=lambda s: (s["priority"] != "important", -s["points"]))
+    for i, f in enumerate([f for f in feedback if f.get("suggestion")][:8]):
+        out.append({
+            "id": f"bullet-{i}", "priority": "recommended", "points": 1, "area": "bullet",
+            "title": "Strengthen this bullet", "what": f"\u201c{f['text']}\u201d  " + " ".join(f["issues"][:2]),
+            "why": WHY["action_verbs"], "fix": {"type": "bullet", "original": f["text"], "replacement": f["suggestion"]},
+        })
+    return out
+
+
 def analyze(resume_text: str, job_description: str | None = None) -> dict:
     resume = T.parse(resume_text)
     keys = resume.keys
@@ -171,4 +210,6 @@ def analyze(resume_text: str, job_description: str | None = None) -> dict:
         "bullet_feedback": feedback,
         "strengths": strengths,
         "top_fixes": top_fixes,
+        "suggestions": build_suggestions(breakdown, feedback),
+        "points_to_80": max(0, 80 - score),
     }

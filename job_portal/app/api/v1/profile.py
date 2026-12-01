@@ -191,6 +191,7 @@ async def upload_resume(
     profile.resume_path = None
     profile.resume_data = data
     profile.resume_text = text
+    profile.resume_score = None
     profile.resume_size = len(data)
     profile.resume_uploaded_at = datetime.utcnow()
     profile.skills = merged[:60]
@@ -219,7 +220,7 @@ async def delete_resume(user: User = Depends(get_current_user), db: AsyncSession
     profile = await get_or_create_profile(db, user)
     prefs = await get_or_create_prefs(db, user)
     _remove_file(profile.resume_path)
-    profile.resume_filename = profile.resume_path = profile.resume_text = None
+    profile.resume_filename = profile.resume_path = profile.resume_text = profile.resume_score = None
     profile.resume_data = None
     profile.resume_size = profile.resume_uploaded_at = None
     await db.commit()

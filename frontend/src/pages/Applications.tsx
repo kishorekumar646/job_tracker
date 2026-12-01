@@ -1,7 +1,7 @@
 // Author: Kishore Kumar
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams, Link } from 'react-router-dom'
-import { Bookmark, Briefcase, CalendarDays, CheckCircle2, ExternalLink, FileText, MapPin, Pencil, Plus, Send, Trash2, UserCheck, XCircle, Zap } from 'lucide-react'
+import { Bookmark, Bot, Briefcase, CalendarDays, CheckCircle2, ExternalLink, FileText, MapPin, Pencil, Plus, Send, Trash2, UserCheck, XCircle, Zap } from 'lucide-react'
 import { applicationsApi } from '../api'
 import { errorMessage } from '../api/client'
 import { Field, Modal, PageHeader, PageLoader, Spinner, STATUS_META } from '../components/ui'
@@ -92,7 +92,7 @@ export default function Applications() {
   return (
     <>
       <PageHeader title="My Jobs" subtitle={`Track your applications across each stage · ${items.length} job${items.length === 1 ? '' : 's'}`}
-        action={<button type="button" className="btn-primary rounded-xl px-5 py-3" onClick={() => setAddTo('to_apply')}><Plus className="h-4 w-4" />Add Job</button>} />
+        action={<div className="flex flex-wrap gap-2"><Link to="/auto-apply" className="btn-secondary rounded-xl px-4 py-3"><Bot className="h-4 w-4" />Auto-apply</Link><button type="button" className="btn-primary rounded-xl px-5 py-3" onClick={() => setAddTo('to_apply')}><Plus className="h-4 w-4" />Add Job</button></div>} />
 
       <div className="card mb-5 flex flex-wrap items-center gap-3 p-3" role="search" data-guide="workspace">
         <SearchBox className="min-w-[14rem] flex-1" value={search} onChange={setSearch} placeholder="Search jobs or companies" />
@@ -147,7 +147,7 @@ export default function Applications() {
                       <span className="inline-flex items-center gap-1"><CalendarDays className="h-3 w-3" />{new Date(a.applied_at).toLocaleDateString('en-GB')}</span>
                     </div>
                     {col.statuses.length > 1 && <p className="mt-1.5 text-[11px] font-semibold text-gray-500">{STATUS_META[a.status]?.label}</p>}
-                    {a.auto_applied && <p className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-violet-300"><Zap className="h-3 w-3" />Auto-applied</p>}
+                    {a.auto_applied && <p className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-violet-300"><Zap className="h-3 w-3" />{a.status === 'to_apply' ? 'Queued by auto-apply — open the posting to submit' : 'Auto-applied'}</p>}
                     <div className="mt-3 flex items-center justify-between gap-2 border-t border-gray-800 pt-2.5">
                       <Link to={`/resume/tools?tab=tailor&job=${a.job.id}&title=${encodeURIComponent(a.job.title)}&company=${encodeURIComponent(a.job.company)}`} className="inline-flex items-center gap-1.5 rounded-lg bg-brand-400/10 px-2.5 py-1.5 text-xs font-bold text-brand-300 hover:bg-brand-400/20"><Zap className="h-3.5 w-3.5" />Tailor resume</Link>
                       {a.job.external_link && <a href={a.job.external_link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs font-medium text-gray-400 hover:text-gray-200">View posting<ExternalLink className="h-3 w-3" /></a>}

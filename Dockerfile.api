@@ -1,0 +1,20 @@
+# Author: Kishore Kumar
+# API-only image for Render when the React app is hosted on Vercel (see DEPLOYMENT_VERCEL.md).
+# The original Dockerfile still builds the frontend into the same service if you prefer one origin.
+FROM python:3.13-slim
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    COOKIE_SECURE=true \
+    FORWARDED_ALLOW_IPS=*
+WORKDIR /app/job_portal
+COPY job_portal/requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+COPY job_portal/app ./app
+COPY job_portal/tools/make_admin.py ./tools/make_admin.py
+COPY job_portal/createsuperuser ./createsuperuser
+RUN useradd --create-home --uid 10001 jobpilot
+USER jobpilot
+EXPOSE 10000
+# FORWARDED_ALLOW_IPS lets uvicorn read the real client IP from X-Forwarded-For (Vercel -> Render), so the
+# per-IP login rate limit does not treat every visitor as one address.
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-10000} --workers 1 --proxy-headers"]

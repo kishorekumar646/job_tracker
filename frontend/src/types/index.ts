@@ -198,7 +198,7 @@ export interface AutoApplyStatus {
 
 export type PlanId = 'free' | 'pro' | 'elite'
 export type BillingCycle = 'monthly' | 'half_yearly' | 'yearly'
-export type ToolFeature = 'analysis' | 'rescore' | 'tailor' | 'cover_letter' | 'chat'
+export type ToolFeature = 'analysis' | 'rescore' | 'tailor' | 'cover_letter' | 'chat' | 'ai_edit'
 
 export interface CyclePrice {
   cycle: BillingCycle
@@ -312,6 +312,19 @@ export interface ResumeAnalysis {
   bullet_feedback: BulletFeedback[]
   strengths: string[]
   top_fixes: string[]
+  suggestions: Suggestion[]
+  points_to_80: number
+}
+
+export interface Suggestion {
+  id: string
+  priority: 'important' | 'recommended'
+  points: number
+  area: string
+  title: string
+  what: string
+  why: string
+  fix: { type: 'bullet'; original: string; replacement: string } | null
 }
 
 export type DocumentKind = 'resume' | 'cover_letter'
@@ -324,6 +337,7 @@ export interface CareerDocument {
   job_title: string | null
   company: string | null
   job_id: number | null
+  job_description?: string | null
   score: number | null
   template: string
   created_at: string
@@ -360,9 +374,12 @@ export interface ToolsUsage {
   resets_at: string
   has_resume: boolean
   ai_model: boolean
+  ai_provider?: string | null
 }
 
 export interface LibraryItem { id: string; category_id: string; category: string; role: string; name: string; template: string; preview: string }
 export interface LibraryCategory { id: string; name: string; count: number; items: LibraryItem[] }
 export interface LibraryCatalog { total: number; categories: LibraryCategory[] }
 export interface LibraryResume extends LibraryItem { content: string }
+
+export interface AIEditResult { content: string; explanation: string; changed: boolean; engine: 'ai' | 'rules' }

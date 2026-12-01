@@ -102,10 +102,10 @@ export default function Dashboard() {
                 primary={{ label: 'Upload resume', icon: <FileText className="h-4 w-4" />, onClick: () => openSettings('profile') }} secondary={{ label: 'Browse templates', icon: <Search className="h-4 w-4" />, to: '/resume-library' }} />
             ) : progress.resumePct >= 80 ? (
               <StepCopy title="Great! Your resume is in great shape." text="Your resume scored 80+. Tailor it to each role to stand out from other applicants."
-                primary={{ label: 'Tailor to a job', icon: <Wand2 className="h-4 w-4" />, to: '/resume/tools?tab=tailor' }} secondary={{ label: 'Improve Resume', to: '/resume/tools?tab=analyze' }} />
+                primary={{ label: 'Tailor to a job', icon: <Wand2 className="h-4 w-4" />, to: '/resume/tools?tab=tailor' }} secondary={{ label: 'Improve Resume', to: '/resume' }} />
             ) : (
               <StepCopy title={progress.best != null ? `Your best resume scores ${progress.best}/100` : 'Check how your resume scores'} text="Run an ATS analysis, fix the flagged sections and aim for 80 or higher."
-                primary={{ label: 'Improve Resume', icon: <Target className="h-4 w-4" />, to: '/resume/tools?tab=analyze' }} secondary={{ label: 'My Resumes', to: '/resume' }} />
+                primary={{ label: 'Improve Resume', icon: <Target className="h-4 w-4" />, to: '/resume' }} secondary={{ label: 'My Resumes', to: '/resume' }} />
             ))}
             {active === 'tailor' && (
               <StepCopy title={`${progress.tailored} / ${Math.max(progress.tracked, progress.tailored)} saved jobs have a tailored resume`}
@@ -157,7 +157,7 @@ export default function Dashboard() {
         <div className="mt-5">
           {tab === 'resumes' && (resumes.length === 0
             ? <EmptyState icon={<FileText className="h-6 w-6" />} title="No tailored resumes yet" text="Tailor your resume to a job and it appears here." action={<Link to="/resume/tools?tab=tailor" className="btn-primary">Tailor to a job</Link>} />
-            : <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{resumes.slice(0, 6).map((d) => <DocCard key={d.id} d={d} to="/resume" action={(d.score ?? 0) >= 80 ? 'Tailor to a job' : 'Improve Resume'} actionTo={(d.score ?? 0) >= 80 ? '/resume/tools?tab=tailor' : `/resume/tools?tab=analyze&doc=${d.id}`} showScore />)}</div>)}
+            : <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{resumes.slice(0, 6).map((d) => <DocCard key={d.id} d={d} to={`/resume/editor/${d.id}`} action={(d.score ?? 0) >= 80 ? 'Tailor to a job' : 'Improve Resume'} actionTo={`/resume/editor/${d.id}?tab=${(d.score ?? 0) >= 80 ? 'tailoring' : 'analysis'}`} showScore />)}</div>)}
           {tab === 'letters' && (letters.length === 0
             ? <EmptyState icon={<Mail className="h-6 w-6" />} title="No cover letters yet" text="Generate one from your resume and a job description." action={<Link to="/cover-letters?action=create" className="btn-primary">Write cover letter</Link>} />
             : <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{letters.slice(0, 6).map((d) => <DocCard key={d.id} d={d} to="/cover-letters" action="Open" actionTo="/cover-letters" />)}</div>)}

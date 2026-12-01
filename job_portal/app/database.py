@@ -18,6 +18,10 @@ class Settings(BaseSettings):
     MAX_RESUME_MB: int = 5
     # Minutes between scheduled auto-apply sweeps; 0 disables the scheduler.
     AUTO_APPLY_INTERVAL_MINUTES: int = 30
+    # For hosts that sleep (Render Free): an outside scheduler (GitHub Actions, cron-job.org...) calls
+    # POST /api/v1/auto-apply/sweep with header X-Cron-Secret. Empty CRON_SECRET disables that endpoint.
+    CRON_SECRET: str = ""
+    AUTO_APPLY_EXTERNAL_MINUTES: int = 60  # how often that outside scheduler runs; shown to users on the Auto-apply page
     CORS_ORIGINS: str = "http://localhost:5173,http://localhost:5174"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = Field(default=30, gt=0)
     REFRESH_TOKEN_EXPIRE_MINUTES: int = Field(default=60 * 24 * 7, gt=0)
@@ -76,10 +80,13 @@ class Settings(BaseSettings):
     # Optional free AI engine: any OpenAI-compatible chat endpoint, e.g. a local Ollama
     # (AI_BASE_URL=http://localhost:11434/v1, AI_MODEL=llama3.1) or a free-tier hosted model.
     # Without it, the built-in rule-based engine handles analysis, tailoring, cover letters and chat.
+    # AI_PROVIDER picks a preset (ollama | groq | openrouter | gemini) so only a key is needed; AI_BASE_URL and
+    # AI_MODEL override the preset. See app/services/ai/llm.py for the preset values.
+    AI_PROVIDER: str = ""
     AI_BASE_URL: str = ""
     AI_API_KEY: str = ""
     AI_MODEL: str = ""
-    AI_TIMEOUT_SECONDS: float = 30.0
+    AI_TIMEOUT_SECONDS: float = 45.0
 
     model_config = {"env_file": str(_BASE_DIR / ".env"), "env_file_encoding": "utf-8", "extra": "ignore"}
 

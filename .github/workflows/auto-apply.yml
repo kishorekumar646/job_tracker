@@ -1,0 +1,37 @@
+# Author: Kishore Kumar
+# Scheduled auto-apply for a host that sleeps (Render Free). GitHub's scheduler wakes the API, then starts the sweep.
+# Needs two repository secrets (Settings -> Secrets and variables -> Actions):
+#   API_URL      your Render URL, e.g. https://jobpilot.onrender.com   (not the Vercel URL)
+#   CRON_SECRET  the same value as CRON_SECRET in Render's Environment
+name: Scheduled auto-apply
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly. GitHub may delay runs; 5 minutes is the shortest allowed interval.
+  workflow_dispatch: {}
+
+concurrency:
+  group: auto-apply
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      API_URL: ${{ secrets.API_URL }}
+      CRON_SECRET: ${{ secrets.CRON_SECRET }}
+    steps:
+      - name: Check configuration
+        run: |
+          if [ -z "$API_URL" ] || [ -z "$CRON_SECRET" ]; then echo "Set the API_URL and CRON_SECRET repository secrets."; exit 1; fi
+      - name: Wake the API (Render Free can take about a minute)
+        run: |
+          for i in $(seq 1 20); do
+            if curl -fsS --max-time 20 "${API_URL%/}/api/v1/ping" >/dev/null; then echo "API is up (attempt $i)"; exit 0; fi
+            echo "waiting for the API (attempt $i)"; sleep 10
+          done
+          echo "API did not wake up in time"; exit 1
+      - name: Run the auto-apply sweep
+        run: |
+          curl -fsS --max-time 300 -X POST -H "X-Cron-Secret: $CRON_SECRET" "${API_URL%/}/api/v1/auto-apply/sweep"

@@ -1,9 +1,10 @@
 // Author: Kishore Kumar
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Bookmark, Building2, CheckCircle2, ExternalLink, FileText, MapPin, Plus, RefreshCw, Search, Sparkles, Trash2, Wallet, Wand2 } from 'lucide-react'
-import { applicationsApi, jobsApi, toolsApi, type JobFilters } from '../api'
+import { ArrowRight, Bookmark, Bot, Building2, CheckCircle2, ExternalLink, FileText, MapPin, Plus, RefreshCw, Search, Sparkles, Trash2, Wallet, Wand2 } from 'lucide-react'
+import { applicationsApi, jobsApi, preferencesApi, toolsApi, type JobFilters } from '../api'
 import { useSettingsStore } from '../store/settingsStore'
+import { Pill } from '../components/ui/jobsuit'
 import { errorMessage } from '../api/client'
 import { EmptyState, Field, FilterBar, FilterChips, FilterField, JOB_TYPE_LABEL, MatchBadge, Modal, PageLoader, PlatformLogo, salary, Spinner, TagInput, timeAgo } from '../components/ui'
 import { toast } from '../store/toastStore'
@@ -21,6 +22,8 @@ export default function Jobs() {
   const { openSettings } = useSettingsStore()
   const [query, setQuery] = useState('')
   const [resumeName, setResumeName] = useState<string | null>(null)
+  // "Recommended" = what auto-apply would pick: jobs at or above your minimum match score (default 60%).
+  const [auto, setAuto] = useState<{ min: number; on: boolean }>({ min: 60, on: false })
   const [saving, setSaving] = useState<number | null>(null)
   const [search, setSearch] = useState('')
   const [location, setLocation] = useState('')
@@ -32,6 +35,7 @@ export default function Jobs() {
   const [syncing, setSyncing] = useState(false)
   const [reload, setReload] = useState(0)
   const revision = useDataRefresh()
+  useEffect(() => { preferencesApi.get().then((p) => setAuto({ min: p.min_match_score ?? 60, on: !!p.auto_apply_enabled })).catch(() => undefined) }, [])
   useEffect(() => { toolsApi.resume().then((r) => setResumeName(r.text ? r.filename ?? 'Uploaded resume' : null)).catch(() => undefined) }, [])
   const loadedPages = useRef(1)
   const generation = useRef(0)
@@ -164,14 +168,19 @@ export default function Jobs() {
       </section>
 
       <div id="job-results" className="mb-4 mt-10 flex flex-wrap items-center justify-between gap-3 scroll-mt-4">
-        <h2 className="text-xl font-extrabold text-gray-100">{search || location ? 'Results' : 'Top matches for you'}<span className="ml-2 text-sm font-medium text-gray-400">{refreshing ? 'Updating…' : jobs ? `${jobs.length}${more ? '+' : ''} job${jobs.length === 1 ? '' : 's'}` : ''}</span></h2>
+        <h2 className="text-xl font-extrabold text-gray-100">{search || location ? 'Results' : sort === 'match' ? 'Recommended for you' : 'Most recent jobs'}<span className="ml-2 text-sm font-medium text-gray-400">{refreshing ? 'Updating…' : jobs ? `${jobs.length}${more ? '+' : ''} job${jobs.length === 1 ? '' : 's'}` : ''}</span></h2>
         <div className="flex flex-wrap gap-2"><button className="btn-secondary rounded-xl" onClick={refreshFeed} disabled={syncing}><RefreshCw className={`h-4 w-4 ${syncing ? 'animate-spin' : ''}`} />Fetch live jobs</button><button className="btn-primary rounded-xl" onClick={() => setAdding(true)}><Plus className="h-4 w-4" />Add job</button></div>
+      </div>
+
+      <div className="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label="Sort results">
+        <Pill active={sort === 'match'} onClick={() => setSort('match')}><Sparkles className="mr-1.5 inline h-3.5 w-3.5" />Recommended</Pill>
+        <Pill active={sort === 'recent'} onClick={() => setSort('recent')}>Most recent</Pill>
+        <span className="text-xs text-gray-400">{sort === 'match' ? `Ranked by your resume skills. Recommended = ${auto.min}%+ match${auto.on ? ' — the jobs auto-apply picks at each server check.' : ' (the same minimum auto-apply uses).'}` : 'Newest listings first.'}</span>
       </div>
 
       <FilterBar active={!!(search || location || source || sort !== 'match' || hideApplied)} onClear={() => { setSearch(''); setLocation(''); setQuery(''); setSource(''); setSort('match'); setHideApplied(false) }} summary={undefined}>
         <FilterField label="Search"><div className="relative"><Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" /><input type="search" className="input pl-9" placeholder="Title, company or skill" value={search} onChange={(e) => setSearch(e.target.value)} /></div></FilterField>
         <FilterField label="Location"><div className="relative"><MapPin className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500" /><input className="input pl-9" placeholder="Location" value={location} onChange={(e) => setLocation(e.target.value)} /></div></FilterField>
-        <FilterChips label="Sort" value={sort} onChange={setSort} options={[{ value: 'match', label: 'Best match' }, { value: 'recent', label: 'Most recent' }]} />
         <FilterChips label="Platform" value={source} onChange={setSource} wide options={[{ value: '', label: 'All platforms' }, ...SOURCES.map((s) => ({ value: s, label: s[0].toUpperCase() + s.slice(1) }))]} />
         <label className="flex items-center gap-2 text-sm text-gray-300"><input type="checkbox" checked={hideApplied} onChange={(e) => setHideApplied(e.target.checked)} className="h-4 w-4 rounded border-gray-700 text-brand-400" />Hide jobs I've applied to</label>
       </FilterBar>
@@ -180,12 +189,15 @@ export default function Jobs() {
         <div className="card"><EmptyState icon={<Search className="h-6 w-6" />} title="No jobs found" text="Try different filters, or add a job you found elsewhere." /></div>
       ) : (
         <div className="space-y-4">
-          {jobs.map((j) => (
-            <article key={j.id} className="card flex flex-col gap-4 p-5 transition hover:shadow-lift sm:flex-row sm:items-start">
+          {jobs.map((j) => {
+            const recommended = sort === 'match' && (j.match_score ?? 0) >= auto.min
+            return (
+            <article key={j.id} className={`card flex flex-col gap-4 p-5 transition hover:shadow-lift sm:flex-row sm:items-start ${recommended ? 'border-brand-300/60 ring-1 ring-brand-300/30' : ''}`}>
               <PlatformLogo platform={j.source} size="h-12 w-12" />
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2">
                   <h3 className="text-base font-bold">{j.title}</h3>
+                  {recommended && <span className="badge bg-brand-300 text-gray-950 ring-brand-300"><Sparkles className="h-3 w-3" />Recommended</span>}
                   <MatchBadge score={j.match_score} />
                   {j.is_remote && <span className="badge bg-teal-500/10 text-teal-300 ring-teal-500/30">Remote</span>}
                 </div>
@@ -196,6 +208,8 @@ export default function Jobs() {
                   {j.job_type && <span>{JOB_TYPE_LABEL[j.job_type] ?? j.job_type}</span>}
                   <span>{timeAgo(j.posted_date)}</span>
                 </div>
+                {recommended && !j.applied && auto.on && <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300"><Bot className="h-3.5 w-3.5" />Auto-apply will queue this at the next server check</p>}
+                {recommended && j.matched_skills.length > 0 && <p className="mt-2 text-sm text-brand-200">Why: matches your skills in {j.matched_skills.slice(0, 4).join(', ')}{j.matched_skills.length > 4 ? ` +${j.matched_skills.length - 4} more` : ''}.</p>}
                 {j.skills.length > 0 && (
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {j.skills.slice(0, 8).map((s) => <span key={s} className={`badge ${j.matched_skills.includes(s) ? 'bg-emerald-500/10 text-emerald-300 ring-emerald-500/30' : 'bg-gray-800/50 text-gray-300 ring-gray-700'}`}>{s}</span>)}
@@ -218,7 +232,8 @@ export default function Jobs() {
                 </div>
               </div>
             </article>
-          ))}
+            )
+          })}
           {more && <div className="text-center"><button className="btn-secondary" onClick={loadMore} disabled={loadingMore || refreshing}>{loadingMore && <Spinner />}Load more</button></div>}
         </div>
       )}

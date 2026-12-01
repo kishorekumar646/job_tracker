@@ -1,7 +1,7 @@
 // Author: Kishore Kumar
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Briefcase, Calculator, ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Cog, GraduationCap, HardHat, Headset, HeartPulse, Home, Hammer, Landmark, Laptop, Megaphone, Scale, ShoppingBag, TrendingUp, Users, Utensils, Wand2, type LucideIcon } from 'lucide-react'
+import { Briefcase, Save, Calculator, ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Cog, GraduationCap, HardHat, Headset, HeartPulse, Home, Hammer, Landmark, Laptop, Megaphone, Scale, ShoppingBag, TrendingUp, Users, Utensils, Wand2, type LucideIcon } from 'lucide-react'
 import { toolsApi } from '../api'
 import { errorMessage } from '../api/client'
 import { Modal, PageLoader, Spinner } from '../components/ui'
@@ -58,6 +58,17 @@ export default function ResumeLibrary() {
       .filter((g) => g.items.length > 0)
   }, [catalog, query, only])
 
+  const [saving, setSaving] = useState(false)
+  const saveCopy = async () => {
+    if (!full) return
+    setSaving(true)
+    try {
+      const d = await toolsApi.createDocument({ title: `${full.role} (sample copy)`, content: full.content, template })
+      toast.success('Saved to My Resumes. Replace the sample details with yours.')
+      nav(`/resume/editor/${d.id}?tab=edit`)
+    } catch (e) { toast.error(errorMessage(e)) }
+    finally { setSaving(false) }
+  }
   const useTemplate = () => {
     if (!full) return
     try { sessionStorage.setItem(SEED_KEY, full.content) } catch { /* private mode: the user can paste it */ }
@@ -127,7 +138,8 @@ export default function ResumeLibrary() {
             <p className="text-sm text-gray-400">Fictional sample written for this role ({full.name}). Use it as a model for structure, wording and numbers, then replace everything with your own true details.</p>
             <pre className="max-h-[40vh] overflow-auto whitespace-pre-wrap rounded-lg border border-gray-800 bg-gray-950 p-3 font-mono text-xs leading-relaxed text-gray-200">{full.content}</pre>
             <DownloadBar content={full.content} kind="resume" title={`${full.role} resume`} template={template} onTemplate={setTemplate} />
-            <button type="button" className="btn-primary w-full rounded-xl" onClick={useTemplate}><Wand2 className="h-4 w-4" />Use this to tailor to a job</button>
+            <button type="button" className="btn-primary w-full rounded-xl" disabled={saving} onClick={() => void saveCopy()}>{saving ? <Spinner /> : <Save className="h-4 w-4" />}Save to My Resumes and edit</button>
+            <button type="button" className="btn-secondary w-full rounded-xl" onClick={useTemplate}><Wand2 className="h-4 w-4" />Use this to tailor to a job</button>
           </div>
         )}
       </Modal>

@@ -1,6 +1,7 @@
 # Author: Kishore Kumar
 **
 !Dockerfile
+!Dockerfile.api
 !frontend/
 !frontend/**
 !job_portal/

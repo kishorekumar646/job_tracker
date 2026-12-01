@@ -5,9 +5,11 @@ AI resume tools, mounted at ``/api/v1/tools``. Metered per plan each calendar mo
     GET    /tools/usage                     plan, this month's usage and limits
     GET    /tools/resume                    text extracted from the uploaded resume (to edit, analyze or re-template)
     POST   /tools/analyze                   ATS score, breakdown, keyword match, bullet feedback ("analysis" / "rescore")
+    POST   /tools/ai/edit                   edit a resume from a plain-language instruction ("ai_edit")
     POST   /tools/tailor                    tailor a resume to a job description; saved as a document ("tailor")
     POST   /tools/cover-letters             generate and save a cover letter ("cover_letter")
     GET    /tools/documents[?kind=]         saved tailored resumes and cover letters
+    POST   /tools/documents                 save a resume (copy of the base resume, library sample or your own edit)
     GET/PATCH/DELETE /tools/documents/{id}
     GET    /tools/templates                 ATS-friendly templates
     GET    /tools/library                   Resume Library: sample resumes by industry (previews)
@@ -30,11 +32,11 @@ from ...database import get_async_db
 from ...deps import get_current_user
 from ...models import CareerDocument, ChatMessage, Job, User, UserProfile
 from ...schemas import (
-    AnalyzeRequest, ChatIn, LibraryCatalog, LibraryResume, ChatMessageOut, ChatState, CoverLetterRequest, DocumentOut, DocumentUpdate, RenderRequest,
+    AIEditRequest, AIEditResult, AnalyzeRequest, ChatIn, DocumentCreate, LibraryCatalog, LibraryResume, ChatMessageOut, ChatState, CoverLetterRequest, DocumentOut, DocumentUpdate, RenderRequest,
     TailorRequest, TailorResult, TemplateOut, ToolsUsage,
 )
 from ...services import resume_library
-from ...services.ai import assistant, cover_letter, llm
+from ...services.ai import assistant, cover_letter, editor, llm
 from ...services.ai import text as T
 from ...services.ai.analysis import analyze as run_analysis
 from ...services.ai.export import TEMPLATES, render as render_file
@@ -93,24 +95,49 @@ def _title(kind: str, job_title: str | None, company: str | None) -> str:
 async def usage(user: User = Depends(get_current_user), db: AsyncSession = Depends(get_async_db)):
     profile = await _profile(db, user)
     return ToolsUsage(plan=effective_plan(user), usage=await usage_summary(db, user), resets_at=next_month_start(),
-                      has_resume=bool(profile and profile.resume_text), ai_model=llm.enabled())
+                      has_resume=bool(profile and profile.resume_text), ai_model=llm.enabled(), ai_provider=llm.provider_name())
 
 
 @router.get("/resume")
 async def resume_text(user: User = Depends(get_current_user), db: AsyncSession = Depends(get_async_db)) -> dict:
     profile = await _profile(db, user)
-    return {"text": profile.resume_text if profile else None, "filename": profile.resume_filename if profile else None}
+    return {"text": profile.resume_text if profile else None, "filename": profile.resume_filename if profile else None,
+            "score": profile.resume_score if profile and profile.resume_text else None,
+            "updated_at": profile.resume_uploaded_at if profile else None}
 
 
 @router.post("/analyze")
 async def analyze(body: AnalyzeRequest, user: User = Depends(get_current_user), db: AsyncSession = Depends(get_async_db)) -> dict:
     feature = "rescore" if body.rescore else "analysis"
-    text = await _resume_text(db, user, body.resume_text)
+    doc = await _own_doc(db, user, body.document_id) if body.document_id else None
+    if doc and doc.kind != "resume":
+        raise HTTPException(422, "Only resumes can be analysed.")
+    text = (body.resume_text or "").strip() or (doc.content if doc else await _resume_text(db, user, None))
     await require_quota(db, user, feature)
     result = await run_in_threadpool(run_analysis, text, body.job_description)
     record_use(db, user, feature)
+    # Remember the score: on the saved resume, or on the uploaded base resume when it was analysed as-is.
+    if doc:
+        doc.score = result["score"]
+    elif not (body.resume_text or "").strip():
+        profile = await _profile(db, user)
+        if profile:
+            profile.resume_score = result["score"]
     await db.commit()
     return result
+
+
+@router.post("/ai/edit", response_model=AIEditResult)
+async def ai_edit(body: AIEditRequest, user: User = Depends(get_current_user), db: AsyncSession = Depends(get_async_db)):
+    """Edit a resume from a plain-language instruction. Only edits that change the text use an "ai_edit" credit."""
+    doc = await _own_doc(db, user, body.document_id) if body.document_id else None
+    text = (body.resume_text or "").strip() or (doc.content if doc else await _resume_text(db, user, None))
+    await require_quota(db, user, "ai_edit")
+    result = await editor.edit(text, body.instruction.strip(), body.job_description)
+    if result["changed"]:
+        record_use(db, user, "ai_edit")
+        await db.commit()
+    return AIEditResult(**result)
 
 
 @router.post("/tailor", response_model=TailorResult)
@@ -171,6 +198,25 @@ async def documents(kind: Optional[Literal["resume", "cover_letter"]] = None, us
     return [DocumentOut.model_validate(d) for d in rows]
 
 
+MAX_DOCUMENTS = 100
+
+
+@router.post("/documents", response_model=DocumentOut, status_code=status.HTTP_201_CREATED)
+async def create_document(body: DocumentCreate, user: User = Depends(get_current_user), db: AsyncSession = Depends(get_async_db)):
+    """Save a resume you wrote or copied (e.g. an edited base resume or a library sample). Not metered."""
+    if body.template not in TEMPLATES:
+        raise HTTPException(422, "Unknown template")
+    count = len((await db.scalars(select(CareerDocument.id).where(CareerDocument.user_id == user.id))).all())
+    if count >= MAX_DOCUMENTS:
+        raise HTTPException(status.HTTP_409_CONFLICT, f"You can keep up to {MAX_DOCUMENTS} documents. Delete some first.")
+    doc = CareerDocument(user_id=user.id, kind="resume", title=body.title.strip(), content=body.content, template=body.template,
+                         job_title=(body.job_title or None), company=(body.company or None))
+    db.add(doc)
+    await db.commit()
+    await db.refresh(doc)
+    return DocumentOut.model_validate(doc)
+
+
 @router.get("/documents/{doc_id}", response_model=DocumentOut)
 async def get_document(doc_id: int, user: User = Depends(get_current_user), db: AsyncSession = Depends(get_async_db)):
     return DocumentOut.model_validate(await _own_doc(db, user, doc_id))
@@ -181,6 +227,8 @@ async def update_document(doc_id: int, body: DocumentUpdate, user: User = Depend
     doc = await _own_doc(db, user, doc_id)
     if body.template is not None and body.template not in TEMPLATES:
         raise HTTPException(422, "Unknown template")
+    if body.content is not None and body.content != doc.content:
+        doc.score = None  # the stored ATS score described the old text; re-analyse to get a fresh one
     for field in ("title", "content", "template"):
         value = getattr(body, field)
         if value is not None:

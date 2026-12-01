@@ -385,3 +385,24 @@ page pathname (not query parameters), time and review status. Administrators can
 **Admin > Feedback** to page through submissions, filter New / Reviewed and change review status.
 User deletion cascades to feedback. New tables are created by startup initialization and receive
 the same PostgreSQL RLS protection as other private tables.
+
+## Free AI engine (optional)
+
+The resume tools work out of the box with a built-in rules engine. For open-ended edits, smarter summaries and the
+Chat tab in the resume editor, connect any free model that speaks the OpenAI chat protocol. In `.env`:
+
+```
+AI_PROVIDER=ollama        # local and free, no key: run `ollama pull llama3.1`
+# or a free-tier hosted model, with its key:
+AI_PROVIDER=groq          # | openrouter | gemini
+AI_API_KEY=<your free-tier key>
+# optional overrides if a provider renames a model or you run your own server:
+AI_MODEL=
+AI_BASE_URL=
+```
+
+Presets live in `app/services/ai/llm.py` (check the model names against your provider's current free list).
+Use is priced by plan through monthly quotas in `app/services/plans.py` (Free 10 / Pro 300 / Elite unlimited "AI resume
+edits", plus the existing analysis, tailoring, cover-letter and chat quotas). The model's output is never trusted
+blindly: an edit that introduces numbers the user did not supply is rejected and the rules engine answers instead.
+If the model is unreachable, everything falls back to the rules engine.

@@ -50,6 +50,7 @@ _COLUMN_UPGRADES = [
     ("users", "pro_welcome_pending", False),
     ("notifications", "read_at", None),
     ("user_profiles", "resume_data", None),
+    ("user_profiles", "resume_score", None),
     ("orders", "cycle", "monthly"),
 ]
 

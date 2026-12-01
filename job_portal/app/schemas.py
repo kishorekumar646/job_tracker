@@ -649,6 +649,7 @@ class AnalyzeRequest(BaseModel):
     resume_text: Optional[str] = Field(None, max_length=60_000)  # default: the uploaded resume
     job_description: Optional[str] = Field(None, max_length=20_000)
     rescore: bool = False  # re-check an edited draft (counts against "rescore", not "analysis")
+    document_id: Optional[int] = None  # analyse this saved resume and store its score
 
 
 class TailorRequest(BaseModel):
@@ -680,10 +681,34 @@ class DocumentOut(BaseModel):
     job_title: Optional[str] = None
     company: Optional[str] = None
     job_id: Optional[int] = None
+    job_description: Optional[str] = None
     score: Optional[int] = None
     template: str = "classic"
     created_at: UTCDateTime
     updated_at: UTCDateTime
+
+
+class AIEditRequest(BaseModel):
+    instruction: str = Field(..., min_length=3, max_length=800)
+    resume_text: Optional[str] = Field(None, max_length=60_000)  # default: the saved resume given by document_id
+    document_id: Optional[int] = None
+    job_description: Optional[str] = Field(None, max_length=20_000)
+
+
+class AIEditResult(BaseModel):
+    content: str
+    explanation: str
+    changed: bool
+    engine: Literal["ai", "rules"]
+
+
+class DocumentCreate(BaseModel):
+    kind: Literal["resume"] = "resume"
+    title: str = Field(..., min_length=1, max_length=200)
+    content: str = Field(..., min_length=1, max_length=60_000)
+    template: str = Field("classic", max_length=32)
+    job_title: Optional[str] = Field(None, max_length=200)
+    company: Optional[str] = Field(None, max_length=200)
 
 
 class DocumentUpdate(BaseModel):
@@ -771,3 +796,4 @@ class ToolsUsage(BaseModel):
     resets_at: UTCDateTime
     has_resume: bool
     ai_model: bool
+    ai_provider: Optional[str] = None  # ollama | groq | openrouter | gemini | custom, when a free AI model is connected

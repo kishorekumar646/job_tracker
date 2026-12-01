@@ -8,6 +8,7 @@ import type {
   BillingCycle,
   CareerDocument,
   ChatState,
+  AIEditResult,
   LibraryCatalog,
   LibraryResume,
   Checkout,
@@ -291,8 +292,13 @@ function saveBlob(blob: Blob, filename: string) {
 
 export const toolsApi = {
   usage: () => apiClient.get<ToolsUsage>('/tools/usage').then((r) => r.data),
-  resume: () => apiClient.get<{ text: string | null; filename: string | null }>('/tools/resume').then((r) => r.data),
-  analyze: (body: { resume_text?: string; job_description?: string; rescore?: boolean }) =>
+  resume: () => apiClient.get<{ text: string | null; filename: string | null; score: number | null; updated_at: string | null }>('/tools/resume').then((r) => r.data),
+  aiEdit: (body: { instruction: string; resume_text?: string; document_id?: number; job_description?: string }) =>
+    apiClient.post<AIEditResult>('/tools/ai/edit', body, { timeout: 90_000 }).then((r) => r.data),
+  document: (id: number) => apiClient.get<CareerDocument>(`/tools/documents/${id}`).then((r) => r.data),
+  createDocument: (body: { title: string; content: string; template?: string; job_title?: string; company?: string }) =>
+    apiClient.post<CareerDocument>('/tools/documents', body).then((r) => r.data),
+  analyze: (body: { resume_text?: string; job_description?: string; rescore?: boolean; document_id?: number }) =>
     apiClient.post<ResumeAnalysis>('/tools/analyze', body, { timeout: 60_000 }).then((r) => r.data),
   tailor: (body: { resume_text?: string; job_description?: string; job_id?: number; job_title?: string; company?: string; include_keywords?: string[]; save?: boolean }) =>
     apiClient.post<TailorResult>('/tools/tailor', body, { timeout: 90_000 }).then((r) => r.data),

@@ -59,12 +59,12 @@ def _highlights(plan: str) -> list[str]:
             else f"{settings.PRO_DAILY_APPLY_LIMIT} auto-applies per day")
     if plan == "elite":
         return ["Everything in Pro", "Unlimited tailorings & resume analysis", "Unlimited cover letters",
-                "Unlimited AI chat", auto, "First-priority support"]
+                "Unlimited AI chat & resume edits", auto, "First-priority support"]
     chat = "Limited AI chat" if plan == "free" else f"AI chat: {q['chat']} message credits / month"
     rescore = "Limited rescoring" if plan == "free" else "Unlimited rescoring"
     first = ["Unlimited resume uploads"] if plan == "pro" else []
     return first + [n("tailor", "tailorings"), n("analysis", "resume analyses"), n("cover_letter", "cover letters"),
-                    chat, rescore, auto, "ATS-friendly templates & application tracker"]
+                    chat, n("ai_edit", "AI resume edits"), rescore, auto, "ATS-friendly templates & application tracker"]
 
 
 @router.get("/plans", response_model=PlanCatalog)
